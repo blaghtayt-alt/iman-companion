@@ -17,7 +17,7 @@
   "originalOwnerTextSHA256": "88fb59814bbe9fb9f38c995fa531ab964a52f0c8ea664a5d2c54eb989fa7133e",
   "readerSHA256": "c67ef38489de3cc5af203200b9b9afaeac5700c7843a40f6feb5cbfdc0558e64",
   "independentExactSourceReviewSHA256": "af56c7c176cae17731bfa3223f2d22697e2eb0c6968758272a543fa6e3976344",
-  "scope": "Seven selected Fāṭir reflections with independently checked readers in Arabic and the languages identified above. Complete-surah material, remaining translations and downloadable book preparation are pending.",
+  "scope": "Selected Fāṭir 35:3–9 readers in all 20 supported languages. Complete-surah material and downloadable book preparation are pending.",
   "currentBookApproval": "pending",
   "translations": {
     "independentlyCheckedReaders": {
@@ -104,8 +104,59 @@
         "independentExactAssemblyReviewSHA256": "5dc2b6091dc53c97e31e3c0774597ca2a98d97fd5502ffd90c537524708b11c5",
         "quoteSelectionEvidenceSHA256": "b76cbd0aa89b875184175f66ee947b194ea37c79d22002d22e24b1b69560ecb2",
         "publishedQuranEdition": "কুরআনের অনুবাদ · আবু বকর মুহাম্মদ যাকারিয়া / QuranEnc v1.1.1"
+      },
+      "ru": {
+        "file": "reader-ru.json",
+        "sha256": "0c76c650a2b8063c63c960627bf179ed4a0978d3d5626c071e6f413900565934",
+        "independentExactAssemblyReviewSHA256": "523a2bd878c438a013389ab4089f35a9999b01696715bc5124e758bb17904403",
+        "quoteSelectionEvidenceSHA256": "99304aaa639098e328a7bb73679891467eeaba1c7dc4964658c1d09fb90528be",
+        "publishedQuranEdition": "Перевод Корана · Rowwad Translation Center / QuranEnc v1.0.1",
+        "originalAssemblyReviewSHA256": "464aa36f7f0e0c639b020727519e1d69acffed9f942ff1f5b67738542d754dd5"
+      },
+      "pt-BR": {
+        "file": "reader-pt-BR.json",
+        "sha256": "4ee455400c3837ec411123ec28c1f6d0c72ee844dcb5acb1b67870187f28ae03",
+        "independentExactAssemblyReviewSHA256": "ab629278be94833690ed491d048e0afc2fea81e7a0009b7d99925eb802129e19",
+        "quoteSelectionEvidenceSHA256": "c5d52e7c31e93af26e320231b77792f28c24469e6335a2a7ab6c31225503a085",
+        "publishedQuranEdition": "Tradução do Alcorão · Helmi Nasr / QuranEnc v1.4.1",
+        "originalAssemblyReviewSHA256": "8e0cde8c49c68255f1f9307c28307ee0e41af13574f78f1de60072ffcfad1806"
+      },
+      "ms": {
+        "file": "reader-ms.json",
+        "sha256": "7e115c25a2376f8e4a77bfc84abfe2c001a30f62cb59dca2984afafab18ed29c",
+        "independentExactAssemblyReviewSHA256": "66eb3a4d7dc4508e1fe48c78e27b9171562c6ef3217c57730c370c05eee38922",
+        "quoteSelectionEvidenceSHA256": "d6bd9805fd56f275757e2e32f71648a30edb3df6c7d387158c75714bd5056821",
+        "publishedQuranEdition": "Terjemahan Al-Quran · Abdullah Basumayyah / QuranEnc v1.0.0"
+      },
+      "vi": {
+        "file": "reader-vi.json",
+        "sha256": "b06c5bc6b3f76b00df2ac8cb391c65b3747fa59bdcc4821a7e3fbfd05b1791ea",
+        "independentExactAssemblyReviewSHA256": "0eade844d2143d6d98af532ab488029627361f8a1f5eb3d274d6d3345d63c99d",
+        "quoteSelectionEvidenceSHA256": "7801de79f9fd9b80a2b6a23234b51aac1a71fd899baf5ab6b314594b5620ac29",
+        "publishedQuranEdition": "Bản dịch ý nghĩa Qur’an · Rowwad Translation Center / QuranEnc v1.0.10"
+      },
+      "ja": {
+        "file": "reader-ja.json",
+        "sha256": "4338abf85750c36e796961e08fef908451441596599c8bf5b117e0216c0a0fa6",
+        "independentExactAssemblyReviewSHA256": "d817bc226cfe0845adb713ed2121beab36371b99e639004d768610922140e79b",
+        "quoteSelectionEvidenceSHA256": "0cb06174f35dfc34acc223af3ef1653f151407e44898d536430acad0e91c9da3",
+        "publishedQuranEdition": "クルアーン日本語訳 · サイード佐藤 / QuranEnc v1.0.13"
+      },
+      "uz": {
+        "file": "reader-uz.json",
+        "sha256": "5e4df185591bafca944d14992b9685313324c42d2c5d8f93e3714d5ce87017c0",
+        "independentExactAssemblyReviewSHA256": "3f63961f7d6fa3de42cce17bbd9d0b7469dc6a2901c34a8a5ff5d5f3989b119d",
+        "quoteSelectionEvidenceSHA256": "e845d89bae382eb1491e6c545067b9227d6b272474e7aae411d70b473a39a65f",
+        "publishedQuranEdition": "Қуръон маънолари таржимаси · Роввад / QuranEnc v1.0.4"
+      },
+      "zh-CN": {
+        "file": "reader-zh-CN.json",
+        "sha256": "299d1660a4ba7ac6fe7d71a048f066621d56b88db7e2d6e4d696c27360875e4e",
+        "independentExactAssemblyReviewSHA256": "f2c0deb03ccab3c7f29f1365cfa961b95cfea0f70755378daee77acb3b52321b",
+        "quoteSelectionEvidenceSHA256": "242e5b13ead1943474935c7a2c81dca1a83fead2ef81a957180a60107b85c2ec",
+        "publishedQuranEdition": "《古兰经》意义译文 · 穆罕默德·苏莱曼 / QuranEnc v1.0.8"
       }
     },
-    "remainingLocales": "pending"
+    "remainingLocales": []
   }
 }
