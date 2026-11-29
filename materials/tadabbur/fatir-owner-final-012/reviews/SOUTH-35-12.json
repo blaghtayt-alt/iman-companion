@@ -1,0 +1,661 @@
+{
+  "ownerSHA256": "bb02ebf36804bc0807459f8a14922c53b6f7477cf4678d3efdad63ad9432745d",
+  "reviewer": {
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh"
+  },
+  "method": "Independent Arabic-to-target comparison of all seven meaning paragraphs and eleven excerpts, followed by a distinct target-only reread. Verified each final JSON/Markdown/binding byte digest, Markdown against the JSON block texts, span role/reference, publisher parent and selected range, and project-hadith/owner excerpt hashes. The launch settings were independently confirmed by the parent coordinator.",
+  "locales": {
+    "ja": {
+      "readerSHA256": "14de140e70c55709412febfe0cecc21de82c98e5ceb19779d5fef6e2901d506b",
+      "markdownSHA256": "836eaba9d3d136ceb9f34f4984cefcb6c6c808a5be0d45aa3ab5c71a5c23a7e2",
+      "bindingsSHA256": "43565e7c6cd176130bf94ef91399b365961d21f4fd44d5241055dd26a306a2b1",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "一つの起源 and the three differences are preserved before the two waters and the fruit analogy."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "一部の注釈者 attributes the allegory. 柔和 and approachable conduct follow the drinkability quotation."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "The explanation of how an unbeliever may help through knowledge or work stays distinct from Muslim 2808. Rechecked the explicit favors in this world and recompense in the next."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "The second interpretation and the stones yielding beneficial water remain separate from the first interpretation."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "Pharaoh assembles both groups; the public demonstration of Musa’s truth and the magicians’ faith follows despite his intention."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "The firm and the mild can each benefit people. Receipt, reliability and interpretation of evidence remain distinct."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "ご自分のしもべたち unambiguously identifies His servants. Both the vessel and the house illustrate reliance on regular properties."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "「また、二つの海は同様ではない。こちらは甘くて美味、飲むに喉越しがよく、こちらはしょっぱくて辛いというように」"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "「（それらは皆）同一の水を与えられている。そして、われら*はその内のあるものを、別のものよりも果実において引き立てるのだ」"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "「飲むに喉越しがよく」"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "「親しみやすく、穏やかで、付き合いやすいすべての人」"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "Food and the extraction of wearable ornaments are included; the following ships are excluded.",
+          "reviewedSpan": "「そしてそのいずれからも、あなた方は新鮮な肉を食べ、あなた方が身に纏う装飾品を採り出す」"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "「そしてその後、あなた方の心は硬くなり、岩のように、またそれ以上に硬くなった」"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "「本当に岩の中には、そこから河川が湧き出るものさえある」"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "「まことにアッラーは、素行の悪い者を通して、この宗教を支えられる」"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "「そしてそのいずれからも、あなた方は新鮮な肉を食べ」"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "「また、あなたはそこを、船が水を切（りつつ走）るのを見る」"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "The selected concluding words give seeking divine bounty and the purpose of gratitude.",
+          "reviewedSpan": "「（それは）あなた方が、かれのご恩寵から求めるためであり、そしてあなた方が（授かった恩恵に対し、アッラー*に）感謝するようにするためである」"
+        }
+      }
+    },
+    "zh-CN": {
+      "readerSHA256": "36db633d9b433b54196943abf9833b52fdd6bbf84c834eb1061d837507f9949a",
+      "markdownSHA256": "ff67d254b9a51c791559ed0375f16aef128cc7b602155506cca41c7a48dc3302",
+      "bindingsSHA256": "e05d07c339f685b6ae2dc06a032d80d99341a286cc1e015dd1213704af992bdb",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "上一节 and 这里 correctly distinguish the previous account of a common origin from the present example. Taste and characteristics are both retained."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "一些经注学者 qualifies the proposed comparison, and the paragraph relates gentleness to ease of dealings."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "今世给养 and 后世报偿 preserve the distinction in Muslim 2808; worldly contributions are acknowledged across religious differences."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "另一种解释 introduces a separate view. The comparison moves from unusable drinking water to other benefits, then from hardened hearts to rocks yielding water."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "法老 acts with his own political power; the assembly exposes Musa’s truth and the magicians believe publicly."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "证据的来源、确实性、理解 are distinct in context. The tendency can affect judgment and ought not determine it."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "Physical properties, the bestowal of reason and the maker of matter all have their respective roles. Water, iron, ship and house remain."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "“两种海洋并不相同：这一种甘甜清爽，饮用它舒适；而另一种又咸又苦”"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "“它们都以同样的水浇灌，而我使其中一些在滋味上优于另一些”"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "“饮用它舒适”"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "“每一个平易近人、温和而好相处的人”"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "Food and the extraction of wearable ornaments are included; the following ships are excluded.",
+          "reviewedSpan": "“然而，你们从两者中都能吃到鲜美的肉类，并取出你们佩戴的饰物”"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "“此后，你们的心变得坚硬，如同石头，甚至比石头更坚硬”"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "“因为有些石头会涌出河流”"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "“真主确会借一个作恶的人来扶助这个宗教”"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "“然而，你们从两者中都能吃到鲜美的肉类”"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "“你还看见船只在其中破浪航行”"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "The selected concluding words give seeking divine bounty and the purpose of gratitude.",
+          "reviewedSpan": "“为的是使你们寻求他的恩惠，也许你们会感谢”"
+        }
+      }
+    },
+    "th": {
+      "readerSHA256": "97a7bbb0823696a1d2f2cf1063d6038bdc59d28dfe57fcc5640b2c533ff66f33",
+      "markdownSHA256": "58bddd6315174766e910fe46d641f01352e115900934b1691ba74f539f8d5127",
+      "bindingsSHA256": "bc3bda44b6a26d79198056e92e828ba6506829c4cedee0f6599dd130c2681453",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "The single human origin, differences of appearance and disposition, kinds of water and fruit fed from one water source are all present."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "นักอรรถาธิบายอัลกุรอานบางท่าน marks the interpretation as held by some. The believer’s social gentleness and ease are both retained."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "The conditional analogy, benefit from knowledge or works and the world/hereafter distinction all survive. Muslim 2808 is explained in prose."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "อีกคำอธิบายหนึ่ง marks the separate interpretation, with the salt sea and the hard stones both retaining their real benefits."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "The evil person in the report is distinct from the example about Pharaoh gathering magicians and witnesses. Both collection references remain."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "The discussion distinguishes firm and gentle temperament, legal disagreements and differential access to, testing of and understanding of proof."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "The text distinguishes the endowment of intellect and that of physical properties and applies predictability to ships and houses."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "“และทะเลทั้งสองนั้นไม่เหมือนกัน ทะเลหนึ่งมีรสจืด ดับกระหาย และเหมาะสำหรับดื่ม ขณะที่อีกทะเลหนึ่งมีรสเค็มจัด”"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "“ได้รับแหล่งน้ำเดียวกัน และเราได้ให้บางชนิดเด่นกว่าอีกบางชนิดในรสชาติ”"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "“เหมาะสำหรับดื่ม”"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "“ทุกคนที่เข้าถึงง่าย อ่อนโยน และคบหาได้ง่าย”"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "Food and the extraction of wearable ornaments are included; the following ships are excluded.",
+          "reviewedSpan": "“และจากแต่ละอย่างนั้น พวกเจ้าสามารถกินเนื้อที่อ่อนนุ่มและพวกเจ้าสามารถนำเครื่องประดับออกมาให้พวกเจ้าได้สวมใส่”"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "“แล้วหลังจากนั้นหัวใจของพวกเจ้าก็แข็งกระด้าง มันเป็นดั่งก้อนหิน หรือยิ่งกว่านั้น”"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "“และแท้จริงมีหินจำนวนหนึ่งซึ่งมีสายธารพวยพุ่งออกจากมัน”"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "“แท้จริงอัลลอฮ์ทรงเกื้อหนุนศาสนานี้ด้วยคนชั่ว”"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "“และจากแต่ละอย่างนั้น พวกเจ้าสามารถกินเนื้อที่อ่อนนุ่ม”"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "“และเจ้าเห็นเรือแล่น ฝ่าผิวน้ำไป”"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "The selected concluding words give seeking divine bounty and the purpose of gratitude.",
+          "reviewedSpan": "“เพื่อพวกเจ้าจะได้แสวงหาความโปรดปรานของอัลลอฮ์ และเพื่อพวกเจ้าจะได้ขอบคุณ”"
+        }
+      }
+    },
+    "vi": {
+      "readerSHA256": "739a66aca4794a76f09471219582b20c168b8b6676e04164c62e5dc5f0279ebd",
+      "markdownSHA256": "66ce83ffbbaa62a7311c00556f150e7e7cf0ea525c7d4e1133ab091f52a3a108",
+      "bindingsSHA256": "b5d67ef6594ba8c9079532bcc73192f72e70ca0662fd7ababfcaf99a10cd79db",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "One human origin and the diversity of form, traits and temperament lead to the fresh/salt and fruit examples in sequence."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "một số học giả chú giải preserves attribution of the analogy, while dễ uống supports the social application."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "The revised question makes wearing the ornaments explicit in prose. Human benefit, worldly sustenance and recompense in the next life remain correctly assigned."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "Một cách giải thích khác identifies the alternate reading; refusal of guidance and lack of usefulness remain together."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "The intent to defeat Musa, Pharaoh’s ability to assemble the magicians and witnesses, and their public faith appear in their original relationship."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "The passage describes when gentleness and decisiveness can be useful, and distinguishes access to evidence, its authenticity and its interpretation."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "The lesson distinguishes laws of matter from the intelligence by which people learn them. Both safety examples and gratitude are preserved."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "“Hai biển nước không giống nhau. Một loại thì ngọt, dễ uống còn một loại thì mặn, chát (không thể uống)”"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "“Chúng được tưới từ cùng một loại nước, nhưng TA làm cho một số loại trái quả này vượt trội hơn một số loại trái quả khác về hương vị và chất lượng”"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "“dễ uống”"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "“bất cứ ai gần gũi, ôn hòa và dễ giao thiệp”"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "The exact two-benefit range in the Vietnamese edition gives edible meat and jewelry, with its pearl/coral parenthesis. The source’s express wearing sense is supplied in ordinary prose immediately after the quotation.",
+          "reviewedSpan": "“Tuy nhiên, các ngươi đều được ăn thịt tươi từ cả hai loại biển đó và từ chúng các ngươi có được đồ trang sức (từ ngọc trai và san hô)”"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "“Nhưng rồi sau đó, con tim của các ngươi lại chai cứng tựa như đá hoặc cứng hơn thế”"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "“Bởi lẽ có loại đá từ đó phun ra các con sông”"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "“Quả thật, Allah nâng đỡ tôn giáo này bằng một kẻ làm điều xấu”"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "“Tuy nhiên, các ngươi đều được ăn thịt tươi từ cả hai loại biển đó”"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "“Và ngươi thấy những chiếc thuyền vượt các con sóng (của hai loại biển đó)”"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "The selected concluding words give seeking divine bounty and the purpose of gratitude.",
+          "reviewedSpan": "“đưa các ngươi đi tìm thiên lộc của Ngài. Mong rằng các ngươi biết tri ân Ngài”"
+        }
+      }
+    },
+    "id": {
+      "readerSHA256": "8245923b19478fcb4f442d124e0621f3770f012b06ce114d7669ff9018d67000",
+      "markdownSHA256": "72c9db8a5511147997a0cfac5841ddf93e657f8ea0366fa67921b236dcc2a6b0",
+      "bindingsSHA256": "353cbddf62410f5be4f4ee594fa47bbeedbb4d6e57fc26a0798788f2ba9b23c9",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "asal yang satu precedes human differences, then diversity in waters and fruit irrigated by the same water."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "sebagian mufasir marks the interpretive qualification. Belief and unbelief are paired with light and darkness, and gentleness with ease of association."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "The possible worldly contribution and acknowledgment of it survive; the two sequences of recompense are kept in the Muslim 2808 paraphrase."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "Ada pula yang berpendapat preserves the alternate explanation and both physical analogies retain their distinct roles."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "The limits of Musa’s means contrast with Pharaoh’s exercise of power. Both the manifestation of truth and the magicians’ faith follow."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "The description of watak keeps the condition of using it well and the three distinctions concerning dalil, then returns to judgment about the divine rulings."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "The complaint concerns taking all credit. The intelligibility and dependability of physical properties explain both journeys by ship and dwelling in a house."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "“Dan tidak sama (antara) dua lautan; yang ini tawar, segar, sedap diminum dan yang lain asin lagi pahit”"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "“disirami dengan air yang sama, tetapi Kami lebihkan tanaman yang satu dari yang lainnya dalam hal rasanya”"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "“sedap diminum”"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "“setiap orang yang dekat dengan sesama, lemah lembut, dan mudah diajak bergaul”"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "Food and the extraction of wearable ornaments are included; the following ships are excluded.",
+          "reviewedSpan": "“Dan dari (masing-masing lautan) itu kamu dapat memakan daging yang segar dan kamu dapat mengeluarkan perhiasan yang kamu pakai”"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "“Kemudian setelah itu hatimu menjadi keras, sehingga (hatimu) seperti batu, bahkan lebih keras”"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "“Padahal dari batu-batu itu pasti ada sungai-sungai yang (airnya) memancar darinya”"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "“Sungguh, Allah menguatkan agama ini melalui seorang yang durhaka”"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "“Dan dari (masing-masing lautan) itu kamu dapat memakan daging yang segar”"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "“dan di sana kamu melihat kapal-kapal berlayar membelah laut”"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "The selected concluding words give seeking divine bounty and the purpose of gratitude.",
+          "reviewedSpan": "“agar kamu dapat mencari karunia-Nya dan agar kamu bersyukur”"
+        }
+      }
+    },
+    "ru": {
+      "readerSHA256": "651d6508963d8a35fc875f7fbed721a88d10dbfbedfbcbe97634295c22b3285e",
+      "markdownSHA256": "f89764a281ad1bb33cda14ec2575bf5109cba80cfc89fc79940b1b2e22821e15",
+      "bindingsSHA256": "8322343912065a25ad37b10565930e2ed2f3100e91e32f4408d78e80aaabb092",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "A common origin despite differences is followed by the two waters and the equally watered fruit. The two introductions to direct speech are now punctuated clearly."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "The revision states that a believer should be gentle and easy to deal with, keeping the interpretation attributable to some exegetes."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "не обделяет верующего наградой за доброе дело removes the misleading causal reading. The worldly provision and final recompense follow the source."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "The second interpretation is marked, and punctuation now clearly distinguishes the two cited clauses in the comparison with stones."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "The two sources, agents, original purpose of the assembly, and public results are retained. The introductory сказал now introduces direct speech correctly."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "The revised phrase как его нрав влияет на его выбор preserves influence without double negation, before the distinct warning against temperament determining the conclusion."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "Ease of travel, human intellect and discovery, law-governed materials, ship and house safety and gratitude all survive in order."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "«Не равны два моря: это — пресное, сладкое, легко пьётся его питьё, а то — солёное, едкое»"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "«Всё это орошается одной и той же водой, но Мы даём одним из них превосходство над другими по вкусу»"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "«легко пьётся его питьё»"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "«каждого, кто близок к людям, кроток и лёгок в общении»"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "Food and the extraction of wearable ornaments are included; the following ships are excluded.",
+          "reviewedSpan": "«Из обоих вы едите свежее мясо и добываете украшения, которые носите»"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "«Затем ваши сердца ожесточились после этого и стали словно камни или даже ещё твёрже»"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "«Ведь, воистину, среди камней есть такие, из которых извергаются реки»"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "«Поистине, Аллах поддерживает эту религию даже посредством нечестивого человека.»"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "«Из обоих вы едите свежее мясо»"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "«И ты видишь корабли, бороздящие их»"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "The selected concluding words give seeking divine bounty and the purpose of gratitude.",
+          "reviewedSpan": "«чтобы вы искали от Его щедрости, — быть может, вы будете благодарны»"
+        }
+      }
+    },
+    "uz": {
+      "readerSHA256": "ce2d355fe8dc4fc2946c8ee8462b0d894602e2d6da065b92c1b0dc5c7c11817a",
+      "markdownSHA256": "d6575f5787bcd3e43175db64642a929c9852a9b179f5655706ce2f5bdb15e1d0",
+      "bindingsSHA256": "4f9f753bd06b8b93483b18167c80c271b849ae0ef3404594677866a84b10b157",
+      "targetOnlyReadability": "AGREE",
+      "paragraphs": {
+        "P1": {
+          "decision": "AGREE",
+          "reason": "bir asldan and human differences lead to the two waters and varied fruit despite shared irrigation."
+        },
+        "P2": {
+          "decision": "AGREE",
+          "reason": "Ayrim mufassirlar qualifies the believer/unbeliever analogy; the social teaching and the three attributes in H01 remain."
+        },
+        "P3": {
+          "decision": "AGREE",
+          "reason": "A possible benefit from others remains acknowledged; the paraphrase distinguishes worldly provision and the reward in the hereafter, with Muslim 2808."
+        },
+        "P4": {
+          "decision": "AGREE",
+          "reason": "Yana bir talqinga ko‘ra marks the second interpretation. Both unusable drinking water and the firm rock may yet benefit creatures."
+        },
+        "P5": {
+          "decision": "AGREE",
+          "reason": "Fir’avn himself supplies the means unavailable to Muso; the gathering reveals his truthfulness and the magicians openly believe."
+        },
+        "P6": {
+          "decision": "AGREE",
+          "reason": "The two dispositions, the requirement to channel each well, and evidence-based review of legal preferences remain intact."
+        },
+        "P7": {
+          "decision": "AGREE",
+          "reason": "The Latin-script commentary explains both seeking provision from Allah’s bounty and gratitude before the exact original-Arabic fallback. Ship and house examples are intact."
+        }
+      },
+      "quotes": {
+        "Q01": {
+          "decision": "AGREE",
+          "reason": "The two unequal waters and their contrasted qualities end before food or adornments.",
+          "reviewedSpan": "“Дарё-денгиз тенг бўлмас. Буниси ширин ва ичилиши осон бўлса, униси шўр-тахир”"
+        },
+        "Q02": {
+          "decision": "AGREE",
+          "reason": "The connected selection contains shared irrigation and distinction in the fruit without the neighboring land or date palms.",
+          "reviewedSpan": "“Ҳаммаси бир хил сув билан суғорилади. Таъмда уларнинг бирини иккинчисидан афзал қиламиз”"
+        },
+        "Q03": {
+          "decision": "AGREE",
+          "reason": "Only the drinking-quality phrase is delimited; the adjoining sweetness and salt clause stay outside it.",
+          "reviewedSpan": "“ичилиши осон”"
+        },
+        "H01": {
+          "decision": "AGREE",
+          "reason": "The local meaning retains inclusiveness, approachability, gentleness and ease of dealings. Tirmidhi 2488 remains the report.",
+          "reviewedSpan": "“odamlarga yaqin, muloyim, muomalasi oson har bir kishiga”"
+        },
+        "Q04": {
+          "decision": "AGREE",
+          "reason": "Food and the extraction of wearable ornaments are included; the following ships are excluded.",
+          "reviewedSpan": "“Ҳар биридан янги гўшт ейсизлар ва тақадиган зеб-зийнат чиқариб оласизлар”"
+        },
+        "Q05": {
+          "decision": "AGREE",
+          "reason": "The hardness of the hearts and comparison with rock are both present; the following rivers are excluded.",
+          "reviewedSpan": "“Сўнгра — шундан кейин ҳам дилларингиз қотди. Бас, у тош кабидир ёки ундан-да қаттиқроқдир”"
+        },
+        "Q06": {
+          "decision": "AGREE",
+          "reason": "Only the first example, watercourses emerging from rocks, is selected.",
+          "reviewedSpan": "“Зеро, шундай тошлар борки, улардан дарёлар отилиб чиқади”"
+        },
+        "H02": {
+          "decision": "AGREE",
+          "reason": "The local meaning has God supporting this religion through a wicked person; both Bukhari 3062 and Muslim 111 are preserved in context.",
+          "reviewedSpan": "“Albatta, Alloh bu dinni fojir kishi vositasida ham quvvatlaydi.”"
+        },
+        "Q07": {
+          "decision": "AGREE",
+          "reason": "The edible meat from both waters is selected without their ornaments.",
+          "reviewedSpan": "“Ҳар биридан янги гўшт ейсизлар”"
+        },
+        "Q08": {
+          "decision": "AGREE",
+          "reason": "The range identifies the ships travelling and parting the water before the purpose clause.",
+          "reviewedSpan": "“сувни ёриб бораётган кемаларни кўрасизлар”"
+        },
+        "Q09": {
+          "decision": "AGREE",
+          "reason": "Exact owner Arabic is required: the two supported Uzbek clauses are separated by the ships clause in the publisher. The immediately preceding prose explains bounty/provision and gratitude.",
+          "reviewedSpan": "﴿لِتَبْتَغُوا مِنْ فَضْلِهِ وَلَعَلَّكُمْ تَشْكُرُونَ﴾"
+        }
+      }
+    }
+  }
+}
