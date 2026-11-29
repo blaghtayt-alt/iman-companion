@@ -17,7 +17,17 @@
   "originalOwnerTextSHA256": "88fb59814bbe9fb9f38c995fa531ab964a52f0c8ea664a5d2c54eb989fa7133e",
   "readerSHA256": "c67ef38489de3cc5af203200b9b9afaeac5700c7843a40f6feb5cbfdc0558e64",
   "independentExactSourceReviewSHA256": "af56c7c176cae17731bfa3223f2d22697e2eb0c6968758272a543fa6e3976344",
-  "scope": "Seven selected Arabic reflections independently checked against the exact author text. Complete-surah material, translated editions and downloadable book preparation remain pending.",
+  "scope": "Seven selected Arabic and English reflections independently checked against the exact author text. The complete surah, other translated editions and downloadable book preparation remain pending.",
   "currentBookApproval": "pending",
-  "translations": "pending"
+  "translations": {
+    "independentlyCheckedReaders": {
+      "en": {
+        "file": "reader-en.json",
+        "sha256": "5efb5d86917aed99daf423eccbf576239faf486846e769c3576fa520209d6bc2",
+        "independentExactAssemblyReviewSHA256": "937b5218748b6e11a62e793d6965f2d53c2a1b1db138d07e34211845cdb5cb8e",
+        "publishedQuranEdition": "Rowwad Translation Center, QuranEnc English v1.0.21-csv.1"
+      }
+    },
+    "remainingLocales": "pending"
+  }
 }
