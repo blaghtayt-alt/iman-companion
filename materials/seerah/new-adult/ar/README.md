@@ -1,10 +1,11 @@
 # New adult Seerah — Arabic source chapters
 
-These are three user-supplied revised Arabic chapters, separate from the older Seerah collection. Chapter 2 uses the chosen display title; the source document title and hash are retained in the index. This is not a claim of independent scholarly authentication.
+These are four user-supplied revised Arabic chapters, separate from the older Seerah collection. Chapter 2 uses the chosen display title; the source document title and hash are retained in the index. This is not a claim of independent scholarly authentication.
 
 - [Chapter 1](01.md)
 - [Chapter 2](02.md)
 - [Chapter 3](03.md)
+- [Chapter 4](04.md)
 - [Source and audio index](index.json)
 - [Arabic audio-only add-on for chapters 1–2 (29.3 MB)](https://github.com/blaghtayt-alt/iman-companion/releases/download/language-packs-2026-10-24-alp-pages-10-19/iman-ar-seerah-fd55a573d99892e97d5a.zip)
 - [Separate cleaned Chapter 3 Arabic audio-only add-on (12.4 MB)](https://github.com/blaghtayt-alt/iman-companion/releases/download/language-packs-2026-10-24-alp-pages-10-19/iman-ar-seerah-03-8edbb86d718dbd7f9317.zip)
