@@ -1,0 +1,50 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate.",
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:33–37",
+  "readerSHA256": "47c796f7eec690b1e4a387a0c6ff70e9fa84d63b7da468b8effcd3a31b9fefad",
+  "bindingsSHA256": "f077363f837e634dd198daaf4eccd75adb64ceacdb421b5861f79ff7d531c538",
+  "bindingSHA256": "f077363f837e634dd198daaf4eccd75adb64ceacdb421b5861f79ff7d531c538",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "e0023a2befbbcfac201d2b5ccdcee4cc2fab945eed1c3b6b65a1fd724bad2a74",
+  "hadithSourceWitnessesSHA256": "ff6779c52b2f0e8d1dc5161ec8c045d4eca62fbc1304357f8590f46479082d1f",
+  "paragraphsReviewed": 43,
+  "paragraphsByAyah": {
+    "33": 10,
+    "34": 11,
+    "35": 8,
+    "36": 4,
+    "37": 10
+  },
+  "protectedOccurrences": 55,
+  "publishedQuranOccurrences": 44,
+  "publishedQuranSelections": 52,
+  "hadithOccurrences": 10,
+  "authorHypotheticalWordingCount": 1,
+  "printedFootnotes": {
+    "distinctQuran": 18,
+    "QuranAnchoredOccurrences": 18
+  },
+  "sourceAndReadingPasses": [
+    "Compared all forty-three paragraphs of the Japanese commentary with the authoritative Arabic, including the interpretive alternatives and narrative roles.",
+    "Read the Japanese as a standalone reader, revisiting the changed passages and the editorial quotation and continuation symbols.",
+    "Replayed all 55 source locations. Matched 52 published verse slices in 44 Quran occurrences and the 18 publisher notes. Confirmed the author’s hypothetical phrase is distinct and specifically framed as hypothetical. The quoted Muslim 2807 reply retains both line breaks, the exact Japanese wording and its second speaker. Rechecked identity of both HadeethEnc passages and the seven project meanings."
+  ],
+  "checks": [
+    "Distinct sadness and rough terrain nouns in the 35:34 supplication, both readings of fatigue in 35:35 and the purpose of distinguishing the two forms of going out in 8:5 and 3:121.",
+    "Five divine われら remained exactly as printed. The speakers of 我らが主 are clearly framed and authored servant terminology uses しもべ. No 僕 occurs in the quoted verses or published notes.",
+    "Four indirect source references remain distinct from the ten indexed direct Hadith passages. Correct voices for the poor Companions, Allah addressing Ibrahim, and the resident of Paradise."
+  ],
+  "acceptedRevisions": [
+    "Clarified the group moderate in its deeds, the poor emigrants’ forty-year precedence and its Arabic image, Ibrahim’s petition, and Allah as the one who caused the Prophet to leave home.",
+    "Made steadfastness in faith and the criterion of righteous deeds legible in Japanese.",
+    "Marked truncated inner dialogue explicitly as editorial and used distinct outer delimiters for the complete dialogue at 43:77."
+  ]
+}
