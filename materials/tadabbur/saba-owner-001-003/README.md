@@ -147,3 +147,8 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 - [Final Thai reader](TH-FINAL-001.md)
 - [Exact quotation bindings](TH-QUOTE-BINDINGS-001.json)
 - [Independent bilingual and standalone Thai review](TH-REVIEW-001.json)
+
+## Uzbek · Sabaʾ 34:2–3
+
+- [34:2 final reader](UZ-FINAL-002.md) · [quotation bindings](UZ-QUOTE-BINDINGS-002.json) · [independent review](UZ-REVIEW-002.json)
+- [34:3 final reader](UZ-FINAL-003.md) · [quotation bindings](UZ-QUOTE-BINDINGS-003.json) · [independent review](UZ-REVIEW-003.json)
