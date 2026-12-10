@@ -1,0 +1,132 @@
+{
+  "scope": "French commentary draft, all seven paragraphs for 35:13",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "draftSHA256": "3197a443a10fa01bd182c140371ddb481c691b79e4d0fc421f330d73bfd35fa7",
+  "priorCommit": "32e2d85ee62d8f319d9f26dd59e29b69ce6601c1",
+  "priorReaderPath": "materials/tadabbur/fr/extended/035.json",
+  "priorReaderSHA256": "79e87c0ca10b44b4da5fa37038b553054e7b15c68e31d63bf2f45d61a66bd4c1",
+  "bindings": {
+    "Q13-01": {
+      "reference": "35:13",
+      "priorBlock": 1,
+      "offsets": [
+        0,
+        62
+      ],
+      "priorParentSHA256": "a51c31a7e07e99c670004ae01227e486cdd3c2ceb1388d8772e9b3f1b1b9aa0b",
+      "selectedSHA256": "8c132fae77cbee9e988af9ec0ac783a97a239947c35cc55d1f6a80caf54568e7",
+      "text": "Il fait pénétrer la nuit dans le jour et le jour dans la nuit."
+    },
+    "Q13-04": {
+      "reference": "35:13",
+      "priorBlock": 1,
+      "offsets": [
+        63,
+        154
+      ],
+      "priorParentSHA256": "a51c31a7e07e99c670004ae01227e486cdd3c2ceb1388d8772e9b3f1b1b9aa0b",
+      "selectedSHA256": "79b6a854bebe91a1881fbe53ac8d7d6a7e12e99eec9985823b87d712f88df8dd",
+      "text": "Il a soumis le soleil et la lune qui courent, chacun de son côté, vers un terme déjà nommé."
+    },
+    "S13-03": {
+      "reference": "al-Bukhârî 3124",
+      "priorBlock": 2,
+      "offsets": [
+        2556,
+        2598
+      ],
+      "priorParentSHA256": "2c3c2f80b4e65daf6a2f3e8db777cb4e7a4f3ba7368e28f0a19e95230fe2fcd1",
+      "selectedSHA256": "5d5e607abc7d63c8321227d35e7fa5af202db6437c74f4ac1a5605aad4001e99",
+      "text": "Tu as une mission à remplir et moi aussi !"
+    },
+    "Q13-05": {
+      "reference": "18:17",
+      "priorBlock": 2,
+      "offsets": [
+        2985,
+        3095
+      ],
+      "priorParentSHA256": "2c3c2f80b4e65daf6a2f3e8db777cb4e7a4f3ba7368e28f0a19e95230fe2fcd1",
+      "selectedSHA256": "ad5470c0cad5ba2a5f5248d7a62ced392e47823af6b1d03e37faed0397aef689",
+      "text": "On voyait le soleil, à son lever, s’écarter à droite de la caverne et, à son coucher, s’écarter vers la gauche"
+    },
+    "Q13-06": {
+      "reference": "35:13",
+      "priorBlock": 1,
+      "offsets": [
+        155,
+        333
+      ],
+      "priorParentSHA256": "a51c31a7e07e99c670004ae01227e486cdd3c2ceb1388d8772e9b3f1b1b9aa0b",
+      "selectedSHA256": "06fb4c8920a6953262710a62b3fb5323e6b2b9b1b9a5428f56d622f574869b55",
+      "text": "Voilà pour vous Allah, votre Seigneur, à Qui revient la royauté, cependant que ceux que vous invoquez en dehors de Lui ne possèdent même pas la fine membrane d’un noyau de datte."
+    }
+  },
+  "unresolved": {
+    "Q13-02": {
+      "id": "Q13-02",
+      "paragraph": 1,
+      "range": [
+        391,
+        497
+      ],
+      "arabic": "فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ فَبُهِتَ الَّذِي كَفَرَ",
+      "adjacentSourceCitation": "[البقرة: ٢٥٨]",
+      "arabicMatches": [],
+      "arabicMatchCount": 0
+    },
+    "Q13-03": {
+      "id": "Q13-03",
+      "paragraph": 2,
+      "range": [
+        147,
+        196
+      ],
+      "arabic": "وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ",
+      "adjacentSourceCitation": "[آل عمران: ١٤٠]",
+      "arabicMatches": [
+        {
+          "reference": "3:140",
+          "wordRange": [
+            8,
+            13
+          ],
+          "full": false
+        }
+      ],
+      "arabicMatchCount": 1,
+      "selectedArabicMatch": {
+        "reference": "3:140",
+        "wordRange": [
+          8,
+          13
+        ],
+        "full": false
+      },
+      "selectionBasis": "unique lexical match"
+    },
+    "S13-01": {
+      "id": "S13-01",
+      "paragraph": 2,
+      "range": [
+        333,
+        371
+      ],
+      "arabic": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
+      "adjacentSourceCitation": "[البخاري: ٢٨٠٤]",
+      "kind": "narration citation lead"
+    },
+    "S13-02": {
+      "id": "S13-02",
+      "paragraph": 4,
+      "range": [
+        185,
+        215
+      ],
+      "arabic": "فأنا اللبنة، وأنا خاتم النبيين",
+      "adjacentSourceCitation": "[البخاري: ٣٥٣٥، مسلم: ٢٢٨٦]",
+      "kind": "narration citation lead"
+    }
+  },
+  "independentReview": "pending"
+}
