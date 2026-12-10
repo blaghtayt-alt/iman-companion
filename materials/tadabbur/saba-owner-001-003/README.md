@@ -7,3 +7,7 @@ The [English translation](EN-FINAL-001-003.md) passed [independent review](EN-IN
 This is a separate source revision from the [earlier Arabic reader](../ar/extended/034.md). This branch provides source files for future integration.
 
 [Continue with Ayah 4](../saba-owner-004/README.md).
+
+## Français · 34:1–4
+
+[Traduction française](FR-FINAL-001-004.md) · [Citations](FR-QUOTE-BINDINGS.json) · [Notes des sources](FR-SOURCE-NOTES.md) · [Relecture indépendante](FR-INDEPENDENT-REVIEW.md)
