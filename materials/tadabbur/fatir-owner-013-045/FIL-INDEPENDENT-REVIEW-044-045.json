@@ -1,0 +1,23 @@
+{
+  "decision": "AGREE",
+  "locale": "fil",
+  "scope": "Filipino Fāṭir 35:44–45",
+  "reviewer": {
+    "role": "Independent Arabic–Filipino and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "649444b5e47dfc2bef1d89a28b6d5a2dea8023863d4aab934823ca19a0655846",
+  "bindingsSHA256": "678b6208a253bd8d9e1a5f005c58c6a3d5282c32889598ea10518be5ed6baae1",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:44": 5,
+    "35:45": 10
+  },
+  "boundOccurrences": 16,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Compared and read all 15 paragraphs. Verified the Arabic emphatic form, six/seven chronology versus the published three-to-nine range, distinct Tabarani and Muslim reports, and each selected witness quotation in 85:1–3, 7 and 9."
+  }
+}

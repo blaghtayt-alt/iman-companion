@@ -694,3 +694,35 @@ The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](h
 ## Uzbek · Fāṭir 35:44–45
 
 - [Final reader](UZ-FINAL-044-045.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-044-045.json) · [Independent review](UZ-INDEPENDENT-REVIEW-044-045.json)
+
+## Filipino · Fāṭir 35:33–35
+
+- [Final reader](FIL-FINAL-033-035.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-033-035.json) · [Independent review](FIL-INDEPENDENT-REVIEW-033-035.json)
+
+## Filipino · Fāṭir 35:36–37
+
+- [Final reader](FIL-FINAL-036-037.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-036-037.json) · [Independent review](FIL-INDEPENDENT-REVIEW-036-037.json)
+
+## Filipino · Fāṭir 35:38–40
+
+- [Final reader](FIL-FINAL-038-040.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-038-040.json) · [Independent review](FIL-INDEPENDENT-REVIEW-038-040.json)
+
+## Filipino · Fāṭir 35:41–42
+
+- [Final reader](FIL-FINAL-041-042.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-041-042.json) · [Independent review](FIL-INDEPENDENT-REVIEW-041-042.json)
+
+## Filipino · Fāṭir 35:43–43
+
+- [Final reader](FIL-FINAL-043-043.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-043-043.json) · [Independent review](FIL-INDEPENDENT-REVIEW-043-043.json)
+
+## Filipino · Fāṭir 35:44–45
+
+- [Final reader](FIL-FINAL-044-045.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-044-045.json) · [Independent review](FIL-INDEPENDENT-REVIEW-044-045.json)
+
+## Thai · Fāṭir 35:43–43
+
+- [Final reader](TH-FINAL-043-043.md) · [Quotation bindings](TH-QUOTE-BINDINGS-043-043.json) · [Independent review](TH-INDEPENDENT-REVIEW-043-043.json)
+
+## Thai · Fāṭir 35:44–45
+
+- [Final reader](TH-FINAL-044-045.md) · [Quotation bindings](TH-QUOTE-BINDINGS-044-045.json) · [Independent review](TH-INDEPENDENT-REVIEW-044-045.json)
