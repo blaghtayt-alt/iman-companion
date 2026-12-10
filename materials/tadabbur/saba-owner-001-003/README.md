@@ -39,3 +39,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## 日本語 · 34:2–3
 
 [第2節](JA-FINAL-002.md) · [第3節](JA-FINAL-003.md) · [第2節の出典](JA-QUOTE-BINDINGS-002.json) · [第3節の出典](JA-QUOTE-BINDINGS-003.json) · [第2節の独立確認](JA-REVIEW-002.json) · [第3節の独立確認](JA-REVIEW-003.json)
+
+## Русский · 34:1
+
+[Аят 1](RU-FINAL-001.md) · [Источники цитат](RU-QUOTE-BINDINGS-001.json) · [Независимая рецензия](RU-REVIEW-001.json)
