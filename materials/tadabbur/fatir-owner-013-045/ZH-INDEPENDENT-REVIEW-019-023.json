@@ -1,0 +1,26 @@
+{
+  "decision": "AGREE",
+  "locale": "zh-CN",
+  "scope": "Simplified Chinese Fāṭir 35:19–23",
+  "reviewer": {
+    "role": "Independent Arabic–Simplified Chinese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "fb705daef3e4e0aaea3e7de1f3c01c32b024711dd7b4324dbc2f1217218290d5",
+  "bindingsSHA256": "0f6356e566224eea86c2e412e2d254ed186124520bb55d8547f009fedab6d613",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:19": 4,
+    "35:20": 3,
+    "35:21": 5,
+    "35:22": 4,
+    "35:23": 3
+  },
+  "boundOccurrences": 16,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Kept comparison of sight and illumination, shade as relief, exact mosquito-wing published Chinese wording, 2:221 feminine scope, and the difference between warning reaching someone and benefiting from it."
+  }
+}

@@ -1,0 +1,1797 @@
+{
+  "scope": "Simplified Chinese Fāṭir 35:13–18",
+  "readerSHA256": "ed3f19a7b7fc5ac34111d7bd0bf6478287cead5784d6dea05fd751a2423df4ec",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "sourceNotes": [
+    "《古兰经》译文据 QuranEnc。《创造者章》的引文沿用此前采用的穆罕默德·苏莱曼当代汉语译本；第18节及其节录、其他章节所引经文采用马坚译、穆罕默德·苏莱曼等修订本（1.0.8）。",
+    "《布哈里圣训实录》第2804、3535段引自祁学义译《布哈里圣训实录全集》第二卷，宗教文化出版社，分别见第177、329页。第2804段为希拉克略对艾布·苏富扬所说的话。",
+    "其余已标明出处的圣训引文主要采用圣训翻译百科全书中文版（HadeethEnc，1.16.0）。第15节宣礼员的两声召唤取自《穆斯林圣训实录》第385段，与听者的应答分别列出。",
+    "第15节有关天使叩头的引文取自 Islam Learn academy 中文文章《如何理解“天上没有四指宽的地方而没有天使叩头崇拜真主”这段圣训？》，仅引其对应《提尔密济圣训集》第2312段的部分。第16节所引《伊本·希班圣训实录》第2898段是本项目据阿拉伯文所作的译意；这句话是探病者的揣测。"
+  ],
+  "editions": {
+    "chinese_suliman": {
+      "edition": "chinese_suliman",
+      "version": "1.0.8-csv.1",
+      "translator": "马坚译，穆罕默德·苏莱曼等修订",
+      "publisher": "QuranEnc",
+      "archiveSHA256": "17723d8c30b99383a755844fffc15a21bbde3c0dcf63f27df0fd6b1a72d0201f",
+      "archiveURL": "https://quranenc.com/downloads/csv/chinese_suliman_v1.0.8-csv.1.csv",
+      "sourceHeader": "Translation Info:\n#---------------------------\n# Translation of the meanings of the Noble Qur'an\n# Language: Chinese\n# Translation ID: chinese_suliman\n# Source: https://quranenc.com\n# URL: https://quranenc.com/en/browse/chinese_suliman\n# Last update: 2025-10-09 15:51:38 (v1.0.8-csv.1)\n# Check for updates: https://quranenc.com/check/chinese_suliman/v1.0.8-csv.1\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------"
+    },
+    "chinese_suliman_modern": {
+      "edition": "chinese_suliman_modern",
+      "version": "1.0.0 in the archived catalog of 2026-09-16; individual verse/chapter API records do not carry edition versions",
+      "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+      "publisher": "QuranEnc",
+      "archiveURL": "https://quranenc.com/api/v1/translation/sura/chinese_suliman_modern/35",
+      "catalogSourceFactsSHA256": "f85f2f4547733429e0b1941962eb25edafffd6e57ef79b00f4f669e27c54aa09",
+      "archiveSHA256": "478d97aaab78c0d9e0d9dc42eb3da9b824b8091b308d8652f7f8be9591ff72f1"
+    },
+    "hadeethenc_zh_v1.16.0": {
+      "edition": "hadeethenc_zh_v1.16.0",
+      "version": "1.16.0",
+      "sourceHeader": "#---------------------------\r\n# Translated Prophetic Hadiths\r\n# Language: 中文\r\n# Source: https://hadeethenc.com/zh\r\n# Last update: 2026-05-10 18:02:46 (v1.16.0)\r\n# Check for updates: https://hadeethenc.com/en/check/zh/v1.16.0\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+      "sourceURL": "https://hadeethenc.com/zh",
+      "archiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+      "publisher": "HadeethEnc 圣训翻译百科全书"
+    },
+    "bukhari_zh_qi_2008": {
+      "edition": "bukhari_zh_qi_2008",
+      "translator": "祁学义",
+      "title": "布哈里圣训实录全集",
+      "publisher": "宗教文化出版社",
+      "version": "2008 年第一版，2009 年第二次印刷，ISBN 978-7-80254-043-9",
+      "sourceURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh-582842-full-sahih-albukhari.pdf",
+      "archiveSHA256": "39f414a6f49217be28aeeff0e0dc711fa01d89ab0874ce0207a22e284c7d500e"
+    },
+    "islamlearn_zh": {
+      "edition": "islamlearn_zh",
+      "publisher": "Islam Learn academy",
+      "sourceURL": "https://www.islamlearn.net/zh/fatwas_details/210",
+      "archiveSHA256": "3fadd00da495401e4e89e415aae06bd01b923920b1646f89a2402a784e5c6ac0"
+    },
+    "iman_zh_from_cited_arabic": {
+      "edition": "iman_zh_from_cited_arabic",
+      "translator": "本项目据所引阿拉伯语圣训译意。"
+    }
+  },
+  "occurrences": {
+    "Q13-01": {
+      "verse": "35:13",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        111,
+        178
+      ],
+      "sourceArabic": "يُولِجُ اللَّيْلَ فِي النَّهَارِ وَيُولِجُ النَّهَارَ فِي اللَّيْلِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他使黑夜进入白昼，也使白昼进入黑夜",
+          "sha256": "a00af669bbda0ca87a8bdf8477fbe248762ec2e6cb74a5600c4dbe01c934751f",
+          "range": [
+            0,
+            17
+          ],
+          "parentSHA256": "329bdee151b455b5cd2a37718173e704d310ab4547ec863c4dc2db6b4175f7e3",
+          "priorReaderContainsText": true,
+          "rowID": "3673",
+          "reference": "35:13",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他使黑夜进入白昼，也使白昼进入黑夜」"
+    },
+    "Q13-02": {
+      "verse": "35:13",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        391,
+        497
+      ],
+      "sourceArabic": "فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ فَبُهِتَ الَّذِي كَفَرَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "“安拉的确能使太阳从东方升起，你使它从西方升起吧。”那个不归信的人，就哑口无言了。",
+          "sha256": "1a1da8a37172e9f6dda412e63c2bf948f244bea584a5354cfa78955a8dc077b8",
+          "range": [
+            87,
+            128
+          ],
+          "parentSHA256": "347d728d733297a3139c792792039752e07f3bb3d04aeb165aa1983a476b1a21",
+          "priorReaderContainsText": true,
+          "rowID": "265",
+          "reference": "2:258",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/2",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「“安拉的确能使太阳从东方升起，你使它从西方升起吧。”那个不归信的人，就哑口无言了。」"
+    },
+    "Q13-03": {
+      "verse": "35:13",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        147,
+        196
+      ],
+      "sourceArabic": "وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "我使气运周流于世人之间",
+          "sha256": "d9f963340285c91b4e36f2c4637e376f0c7e5d3161b90e4538b949241121fcd9",
+          "range": [
+            25,
+            36
+          ],
+          "parentSHA256": "0b7e0636cf2bff6043ac905a9c190f30bd34bc0d1cf97700c5502a4abf660327",
+          "priorReaderContainsText": false,
+          "rowID": "433",
+          "reference": "3:140",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/3",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我使气运周流于世人之间」"
+    },
+    "S13-01": {
+      "verse": "35:13",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        333,
+        371
+      ],
+      "sourceArabic": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
+      "selections": [
+        {
+          "edition": "bukhari_zh_qi_2008",
+          "text": "以往的使者均是如此，他们先经历磨难，最终胜利是属于他们的。",
+          "sha256": "282ea372204cc0a0317f53dc3777d3ba382aaa6987fced4b7bade8c8deb77f5a",
+          "range": [
+            0,
+            29
+          ],
+          "parentSHA256": "282ea372204cc0a0317f53dc3777d3ba382aaa6987fced4b7bade8c8deb77f5a",
+          "priorReaderContainsText": false,
+          "reference": "Bukhārī 2804",
+          "rowID": "2804",
+          "kind": "published-hadith",
+          "publisher": "祁学义译，宗教文化出版社",
+          "originalURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh-582842-full-sahih-albukhari.pdf#page=702",
+          "pdfPage": 702,
+          "printedPage": 177,
+          "volume": 2,
+          "scope": "Verbatim selected words transcribed from the printed page. The range is relative to the selected transcription; the entire page is pinned separately.",
+          "pageImageSHA256": "c448b369a76e3cc6649e747a4308df08d9e59dd856e6d225e447b63f7ae42e77"
+        }
+      ],
+      "display": "「以往的使者均是如此，他们先经历磨难，最终胜利是属于他们的。」"
+    },
+    "S13-02": {
+      "verse": "35:13",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        185,
+        215
+      ],
+      "sourceArabic": "فأنا اللبنة، وأنا خاتم النبيين",
+      "selections": [
+        {
+          "edition": "bukhari_zh_qi_2008",
+          "text": "我就是那一块土坯，我是封印万圣的先知。",
+          "sha256": "41ef93306d99e8c3b038c95eb0281611d09d00ac82434cf1232e7e3200569af4",
+          "range": [
+            0,
+            19
+          ],
+          "parentSHA256": "41ef93306d99e8c3b038c95eb0281611d09d00ac82434cf1232e7e3200569af4",
+          "priorReaderContainsText": false,
+          "reference": "Bukhārī 3535",
+          "rowID": "3535",
+          "kind": "published-hadith",
+          "publisher": "祁学义译，宗教文化出版社",
+          "originalURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh-582842-full-sahih-albukhari.pdf#page=854",
+          "pdfPage": 854,
+          "printedPage": 329,
+          "volume": 2,
+          "scope": "Verbatim selected words transcribed from the printed page. The range is relative to the selected transcription; the entire page is pinned separately.",
+          "pageImageSHA256": "b22e26c003f6242e649cf0b06d8ef4326c4e2259511a6500919e8cf0d0abcb3b"
+        }
+      ],
+      "display": "「我就是那一块土坯，我是封印万圣的先知。」"
+    },
+    "Q13-04": {
+      "verse": "35:13",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        15,
+        78
+      ],
+      "sourceArabic": "وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ كُلٌّ يَجْرِي لِأَجَلٍ مُسَمًّى",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他又制服了太阳与月亮，各自运行至一个被确定的期限。",
+          "sha256": "e785a940dc89eeaa0387b0400a01e9267d6bd9aedbe421585f0065381397960b",
+          "range": [
+            18,
+            43
+          ],
+          "parentSHA256": "329bdee151b455b5cd2a37718173e704d310ab4547ec863c4dc2db6b4175f7e3",
+          "priorReaderContainsText": true,
+          "rowID": "3673",
+          "reference": "35:13",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他又制服了太阳与月亮，各自运行至一个被确定的期限。」"
+    },
+    "S13-03": {
+      "verse": "35:13",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        107,
+        128
+      ],
+      "sourceArabic": "إنك مأمورة وأنا مأمور",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "你是被命令者，我也是。",
+          "sha256": "e811483870e65ec305a5d49f51710d3d8b101866826ea78df568765150ac3053",
+          "range": [
+            130,
+            141
+          ],
+          "parentSHA256": "6bd7ea75bcd95c9932024765058bfe8f9bd43ef92adb118545a5211d69054077",
+          "priorReaderContainsText": true,
+          "reference": "Bukhārī 3124",
+          "rowID": "3288",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/3288",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "e77f70e60a81d1bd49cd810e8d7bb35843aae4b600a71e906dd9fb4e48dd83c6",
+          "publisherGrading": "[健全的圣训]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「你是被命令者，我也是。」"
+    },
+    "Q13-05": {
+      "verse": "35:13",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        357,
+        479
+      ],
+      "sourceArabic": "وَتَرَى الشَّمْسَ إِذَا طَلَعَتْ تَزَاوَرُ عَنْ كَهْفِهِمْ ذَاتَ الْيَمِينِ وَإِذَا غَرَبَتْ تَقْرِضُهُمْ ذَاتَ الشِّمَالِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "你看太阳出来的时候，从他们的山洞的右边斜射过去；太阳落山的时候，从他们的左边斜射过去",
+          "sha256": "24c09f14269635db0c493511eb7e7099dd736ffe58cdc030af64431545f4ed31",
+          "range": [
+            0,
+            42
+          ],
+          "parentSHA256": "6ff1bdfad1daf5a2c5af8cd9a1e3973934e30595645e1d5c526ce4dfe9e4c9d2",
+          "priorReaderContainsText": true,
+          "rowID": "2157",
+          "reference": "18:17",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/18",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你看太阳出来的时候，从他们的山洞的右边斜射过去；太阳落山的时候，从他们的左边斜射过去」"
+    },
+    "Q13-06": {
+      "verse": "35:13",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        59,
+        167
+      ],
+      "sourceArabic": "ذَٰلِكُمُ اللَّهُ رَبُّكُمْ لَهُ الْمُلْكُ وَالَّذِينَ تَدْعُونَ مِنْ دُونِهِ مَا يَمْلِكُونَ مِنْ قِطْمِيرٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "那就是安拉——你们的养主；国权只属于他。而你们在他之外所呼求的，连一层枣核薄膜也不拥有。",
+          "sha256": "7305e15f1a3e37c5f254b1596cab95341ad83e0316f83d7b7df0a4456a59e08a",
+          "range": [
+            43,
+            87
+          ],
+          "parentSHA256": "329bdee151b455b5cd2a37718173e704d310ab4547ec863c4dc2db6b4175f7e3",
+          "priorReaderContainsText": true,
+          "rowID": "3673",
+          "reference": "35:13",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「那就是安拉——你们的养主；国权只属于他。而你们在他之外所呼求的，连一层枣核薄膜也不拥有。」"
+    },
+    "Q14-01": {
+      "verse": "35:14",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        109,
+        192
+      ],
+      "sourceArabic": "إِنْ تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "如果你们呼求他们，他们不会听见你们的祈求；即使听见了，也不能回应你们",
+          "sha256": "8c0c34ee84795ffe3bc1bff502f84dd770ef96bb1653063fd3cfc3cd2677a98c",
+          "range": [
+            0,
+            34
+          ],
+          "parentSHA256": "d1b9ca92a4e54bac29c9fc0c475bdf092c5fe0f7c72c59d3562fe789a0074b53",
+          "priorReaderContainsText": true,
+          "rowID": "3674",
+          "reference": "35:14",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「如果你们呼求他们，他们不会听见你们的祈求；即使听见了，也不能回应你们」"
+    },
+    "Q14-02": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        123,
+        169
+      ],
+      "sourceArabic": "وَيَوْمَ الْقِيَامَةِ يَكْفُرُونَ بِشِرْكِكُمْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "在复生日，他们还将否认你们的以物配主。",
+          "sha256": "d3ea8e1ae1cd684c25be677f00b9238bb6aded354660a422e7bc8337b6b87979",
+          "range": [
+            35,
+            54
+          ],
+          "parentSHA256": "d1b9ca92a4e54bac29c9fc0c475bdf092c5fe0f7c72c59d3562fe789a0074b53",
+          "priorReaderContainsText": true,
+          "rowID": "3674",
+          "reference": "35:14",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在复生日，他们还将否认你们的以物配主。」"
+    },
+    "Q14-03": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        358,
+        437
+      ],
+      "sourceArabic": "أَأَنْتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ إِلَٰهَيْنِ مِنْ دُونِ اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "你曾对众人说过‘你们当舍安拉而以我和我母亲为两个受拜的吗’。",
+          "sha256": "aeeaffd1ed08ab9c9190a17e4c627c82e05d3f9d953c2c772dd603bcc4c17b3e",
+          "range": [
+            19,
+            49
+          ],
+          "parentSHA256": "3e7424d1780ad6d7a1ceb261fb729afb8d8c69f2c4315e643b44b9cb2c9df6e7",
+          "priorReaderContainsText": true,
+          "rowID": "785",
+          "reference": "5:116",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/5",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你曾对众人说过‘你们当舍安拉而以我和我母亲为两个受拜的吗’。」"
+    },
+    "Q14-04": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        465,
+        528
+      ],
+      "sourceArabic": "سُبْحَانَكَ مَا يَكُونُ لِي أَنْ أَقُولَ مَا لَيْسَ لِي بِحَقٍّ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "我赞颂你超绝万物，我不会说我不该说的话。",
+          "sha256": "d6d20ac0f18211012babd4e895afce5e4a7773b63887695237ab0a1bb61f04cf",
+          "range": [
+            54,
+            74
+          ],
+          "parentSHA256": "3e7424d1780ad6d7a1ceb261fb729afb8d8c69f2c4315e643b44b9cb2c9df6e7",
+          "priorReaderContainsText": true,
+          "rowID": "785",
+          "reference": "5:116",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/5",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我赞颂你超绝万物，我不会说我不该说的话。」"
+    },
+    "Q14-05": {
+      "verse": "35:14",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        36,
+        88
+      ],
+      "sourceArabic": "أَفَمَنْ زُيِّنَ لَهُ سُوءُ عَمَلِهِ فَرَآهُ حَسَنًا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "难道那被美化了恶行、并把它看作美善的人，〔能与别人一样吗？〕",
+          "sha256": "7e33481c15265db778e5708fd791332982b43501f8b8032995768471bc4ea5a7",
+          "range": [
+            0,
+            30
+          ],
+          "parentSHA256": "42c9d1994489b1e07636340cadfaacd49b5bd800b42da3471a83fec81f42b59e",
+          "priorReaderContainsText": true,
+          "rowID": "3668",
+          "reference": "35:8",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「难道那被美化了恶行、并把它看作美善的人，〔能与别人一样吗？〕」"
+    },
+    "Q14-06": {
+      "verse": "35:14",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        198,
+        245
+      ],
+      "sourceArabic": "عَامِلَةٌ نَاصِبَةٌ ۝ تَصْلَىٰ نَارًا حَامِيَةً",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "劳累的、辛苦的，",
+          "sha256": "1395865d3d4f474ec905ed812def69a2ecbc381476cdd284df57b7c199a7bd3f",
+          "range": [
+            0,
+            8
+          ],
+          "parentSHA256": "1395865d3d4f474ec905ed812def69a2ecbc381476cdd284df57b7c199a7bd3f",
+          "priorReaderContainsText": true,
+          "rowID": "5970",
+          "reference": "88:3",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/88",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "他们将入烈火",
+          "sha256": "760db0e9c52fa58770e8ade07cbcb40fc9bd9d419e4592dfbc2192f8ef6910d8",
+          "range": [
+            0,
+            6
+          ],
+          "parentSHA256": "437f516b9abedef4202537b2ec7fe3f71ff07a51c5e1fdbc70cc6eeb97b63aea",
+          "priorReaderContainsText": true,
+          "rowID": "5971",
+          "reference": "88:4",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/88",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「劳累的、辛苦的，他们将入烈火」"
+    },
+    "Q14-07": {
+      "verse": "35:14",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        140,
+        172
+      ],
+      "sourceArabic": "وَلَا يُنَبِّئُكَ مِثْلُ خَبِيرٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "没有任何人能像彻知者那样告诉你。",
+          "sha256": "45c654cfe7d8a844eb020be2f34db6bafd24a0c77578d4cb9efddc4e4d47c8a3",
+          "range": [
+            54,
+            70
+          ],
+          "parentSHA256": "d1b9ca92a4e54bac29c9fc0c475bdf092c5fe0f7c72c59d3562fe789a0074b53",
+          "priorReaderContainsText": true,
+          "rowID": "3674",
+          "reference": "35:14",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「没有任何人能像彻知者那样告诉你。」"
+    },
+    "Q15-01": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        140,
+        197
+      ],
+      "sourceArabic": "يَا أَيُّهَا النَّاسُ أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "人们啊！你们都是对安拉有需求的穷乏者",
+          "sha256": "dbd31d51cb688a53b1c0cd0055dae036eeb35f0f9180ef874480f95ee42fb3bc",
+          "range": [
+            0,
+            18
+          ],
+          "parentSHA256": "35bf060969921562f0bbd1a754dee775eb7a50f11ce6d808a7ba1c6e20e96bb2",
+          "priorReaderContainsText": true,
+          "rowID": "3675",
+          "reference": "35:15",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「人们啊！你们都是对安拉有需求的穷乏者」"
+    },
+    "S15-01": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        209,
+        228
+      ],
+      "sourceArabic": "أنتم فقراء إلى الله",
+      "selections": [
+        {
+          "edition": "owner_arabic_example",
+          "text": "你们有求于安拉",
+          "sha256": "3d027599b24880aa7490218b28d966acedbb78853d7cc1c9cad357e750a8ef03",
+          "kind": "commentator-language-example",
+          "reference": "Hypothetical wording, without the Arabic definite article.",
+          "arabicIllustration": "أنتم فقراء إلى الله",
+          "range": null
+        }
+      ],
+      "display": "「你们有求于安拉」"
+    },
+    "Q15-02": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        239,
+        274
+      ],
+      "sourceArabic": "أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "你们都是对安拉有需求的穷乏者",
+          "sha256": "74f0f3c2f04364ea8cecb0d644532fa12776b9b49268379cd8a4d9bed5aa8ac0",
+          "range": [
+            4,
+            18
+          ],
+          "parentSHA256": "35bf060969921562f0bbd1a754dee775eb7a50f11ce6d808a7ba1c6e20e96bb2",
+          "priorReaderContainsText": true,
+          "rowID": "3675",
+          "reference": "35:15",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你们都是对安拉有需求的穷乏者」"
+    },
+    "Q15-03": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        295,
+        307
+      ],
+      "sourceArabic": "الْفُقَرَاءُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "穷乏者",
+          "sha256": "34a91812e9db33e4aa663eb6e14c87e6ce9616e5d7df9796b171c96853484622",
+          "range": [
+            15,
+            18
+          ],
+          "parentSHA256": "35bf060969921562f0bbd1a754dee775eb7a50f11ce6d808a7ba1c6e20e96bb2",
+          "priorReaderContainsText": true,
+          "rowID": "3675",
+          "reference": "35:15",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「穷乏者」"
+    },
+    "S15-02": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        93,
+        122
+      ],
+      "sourceArabic": "باسمك ربي وضعت جنبي وبك أرفعه",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "我的主啊！我以你的名义，侧卧在床，我将依靠你而起。",
+          "sha256": "7554b3a77e65ddad3955c59666564eb3f260c4ba9f3e07915064dd73e496b4b6",
+          "range": [
+            74,
+            99
+          ],
+          "parentSHA256": "0334cacbfcd2bee85d442c27e433481f57eb550e875149ff1633d98df112a571",
+          "priorReaderContainsText": true,
+          "reference": "Bukhārī 6320; Muslim 2714",
+          "rowID": "6034",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/6034",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "40dfc43b95ee31341e30afc3f935f4e001c897f337db28c1ead31b1fe4fb9310",
+          "publisherGrading": "[健全的圣训]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「我的主啊！我以你的名义，侧卧在床，我将依靠你而起。」"
+    },
+    "S15-03": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        171,
+        215
+      ],
+      "sourceArabic": "اللهم بك أصبحنا وبك أمسينا وبك نحيا وبك نموت",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "安拉啊！凭借你，我们迎来清晨；凭借你，我们进入夜晚；凭借你，我们生存；凭借你，我们死亡",
+          "sha256": "1a2543041ffa07bc2a9b074837acfd7d4dffa5cafd094db052646b71c0d77676",
+          "range": [
+            50,
+            93
+          ],
+          "parentSHA256": "6d8d3c49bc6c93fcd6beabead2028bb9ae8488b18a6f502e6c673dbcb42b3565",
+          "priorReaderContainsText": true,
+          "reference": "Tirmidhī 3391",
+          "rowID": "5490",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/5490",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "20e1353f9ff7cdb99a21d9d78b223c2146202e91a20afb27fd0bd854a8eb0254",
+          "publisherGrading": "[良好的]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「安拉啊！凭借你，我们迎来清晨；凭借你，我们进入夜晚；凭借你，我们生存；凭借你，我们死亡」"
+    },
+    "S15-04": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        272,
+        284
+      ],
+      "sourceArabic": "أنا بك وإليك",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "我依靠你而存在，我趋向你。",
+          "sha256": "68920490f214a883515c8a56029804f7feef1337acf8ebabb75ad7edb9e4fa4d",
+          "range": [
+            286,
+            299
+          ],
+          "parentSHA256": "bde1caecdcce48772d1ee9b4996679e2c493cfd8728c0d740b7860f20c99a6bc",
+          "priorReaderContainsText": true,
+          "reference": "Muslim 771",
+          "rowID": "8280",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/8280",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "8aa7a7100ca70c6d326b9204d2bc438756f06fa13f015c6678c2c2480dc1189c",
+          "publisherGrading": "[健全的圣训]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「我依靠你而存在，我趋向你。」"
+    },
+    "S15-05": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        360,
+        388
+      ],
+      "sourceArabic": "حي على الصلاة، حي على الفلاح",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "快来礼拜",
+          "sha256": "c9b586fe24ee81d7da712d06a3a4bff7f6a5bd3b5033370b509adb0ae8f89f9f",
+          "range": [
+            158,
+            162
+          ],
+          "parentSHA256": "6d3d7b1c1eecb4bb8978515a13613487fde361bb4c434c1becc98ac587977825",
+          "priorReaderContainsText": false,
+          "reference": "Muslim 385",
+          "rowID": "65086",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/65086",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "c1820fd2bb57d83de29ab70ab5368c358ff692a35e64f37d69589408d4ef453b",
+          "publisherGrading": "[正确的]",
+          "quoteScopedPublisherNote": ""
+        },
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "快来成功",
+          "sha256": "552d66e65065f69e278f4a476219d414c45eee74983dd65fa7d780e629bf194f",
+          "range": [
+            181,
+            185
+          ],
+          "parentSHA256": "6d3d7b1c1eecb4bb8978515a13613487fde361bb4c434c1becc98ac587977825",
+          "priorReaderContainsText": false,
+          "reference": "Muslim 385",
+          "rowID": "65086",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/65086",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "c1820fd2bb57d83de29ab70ab5368c358ff692a35e64f37d69589408d4ef453b",
+          "publisherGrading": "[正确的]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「快来礼拜」、「快来成功」"
+    },
+    "S15-06": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        398,
+        422
+      ],
+      "sourceArabic": "لا حول ولا قوة إلا بالله",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "无法无力，唯凭安拉",
+          "sha256": "0b67e3e11b2b7d5c70a0c2a8836c4cfb669637d1f1656e10e248e783f760955b",
+          "range": [
+            166,
+            175
+          ],
+          "parentSHA256": "6d3d7b1c1eecb4bb8978515a13613487fde361bb4c434c1becc98ac587977825",
+          "priorReaderContainsText": true,
+          "reference": "Muslim 385",
+          "rowID": "65086",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/65086",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "c1820fd2bb57d83de29ab70ab5368c358ff692a35e64f37d69589408d4ef453b",
+          "publisherGrading": "[正确的]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「无法无力，唯凭安拉」"
+    },
+    "S15-07": {
+      "verse": "35:15",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        85,
+        141
+      ],
+      "sourceArabic": "الحمد لله الذي أطعمني هذا ورزقنيه من غير حول مني ولا قوة",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "一切赞颂全归安拉，他赐我这食物，并供给我这一切，并非凭我自己的能力或力量",
+          "sha256": "f8c0c0b6078d3d40867b8dc717dca73f37c558e0baed650fca6c24f9ecfc0e9f",
+          "range": [
+            47,
+            83
+          ],
+          "parentSHA256": "e06253bd284398e6b6ddf63b9c03d936830765842ac4fd274d6fa22e4dea4810",
+          "priorReaderContainsText": true,
+          "reference": "Tirmidhī 3458",
+          "rowID": "5431",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/5431",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "dc479bf43117839bd9d2673028842549707320fc82cbac75c59bc04f43327383",
+          "publisherGrading": "[良好的]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「一切赞颂全归安拉，他赐我这食物，并供给我这一切，并非凭我自己的能力或力量」"
+    },
+    "Q15-04": {
+      "verse": "35:15",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        150,
+        211
+      ],
+      "sourceArabic": "كَلَّا إِنَّ الْإِنْسَانَ لَيَطْغَىٰ ۝ أَنْ رَآهُ اسْتَغْنَىٰ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "绝不然，人确是悖逆的，",
+          "sha256": "377ff0904e732137f10f7e0a72800833feaf34b05a55bd3725364f560a22e6fd",
+          "range": [
+            0,
+            11
+          ],
+          "parentSHA256": "377ff0904e732137f10f7e0a72800833feaf34b05a55bd3725364f560a22e6fd",
+          "priorReaderContainsText": true,
+          "rowID": "6112",
+          "reference": "96:6",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/96",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "因他认为自己是无求的。",
+          "sha256": "7a7f6cd78d1289d60fee222a1c649ee22602ff88445140c754798dbc02f2f800",
+          "range": [
+            0,
+            11
+          ],
+          "parentSHA256": "7a7f6cd78d1289d60fee222a1c649ee22602ff88445140c754798dbc02f2f800",
+          "priorReaderContainsText": true,
+          "rowID": "6113",
+          "reference": "96:7",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/96",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「绝不然，人确是悖逆的，因他认为自己是无求的。」"
+    },
+    "Q15-05": {
+      "verse": "35:15",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        258,
+        280
+      ],
+      "sourceArabic": "أَنْ رَآهُ اسْتَغْنَىٰ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "因他认为自己是无求的。",
+          "sha256": "7a7f6cd78d1289d60fee222a1c649ee22602ff88445140c754798dbc02f2f800",
+          "range": [
+            0,
+            11
+          ],
+          "parentSHA256": "7a7f6cd78d1289d60fee222a1c649ee22602ff88445140c754798dbc02f2f800",
+          "priorReaderContainsText": true,
+          "rowID": "6113",
+          "reference": "96:7",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/96",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「因他认为自己是无求的。」"
+    },
+    "Q15-06": {
+      "verse": "35:15",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        38,
+        74
+      ],
+      "sourceArabic": "وَاللَّهُ هُوَ الْغَنِيُّ الْحَمِيدُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "而安拉，他才是无求的、应受赞颂的。",
+          "sha256": "9808ad968ca919d1bb452fda2a94a4b6eab361c588290ae3753bf21c58454fa5",
+          "range": [
+            19,
+            36
+          ],
+          "parentSHA256": "35bf060969921562f0bbd1a754dee775eb7a50f11ce6d808a7ba1c6e20e96bb2",
+          "priorReaderContainsText": true,
+          "rowID": "3675",
+          "reference": "35:15",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「而安拉，他才是无求的、应受赞颂的。」"
+    },
+    "S15-08": {
+      "verse": "35:15",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        425,
+        479
+      ],
+      "sourceArabic": "ما فيها موضع أربع أصابع إلا وملك واضع جبهته ساجدًا لله",
+      "selections": [
+        {
+          "edition": "islamlearn_zh",
+          "text": "天上没有四指宽的地方，而没有一位天使把额头贴在那里，向真主叩头",
+          "sha256": "c0470f1308239e691cb77bf3d9c8b36daa1416e3ac91e8870ab75fa9f51d34bb",
+          "range": [
+            43,
+            74
+          ],
+          "parentSHA256": "41243d473869f70216013a5153b191380ef8521c9302cf9e190bc1e8426faec9",
+          "priorReaderContainsText": true,
+          "reference": "Tirmidhī 2312",
+          "rowID": "210",
+          "kind": "published-hadith",
+          "publisher": "Islam Learn academy",
+          "originalURL": "https://www.islamlearn.net/zh/fatwas_details/210",
+          "parentArchiveSHA256": "3fadd00da495401e4e89e415aae06bd01b923920b1646f89a2402a784e5c6ac0"
+        }
+      ],
+      "display": "「天上没有四指宽的地方，而没有一位天使把额头贴在那里，向真主叩头」"
+    },
+    "Q15-07": {
+      "verse": "35:15",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        15,
+        25
+      ],
+      "sourceArabic": "الْحَمِيدُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "应受赞颂的",
+          "sha256": "d3570b417827c6c07e8eb140ac1cc0582c4f97463c5df64d9c662f9a82b43f75",
+          "range": [
+            30,
+            35
+          ],
+          "parentSHA256": "35bf060969921562f0bbd1a754dee775eb7a50f11ce6d808a7ba1c6e20e96bb2",
+          "priorReaderContainsText": true,
+          "rowID": "3675",
+          "reference": "35:15",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「应受赞颂的」"
+    },
+    "Q15-08": {
+      "verse": "35:15",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        37,
+        47
+      ],
+      "sourceArabic": "الْغَنِيُّ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "无求的",
+          "sha256": "6fc7b35a35be170a222229121e4de048cd01baf79eeb1ca1efcbb967714eb498",
+          "range": [
+            26,
+            29
+          ],
+          "parentSHA256": "35bf060969921562f0bbd1a754dee775eb7a50f11ce6d808a7ba1c6e20e96bb2",
+          "priorReaderContainsText": true,
+          "rowID": "3675",
+          "reference": "35:15",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「无求的」"
+    },
+    "Q16-01": {
+      "verse": "35:16",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        88,
+        138
+      ],
+      "sourceArabic": "إِنْ يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "如果他意欲，他可以使你们消失，并带来新的创造。",
+          "sha256": "2af90164e42a9a649307fe89b38454757f8f3908eb8dd6ed5a42cb6b91c256ec",
+          "range": [
+            0,
+            23
+          ],
+          "parentSHA256": "2af90164e42a9a649307fe89b38454757f8f3908eb8dd6ed5a42cb6b91c256ec",
+          "priorReaderContainsText": true,
+          "rowID": "3676",
+          "reference": "35:16",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「如果他意欲，他可以使你们消失，并带来新的创造。」"
+    },
+    "Q16-02": {
+      "verse": "35:16",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        418,
+        552
+      ],
+      "sourceArabic": "قُلْ فَمَنْ يَمْلِكُ مِنَ اللَّهِ شَيْئًا إِنْ أَرَادَ أَنْ يُهْلِكَ الْمَسِيحَ ابْنَ مَرْيَمَ وَأُمَّهُ وَمَنْ فِي الْأَرْضِ جَمِيعًا",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "你说：“如果他〔安拉〕欲毁灭麦西哈和他的母亲麦尔彦，以及大地上的一切人，那么，谁能干涉安拉一丝毫呢？”",
+          "sha256": "4c0b1e24dbbc0fa1b9df15c389c857115742b0fd2f65a6f9ad7f094f576c454f",
+          "range": [
+            24,
+            75
+          ],
+          "parentSHA256": "4ea0cb955d980b4dfdb430815f8b6eef90c7a76a5f478ec3cb3baefe403473c8",
+          "priorReaderContainsText": false,
+          "rowID": "686",
+          "reference": "5:17",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/5",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你说：“如果他〔安拉〕欲毁灭麦西哈和他的母亲麦尔彦，以及大地上的一切人，那么，谁能干涉安拉一丝毫呢？”」"
+    },
+    "S16-01": {
+      "verse": "35:16",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        144,
+        165
+      ],
+      "sourceArabic": "أنهلك وفينا الصالحون؟",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "我们中还有善人，难道也会毁灭吗？",
+          "sha256": "23a791bdbb105434cf5d0602877cc12ad68a428328c43fbe6ab9b803e0df3b47",
+          "range": [
+            140,
+            156
+          ],
+          "parentSHA256": "6fb323ae41d46e79db69a5bd9328a18616144083006cded0a5e5010db4913e5b",
+          "priorReaderContainsText": true,
+          "reference": "Bukhārī 3346; Muslim 2880",
+          "rowID": "3145",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/3145",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "748c9a825bdf4183c1c146f0aa8baf885c60e88fff78a417d1f737da1f62f95a",
+          "publisherGrading": "[正确的]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「我们中还有善人，难道也会毁灭吗？」"
+    },
+    "S16-02": {
+      "verse": "35:16",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        174,
+        192
+      ],
+      "sourceArabic": "نعم، إذا كثر الخبث",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "是的，当邪恶增多的时候。",
+          "sha256": "d7cad7d238eca3e562cd2adfb3212c183f24e6dfca26640c04cc50fe8cd64b91",
+          "range": [
+            162,
+            174
+          ],
+          "parentSHA256": "6fb323ae41d46e79db69a5bd9328a18616144083006cded0a5e5010db4913e5b",
+          "priorReaderContainsText": true,
+          "reference": "Bukhārī 3346; Muslim 2880",
+          "rowID": "3145",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/3145",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "748c9a825bdf4183c1c146f0aa8baf885c60e88fff78a417d1f737da1f62f95a",
+          "publisherGrading": "[正确的]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「是的，当邪恶增多的时候。」"
+    },
+    "S16-03": {
+      "verse": "35:16",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        219,
+        263
+      ],
+      "sourceArabic": "لقد أذنب أيوب ذنبًا ما أذنبه أحد من العالمين",
+      "selections": [
+        {
+          "edition": "iman_zh_from_cited_arabic",
+          "text": "安优卜一定犯了世上从来没有别人犯过的罪。",
+          "sha256": "19af9dc97ca78d1de52f00d9a503215551fa6918a049920ba86b3a2d0bb5a1e8",
+          "range": null,
+          "kind": "project-hadith-rendering",
+          "reference": "Ibn Ḥibbān 2898",
+          "originalURL": "https://sunnah.com/urn/6629740",
+          "arabicWitnessText": "لَقَدْ أَذْنَبَ أَيُّوبُ ذَنْبًا مَا أَذْنَبَهُ أَحَدٌ مِنَ الْعَالَمِينَ",
+          "scope": "An allegation by one of two visitors about Ayyub. The narration and commentary explicitly distinguish it from fact."
+        }
+      ],
+      "display": "「安优卜一定犯了世上从来没有别人犯过的罪。」"
+    },
+    "S16-04": {
+      "verse": "35:16",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        165,
+        207
+      ],
+      "sourceArabic": "يُخسف بأولهم وآخرهم، ثم يُبعثون على نياتهم",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "text": "他们都被大地吞灭，然后按着他们的举意被复活。",
+          "sha256": "bd00aa3c21ecaf9b737023002435b5417c494a3b70ac24e7d7e7e0d20a411775",
+          "range": [
+            109,
+            131
+          ],
+          "parentSHA256": "617c66c16346a32add02b97eb9cd22ed1347ef8c71f94bc2244cfa504c74a3a0",
+          "priorReaderContainsText": false,
+          "reference": "Bukhārī 2118",
+          "rowID": "4812",
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc 圣训翻译百科全书",
+          "originalURL": "https://hadeethenc.com/zh/browse/hadith/4812",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "b1eabe9106360828095675c43191d8ab5e247842234e4392dfed072bf7e04ad3",
+          "publisherGrading": "[健全的圣训]",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「他们都被大地吞灭，然后按着他们的举意被复活。」"
+    },
+    "Q16-03": {
+      "verse": "35:16",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        318,
+        356
+      ],
+      "sourceArabic": "وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "一个负罪者，不再负别人的罪",
+          "sha256": "a8bd4aa4737607c4af5fa69ec27283e53deb5373a1f53a1bb25fde5d59778885",
+          "range": [
+            0,
+            13
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「一个负罪者，不再负别人的罪」"
+    },
+    "Q17-01": {
+      "verse": "35:17",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        43,
+        80
+      ],
+      "sourceArabic": "وَمَا ذَٰلِكَ عَلَى اللَّهِ بِعَزِيزٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "那对于安拉并不是困难的。",
+          "sha256": "7133a582e4e5cb4f91f80a95b022f6ff025463f73325817e14aa56942c938348",
+          "range": [
+            0,
+            12
+          ],
+          "parentSHA256": "7133a582e4e5cb4f91f80a95b022f6ff025463f73325817e14aa56942c938348",
+          "priorReaderContainsText": true,
+          "rowID": "3677",
+          "reference": "35:17",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「那对于安拉并不是困难的。」"
+    },
+    "Q17-02": {
+      "verse": "35:17",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        140,
+        202
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ يُمْسِكُ السَّمَاوَاتِ وَالْأَرْضَ أَنْ تَزُولَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "确实，安拉维持着诸天与大地，免得它们崩塌",
+          "sha256": "361e0c10958f8d422792c68d90e6d228462f2c7ccee91410e15735ce773039ce",
+          "range": [
+            0,
+            20
+          ],
+          "parentSHA256": "c2203b02ff8486940e6950743113252e569f5f5430b220af1d05a34d8f02def3",
+          "priorReaderContainsText": true,
+          "rowID": "3701",
+          "reference": "35:41",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「确实，安拉维持着诸天与大地，免得它们崩塌」"
+    },
+    "Q17-03": {
+      "verse": "35:17",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        226,
+        257
+      ],
+      "sourceArabic": "إِنَّهُ كَانَ حَلِيمًا غَفُورًا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "确实，他是至容的、至赦的。",
+          "sha256": "b7f65bb732c5ed92935e7d8dedb00709fe3de50d03bfe23c114690f725c362ec",
+          "range": [
+            46,
+            59
+          ],
+          "parentSHA256": "c2203b02ff8486940e6950743113252e569f5f5430b220af1d05a34d8f02def3",
+          "priorReaderContainsText": true,
+          "rowID": "3701",
+          "reference": "35:41",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「确实，他是至容的、至赦的。」"
+    },
+    "Q18-01": {
+      "verse": "35:18",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        116,
+        154
+      ],
+      "sourceArabic": "وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "一个负罪者，不再负别人的罪",
+          "sha256": "a8bd4aa4737607c4af5fa69ec27283e53deb5373a1f53a1bb25fde5d59778885",
+          "range": [
+            0,
+            13
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「一个负罪者，不再负别人的罪」"
+    },
+    "Q18-02": {
+      "verse": "35:18",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        211,
+        220
+      ],
+      "sourceArabic": "وَازِرَةٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "负罪者",
+          "sha256": "dbde9ab82ccfa36f22cc671f1fefd23c3bd55f585239ab581ff96856f109942f",
+          "range": [
+            2,
+            5
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「负罪者」"
+    },
+    "Q18-03": {
+      "verse": "35:18",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        91,
+        185
+      ],
+      "sourceArabic": "وَإِنْ تَدْعُ مُثْقَلَةٌ إِلَىٰ حِمْلِهَا لَا يُحْمَلْ مِنْهُ شَيْءٌ وَلَوْ كَانَ ذَا قُرْبَىٰ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "一个负重罪者，如果叫别人来替他负罪，那么，别人虽是他的近亲，也不能替他担负一丝毫。",
+          "sha256": "9024a3e833555e9c8d941021c5d47a7697d9c8678f5c48bfff0aae3ab592ac8e",
+          "range": [
+            14,
+            55
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「一个负重罪者，如果叫别人来替他负罪，那么，别人虽是他的近亲，也不能替他担负一丝毫。」"
+    },
+    "Q18-04": {
+      "verse": "35:18",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        211,
+        221
+      ],
+      "sourceArabic": "مُثْقَلَةٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "负重罪者",
+          "sha256": "035dc1e70d9025072027f57860e3d2e74c82a7a491bfb0bb3286a537bb885870",
+          "range": [
+            16,
+            20
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「负重罪者」"
+    },
+    "Q18-05": {
+      "verse": "35:18",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        330,
+        356
+      ],
+      "sourceArabic": "لَا يُحْمَلْ مِنْهُ شَيْءٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "也不能替他担负一丝毫",
+          "sha256": "9fc91d581f190f4b326666d1645e96aec09ba80da0d874e976c2c5f2f5ca3bc4",
+          "range": [
+            44,
+            54
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「也不能替他担负一丝毫」"
+    },
+    "Q18-06": {
+      "verse": "35:18",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        119,
+        202
+      ],
+      "sourceArabic": "إِنَّمَا تُنْذِرُ الَّذِينَ يَخْشَوْنَ رَبَّهُمْ بِالْغَيْبِ وَأَقَامُوا الصَّلَاةَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "你只能警告在秘密中敬畏他们的养主，且谨守拜功者。",
+          "sha256": "acc234665181e8fb17e0447ade571fc43ba39569801e94f6374f3efcb8670595",
+          "range": [
+            55,
+            79
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你只能警告在秘密中敬畏他们的养主，且谨守拜功者。」"
+    },
+    "Q18-07": {
+      "verse": "35:18",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        85,
+        135
+      ],
+      "sourceArabic": "وَمَنْ تَزَكَّىٰ فَإِنَّمَا يَتَزَكَّىٰ لِنَفْسِهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "洗涤身心者，只为自己而洗涤。",
+          "sha256": "7c05c6a4f101a2ceea17de9cd452d83f63a787e6a69571ba4d9cc162daac0773",
+          "range": [
+            79,
+            93
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「洗涤身心者，只为自己而洗涤。」"
+    },
+    "Q18-08": {
+      "verse": "35:18",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        317,
+        342
+      ],
+      "sourceArabic": "لَيْسَ عَلَيْكَ هُدَاهُمْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "引导他们，不是你的责任",
+          "sha256": "6711872f9b059dff2e3332a7f0820ceb0c8fedbdc60a453cba0cd439b9357509",
+          "range": [
+            0,
+            11
+          ],
+          "parentSHA256": "0151aeb12e965b22e05a04e61993e1671410c7a31dc9c8b752b96eedf46ede3b",
+          "priorReaderContainsText": true,
+          "rowID": "279",
+          "reference": "2:272",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/2",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「引导他们，不是你的责任」"
+    },
+    "Q18-09": {
+      "verse": "35:18",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        366,
+        398
+      ],
+      "sourceArabic": "وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "他不受熏陶，于你何干？",
+          "sha256": "1980ac18b93669f51dd6078096b419ce46048517ab85bff89403192cfae5a5e6",
+          "range": [
+            0,
+            11
+          ],
+          "parentSHA256": "1980ac18b93669f51dd6078096b419ce46048517ab85bff89403192cfae5a5e6",
+          "priorReaderContainsText": true,
+          "rowID": "5765",
+          "reference": "80:7",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/80",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他不受熏陶，于你何干？」"
+    },
+    "Q18-10": {
+      "verse": "35:18",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        425,
+        451
+      ],
+      "sourceArabic": "وَإِلَى اللَّهِ الْمَصِيرُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "安拉是唯一的归宿。",
+          "sha256": "cf8240c7a2dd7537661faf4f42c83b2c5036679ebec29019ffb4cd755f791a71",
+          "range": [
+            93,
+            102
+          ],
+          "parentSHA256": "1f46fb4766a1ad0411440975497e55d2a74c2e624587f29e0aaa13e4c50b36b9",
+          "priorReaderContainsText": true,
+          "rowID": "3678",
+          "reference": "35:18",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「安拉是唯一的归宿。」"
+    }
+  },
+  "indirectHadith": [
+    {
+      "reference": "al-Bukhārī 3199 and Muslim 159",
+      "paragraph": 5,
+      "notes": "Narration from Abū Dharr about prostration and asking permission. Keep indirect; no extra explanation of the unseen mechanism.",
+      "witnesses": [
+        {
+          "reference": "al-Bukhārī 3199",
+          "arabicnumber": 3199,
+          "recordID": 3199,
+          "recordIndex": 3210,
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "c690485faead17c81aff1fe4a43847655cf0f10a32e153a2e1bf7479af1d0301",
+          "arabicSourceURL": "https://sunnah.com/bukhari:3199"
+        },
+        {
+          "reference": "Muslim 159a",
+          "arabicnumber": "159.01",
+          "recordID": 399,
+          "recordIndex": 398,
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "85fbe031dea649e2544f5fa308fe690428c45cc578fdc769446a144547e5f690",
+          "arabicSourceURL": "https://sunnah.com/muslim:159a"
+        }
+      ],
+      "verse": "35:13"
+    },
+    {
+      "paragraph": 3,
+      "reference": "Ibn Kathīr, Musnad al-Fārūq 2/620",
+      "type": "historical report about ʿUmar, with the owner’s qualified attribution",
+      "note": "He reportedly wept on seeing a monk and recalled 88:3–4. Do not treat this as a prophetic hadith, or as a verdict about an individual.",
+      "verse": "35:14"
+    },
+    {
+      "paragraph": 6,
+      "reference": "Bukhārī 3207 and Muslim 162",
+      "note": "The Frequented House; seventy thousand angels enter each day and do not return. Keep distinct from the following Tirmidhī 2312.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:3207",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "648a91f0453bd1e929a80f89be8890a0a4f2d8f7581da8f81efd109412601b2e",
+          "archiveRecordNumber": 3207,
+          "arabicNumber": 3207,
+          "arabicSourceURL": "https://sunnah.com/bukhari:3207"
+        },
+        {
+          "sourceURL": "https://sunnah.com/muslim:162",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "a5b862d3513251a05fe37946e0fcb32050ef07eae2dfa99ec89acb5074e51a33",
+          "archiveRecordNumber": 411,
+          "arabicNumber": "162.01",
+          "arabicSourceURL": "https://sunnah.com/muslim:162"
+        }
+      ],
+      "verse": "35:15"
+    },
+    {
+      "paragraph": 2,
+      "reference": "Ibn Mājah 4019",
+      "scope": "Specific warning about public indecency and the appearance of plague and unfamiliar illnesses. Attribute ḥasan to al-Albānī as in the owner text, not to all authorities. This report supplies no individualized inference.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/ibnmajah:4019",
+          "gradingSourceURL": "https://dorar.net/h/SFiqWzww",
+          "grading": "al-Albānī, Ṣaḥīḥ Ibn Mājah 3262: ḥasan; Dorar explicitly relates this entry to Ibn Mājah 4019."
+        }
+      ],
+      "verse": "35:16"
+    }
+  ]
+}

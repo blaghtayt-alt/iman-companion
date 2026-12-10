@@ -206,3 +206,35 @@ The Russian 35:31–37 quotation binding and review reflect a corrected publishe
 ## Turkish · Fāṭir 35:38–45
 
 - [Final reader](TR-FINAL-038-045.md) · [Quotation bindings](TR-QUOTE-BINDINGS-038-045.json) · [Independent review](TR-INDEPENDENT-REVIEW-038-045.json)
+
+## Indonesian · Fāṭir 35:33–35
+
+- [Final reader](ID-FINAL-033-035.md) · [Quotation bindings](ID-QUOTE-BINDINGS-033-035.json) · [Independent review](ID-INDEPENDENT-REVIEW-033-035.json)
+
+## Indonesian · Fāṭir 35:36–37
+
+- [Final reader](ID-FINAL-036-037.md) · [Quotation bindings](ID-QUOTE-BINDINGS-036-037.json) · [Independent review](ID-INDEPENDENT-REVIEW-036-037.json)
+
+## Indonesian · Fāṭir 35:38–41
+
+- [Final reader](ID-FINAL-038-041.md) · [Quotation bindings](ID-QUOTE-BINDINGS-038-041.json) · [Independent review](ID-INDEPENDENT-REVIEW-038-041.json)
+
+## Simplified Chinese · Fāṭir 35:13–18
+
+- [Final reader](ZH-FINAL-013-018.md) · [Quotation bindings](ZH-QUOTE-BINDINGS-013-018.json) · [Independent review](ZH-INDEPENDENT-REVIEW-013-018.json)
+
+## Simplified Chinese · Fāṭir 35:19–23
+
+- [Final reader](ZH-FINAL-019-023.md) · [Quotation bindings](ZH-QUOTE-BINDINGS-019-023.json) · [Independent review](ZH-INDEPENDENT-REVIEW-019-023.json)
+
+## Brazilian Portuguese · Fāṭir 35:13–18
+
+- [Final reader](PT-FINAL-013-018.md) · [Quotation bindings](PT-QUOTE-BINDINGS-013-018.json) · [Independent review](PT-INDEPENDENT-REVIEW-013-018.json)
+
+## Brazilian Portuguese · Fāṭir 35:19–23
+
+- [Final reader](PT-FINAL-019-023.md) · [Quotation bindings](PT-QUOTE-BINDINGS-019-023.json) · [Independent review](PT-INDEPENDENT-REVIEW-019-023.json)
+
+## Hindi · Fāṭir 35:13–14
+
+- [Final reader](HI-FINAL-013-014.md) · [Quotation bindings](HI-QUOTE-BINDINGS-013-014.json) · [Independent review](HI-INDEPENDENT-REVIEW-013-014.json)
