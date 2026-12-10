@@ -55,3 +55,11 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Bahasa Indonesia · 34:2–3
 
 [Ayat 2](ID-FINAL-002.md) · [Ayat 3](ID-FINAL-003.md) · [Sumber kutipan ayat 2](ID-QUOTE-BINDINGS-002.json) · [Sumber kutipan ayat 3](ID-QUOTE-BINDINGS-003.json) · [Tinjauan ayat 2](ID-REVIEW-002.json) · [Tinjauan ayat 3](ID-REVIEW-003.json)
+
+## Türkçe · 34:1
+
+[1. ayet](TR-FINAL-001.md) · [Alıntı kaynakları](TR-QUOTE-BINDINGS-001.json) · [Bağımsız inceleme](TR-REVIEW-001.json)
+
+## Bahasa Indonesia · 34:1
+
+[Ayat 1](ID-FINAL-001.md) · [Sumber kutipan](ID-QUOTE-BINDINGS-001.json) · [Tinjauan independen](ID-REVIEW-001.json)

@@ -1,0 +1,723 @@
+{
+  "scope": "Turkish Sabaʾ 34:1",
+  "readerSHA256": "158d58220e25b7907c8123dacb85d03f669982f0dd56d93c4e3c9f992b9113c1",
+  "ownerSHA256": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+  "editions": {
+    "turkish_rwwad": {
+      "edition": "turkish_rwwad",
+      "archiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+      "archiveURL": "https://quranenc.com/downloads/csv/turkish_rwwad_v1.0.4-csv.1.csv",
+      "version": "1.0.4",
+      "translator": "Rowwad Translation Center",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/en/browse/turkish_rwwad"
+    },
+    "turkish_shahin": {
+      "edition": "turkish_shahin",
+      "archiveSHA256": "76fadcffdd6de4a3b1dfaca11070cc67986645e7e78a1dc465702f0b3ebe5efe",
+      "archiveURL": "https://quranenc.com/downloads/csv/turkish_shahin_v1.0.0-csv.1.csv",
+      "version": "1.0.0",
+      "translator": "Dr. Ali Özek ve arkadaşları",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/en/browse/turkish_shahin"
+    },
+    "diyanet_vakfi": {
+      "edition": "diyanet_vakfi",
+      "publisher": "Türkiye Diyanet Vakfı, Diyanet Kur’an Platformu",
+      "translator": "Türkiye Diyanet Vakfı Meali",
+      "archiveSHA256": "ba4545c3f1067456c06c55c2d7d346d96019a69c3e9f9408319e69f6b26fe5ad",
+      "online": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/tevbe-suresi-9/ayet-123/diyanet-vakfi-meali-4",
+      "archiveURL": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/tevbe-suresi-9/ayet-123/diyanet-vakfi-meali-4",
+      "version": "previously issued project citation for 9:124"
+    },
+    "fawaz_tur_muslim": {
+      "edition": "fawaz_tur_muslim",
+      "publisher": "Fawaz Ahmed, hadith-api Turkish archive",
+      "translator": "Türkçe baskının çevirmeni arşiv kaydında belirtilmemiştir",
+      "archiveSHA256": "5c6d5281ccc7f1dc5cf2fb1befca2a6fc8a929ffdea499b878cfb9e31307c3a6",
+      "online": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/tur-muslim/339.json",
+      "archiveURL": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/tur-muslim.json",
+      "version": "df57907be35291c91ad6a6691180e22ca9920784",
+      "title": "Sahîh-i Müslim"
+    },
+    "prior_project_tr_saba": {
+      "edition": "prior_project_tr_saba",
+      "publisher": "Iman Companion, prior Turkish Saba reader",
+      "translator": "Project paraphrase from Arabic",
+      "version": "32e2d85ee62d8f319d9f26dd59e29b69ce6601c1",
+      "archiveSHA256": "feba362516b13399c633dee1efbd94cea08e18a6ff3d581efae22078a6a0a727",
+      "online": "https://sunnah.com/ibnmajah:3803"
+    }
+  },
+  "occurrences": {
+    "Q1.1": {
+      "verse": "34:1",
+      "arabicParagraph": 1,
+      "sourceArabic": "كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ",
+      "arabicCodepointRange": [
+        342,
+        378
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "25:32",
+          "rowID": "2887",
+          "text": "Biz onu senin kalbine iyice yerleştirmek için böyle yaptık (parça parça indirdik)",
+          "range": [
+            79,
+            160
+          ],
+          "sha256": "d166af17989ee23ecc64703f6cc6ccda51d7ede3d8a8be75ca972c9607c61852",
+          "parentSHA256": "64b206c94eacda66cdd5705e12a928bd00e3c5366fee7941e609f884fe70e790",
+          "priorReaderVerbatimOffsets": [
+            1826
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/25"
+        }
+      ]
+    },
+    "Q1.2": {
+      "verse": "34:1",
+      "arabicParagraph": 2,
+      "sourceArabic": "فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ",
+      "arabicCodepointRange": [
+        193,
+        266
+      ],
+      "selections": [
+        {
+          "edition": "diyanet_vakfi",
+          "kind": "published-quran",
+          "reference": "9:124",
+          "rowID": "9:124",
+          "text": "İman edenlere gelince (bu sûre) onların imanlarını artırır ve onlar sevinirler",
+          "range": [
+            102,
+            180
+          ],
+          "sha256": "0b88e6f31ed120814c7ff69a0632b2e5a49e404617c34a16b0b552fe39251ac1",
+          "parentSHA256": "da76a40cc2ae5809300426de6dd600d8cadec556a5302627748e10b7f12f531b",
+          "priorReaderVerbatimOffsets": [
+            2237
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Türkiye Diyanet Vakfı Meali",
+          "link": "https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/tevbe-suresi-9/ayet-123/diyanet-vakfi-meali-4"
+        }
+      ]
+    },
+    "Q1.3": {
+      "verse": "34:1",
+      "arabicParagraph": 3,
+      "sourceArabic": "نَحْنُ أَكْثَرُ أَمْوَالًا وَأَوْلَادًا وَمَا نَحْنُ بِمُعَذَّبِينَ",
+      "arabicCodepointRange": [
+        117,
+        184
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "34:35",
+          "rowID": "3641",
+          "text": "Biz malca ve evlâtça daha çoğuz, biz azaba uğratılacak değiliz",
+          "range": [
+            4,
+            66
+          ],
+          "sha256": "f106f8cdd1fe1da005c5c582a7df1ca518c979eae647daedff688d746d37c110",
+          "parentSHA256": "dd67dedc8028a453a9ba1ffd1f53a6fd40de55118be3640c3f71146c9585ed87",
+          "priorReaderVerbatimOffsets": [
+            149678,
+            211522
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/34"
+        }
+      ]
+    },
+    "Q1.4": {
+      "verse": "34:1",
+      "arabicParagraph": 3,
+      "sourceArabic": "بَلْ مَكْرُ اللَّيْلِ وَالنَّهَارِ",
+      "arabicCodepointRange": [
+        285,
+        319
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "34:33",
+          "rowID": "3639",
+          "text": "Hayır! Gece gündüz (işiniz) tuzak kurmaktı",
+          "range": [
+            43,
+            85
+          ],
+          "sha256": "67e18b6c4d425ac8970dcbd5259bdae6de1cef79a689f3bcfcca38ba1bf2c5b0",
+          "parentSHA256": "07b2fc963ba586f108c3a6515fe72d5345962aab0187d7b120b363d7ab8d5521",
+          "priorReaderVerbatimOffsets": [
+            24689,
+            135835,
+            136417,
+            138340,
+            140862,
+            142338,
+            143315,
+            144349
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/34"
+        }
+      ]
+    },
+    "Q1.5": {
+      "verse": "34:1",
+      "arabicParagraph": 6,
+      "sourceArabic": "الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "arabicCodepointRange": [
+        126,
+        157
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "1:7",
+          "rowID": "7",
+          "text": "Kendilerine nimet verdiğin",
+          "range": [
+            0,
+            26
+          ],
+          "sha256": "7f246eacaf8dff35fcfd67c68675c6426ad5852a00e61b57a556acbab8aa15ac",
+          "parentSHA256": "60aec8fb95ceb57fd2f8dbdf25af70b3d389c246456099273eb6b396ce43a35e",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/1"
+        }
+      ]
+    },
+    "Q1.6": {
+      "verse": "34:1",
+      "arabicParagraph": 6,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "arabicCodepointRange": [
+        241,
+        278
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "1:2",
+          "rowID": "2",
+          "text": "Hamd (övme ve övülme) Âlemlerin Rabbi Allah'a mahsustur",
+          "range": [
+            0,
+            55
+          ],
+          "sha256": "b3e7f5d804223b9ea0dcccd3c4d22b951d85e691f1569c70887956a29d5edb3f",
+          "parentSHA256": "e2969b976724b3d80b891ac551f18cb0b22a9d9707671c24298420b9697e933e",
+          "priorReaderVerbatimOffsets": [
+            2684
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/1"
+        }
+      ]
+    },
+    "Q1.7": {
+      "verse": "34:1",
+      "arabicParagraph": 7,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ",
+      "arabicCodepointRange": [
+        191,
+        282
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "6:1",
+          "rowID": "790",
+          "text": "Hamd, gökleri ve yeri yaratan, karanlıkları ve aydınlığı var eden Allah'a mahsustur",
+          "range": [
+            0,
+            83
+          ],
+          "sha256": "92f0cf0e743b32f2dfaffc282b16b813d0928bd57010a924e0e0ee8b223b54f8",
+          "parentSHA256": "5dc9b3923ac4a9704a942edff38ddc8a7d767be0c0b83d774f3a9b4d88d1170a",
+          "priorReaderVerbatimOffsets": [
+            2898
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/6"
+        }
+      ]
+    },
+    "Q1.8": {
+      "verse": "34:1",
+      "arabicParagraph": 8,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا",
+      "arabicCodepointRange": [
+        159,
+        249
+      ],
+      "selections": [
+        {
+          "edition": "turkish_rwwad",
+          "kind": "published-quran",
+          "reference": "18:1",
+          "rowID": "2141",
+          "text": "Hamt olsun Allah'a ki, kuluna kitabı indirdi ve onda hiçbir eğrilik koymadı",
+          "range": [
+            0,
+            75
+          ],
+          "sha256": "7b3ec197c425066fcc6b7a71da9fa11d4aba5ff94e1b2e3b3dc6a7a4b85d1446",
+          "parentSHA256": "51dce6fe624910bee09c4baa128f0791ff06139ba94eed8df1760c939cb0eb8b",
+          "priorReaderVerbatimOffsets": [
+            3286
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Rowwad Translation Center",
+          "link": "https://quranenc.com/en/browse/turkish_rwwad/18"
+        }
+      ]
+    },
+    "Q1.9": {
+      "verse": "34:1",
+      "arabicParagraph": 9,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "arabicCodepointRange": [
+        192,
+        264
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "Hamd, göklerde ve yerde bulunanların hepsinin sahibi olan Allah’a mahsustur",
+          "range": [
+            0,
+            75
+          ],
+          "sha256": "210da9b3af9e17b19fa640fc98a599a19984ca6e46de5e5067acf19726e5b1db",
+          "parentSHA256": "1fc4187e701cae59a2f7b9d78cf29e70c4163a4bf4f34be684960d0834ad6eff",
+          "priorReaderVerbatimOffsets": [
+            270,
+            630,
+            4944,
+            7490
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/34"
+        }
+      ]
+    },
+    "Q1.10": {
+      "verse": "34:1",
+      "arabicParagraph": 9,
+      "sourceArabic": "لَهُ",
+      "arabicCodepointRange": [
+        283,
+        287
+      ],
+      "selections": [
+        {
+          "kind": "arabic-language-example",
+          "text": "لَهُ",
+          "reference": "34:1"
+        }
+      ]
+    },
+    "H1.1": {
+      "verse": "34:1",
+      "arabicParagraph": 11,
+      "sourceArabic": "الحمد لله الذي بنعمته تتم الصالحات",
+      "arabicCodepointRange": [
+        48,
+        82
+      ],
+      "selections": [
+        {
+          "edition": "prior_project_tr_saba",
+          "kind": "prior-project-indirect-hadith",
+          "reference": "Sunan Ibn Mājah 3803",
+          "text": "hayırlı işlerin Allah’ın nimetiyle tamamlandığını anarak O’na hamdeder",
+          "range": [
+            4364,
+            4434
+          ],
+          "sha256": "c0df81dce725dce2eabdca511c70ccb622d7aa60126f312844ba707a5cdf5791",
+          "parentSHA256": "feba362516b13399c633dee1efbd94cea08e18a6ff3d581efae22078a6a0a727",
+          "priorReaderVerbatimOffsets": [
+            4364
+          ],
+          "arabicWitnessSHA256": "4947662db6746be58e98765a1a7a154eb9b265321ed084b7d1a1778d9d128504",
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "H1.2": {
+      "verse": "34:1",
+      "arabicParagraph": 11,
+      "sourceArabic": "الحمد لله على كل حال",
+      "arabicCodepointRange": [
+        108,
+        128
+      ],
+      "selections": [
+        {
+          "edition": "prior_project_tr_saba",
+          "kind": "prior-project-indirect-hadith",
+          "reference": "Sunan Ibn Mājah 3803",
+          "text": "her durumda Allah’a hamdederdi",
+          "range": [
+            4472,
+            4502
+          ],
+          "sha256": "b4639d3ccc10ca5cc7bef61bab3d69e9fda39885bbf7ac8957ef897a6ac15b20",
+          "parentSHA256": "feba362516b13399c633dee1efbd94cea08e18a6ff3d581efae22078a6a0a727",
+          "priorReaderVerbatimOffsets": [
+            4472
+          ],
+          "arabicWitnessSHA256": "4947662db6746be58e98765a1a7a154eb9b265321ed084b7d1a1778d9d128504",
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.11": {
+      "verse": "34:1",
+      "arabicParagraph": 12,
+      "sourceArabic": "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "arabicCodepointRange": [
+        44,
+        90
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "göklerde ve yerde bulunanların hepsinin sahibi olan",
+          "range": [
+            6,
+            57
+          ],
+          "sha256": "3bd92a10342486c6be614cc35601f12a52c106fd3e41ba2139eef93c04c787ee",
+          "parentSHA256": "1fc4187e701cae59a2f7b9d78cf29e70c4163a4bf4f34be684960d0834ad6eff",
+          "priorReaderVerbatimOffsets": [
+            276,
+            636,
+            4950,
+            7496
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/34"
+        }
+      ]
+    },
+    "Q1.12": {
+      "verse": "34:1",
+      "arabicParagraph": 13,
+      "sourceArabic": "وَلَهُ الْحَمْدُ فِي الْآخِرَةِ",
+      "arabicCodepointRange": [
+        15,
+        46
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "Ahirette de hamd O’na mahsustur",
+          "range": [
+            77,
+            108
+          ],
+          "sha256": "7446ba50c2827d9d97bb757562e157f4fecd4c2abac27ea042b45bee73edb3cb",
+          "parentSHA256": "1fc4187e701cae59a2f7b9d78cf29e70c4163a4bf4f34be684960d0834ad6eff",
+          "priorReaderVerbatimOffsets": [
+            347,
+            707,
+            5021,
+            7567
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/34"
+        }
+      ]
+    },
+    "Q1.13": {
+      "verse": "34:1",
+      "arabicParagraph": 13,
+      "sourceArabic": "مَالِكِ يَوْمِ الدِّينِ",
+      "arabicCodepointRange": [
+        154,
+        177
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "1:4",
+          "rowID": "4",
+          "text": "Din (hesap) gününün mâlikidir",
+          "range": [
+            0,
+            29
+          ],
+          "sha256": "5d4fd42c0cd20c49f53e26ed39319682e7d7bd0fe47eb790e3dcf2cb27f6e750",
+          "parentSHA256": "e68039c2dd97e6b2a0b893f924aafe853e74841343fed51cd0260ed4f3f56222",
+          "priorReaderVerbatimOffsets": [
+            5282
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/1"
+        }
+      ]
+    },
+    "Q1.14": {
+      "verse": "34:1",
+      "arabicParagraph": 14,
+      "sourceArabic": "ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِعْ عَلَيْهِ صَبْرًا",
+      "arabicCodepointRange": [
+        406,
+        458
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "18:82",
+          "rowID": "2222",
+          "text": "İşte, hakkında sabredemediğin şeylerin iç yüzü budur",
+          "range": [
+            270,
+            322
+          ],
+          "sha256": "725dbe30b0cd27523e680db9176bda409b4fa9d8f16d99442ab88cee16b237eb",
+          "parentSHA256": "06aae158810f93c3cdcee38d3836f697ccddcebad46cbdd93b05ad12e3c8adb1",
+          "priorReaderVerbatimOffsets": [
+            6325
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/18"
+        }
+      ]
+    },
+    "Q1.15": {
+      "verse": "34:1",
+      "arabicParagraph": 15,
+      "sourceArabic": "إِنَّمَا نُمْلِي لَهُمْ لِيَزْدَادُوا إِثْمًا",
+      "arabicCodepointRange": [
+        160,
+        205
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "3:178",
+          "rowID": "471",
+          "text": "Onlara ancak günahlarını arttırmaları için fırsat veriyoruz",
+          "range": [
+            86,
+            145
+          ],
+          "sha256": "80f26793b2cfd6582c0e0859140ca67e10e28014b4b211d5b571534a8c213992",
+          "parentSHA256": "e27637ce7d8c6280ccdcd92c0c10e684ea0e971c901b1f35a04fb1f3ab15f3d7",
+          "priorReaderVerbatimOffsets": [
+            5863
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/3"
+        }
+      ]
+    },
+    "Q1.16": {
+      "verse": "34:1",
+      "arabicParagraph": 16,
+      "sourceArabic": "يَوْمَ يَدْعُوكُمْ فَتَسْتَجِيبُونَ بِحَمْدِهِ",
+      "arabicCodepointRange": [
+        44,
+        90
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "17:52",
+          "rowID": "2081",
+          "text": "Allah sizi çağıracağı gün, kendisine hamdederek çağrısına uyarsınız",
+          "range": [
+            0,
+            67
+          ],
+          "sha256": "257cc082a6c4cbd859f7505a1ec3853773eb9daca4aadfc2e0ab273e4da04f8f",
+          "parentSHA256": "b05d5d2a38e8d185fcd2249cb994a9b77775811ae60f956199e028cc8f522c33",
+          "priorReaderVerbatimOffsets": [
+            6571
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/17"
+        }
+      ]
+    },
+    "H1.3": {
+      "verse": "34:1",
+      "arabicParagraph": 17,
+      "sourceArabic": "ولا يهلك على الله إلا هالك",
+      "arabicCodepointRange": [
+        392,
+        418
+      ],
+      "selections": [
+        {
+          "edition": "fawaz_tur_muslim",
+          "kind": "published-hadith",
+          "reference": "Ṣaḥīḥ Muslim 131b",
+          "rowID": "339",
+          "text": "Allah'a karşı (isyana) aşırı düşkün olanlardan başkası da helak olmaz",
+          "range": [
+            199,
+            268
+          ],
+          "sha256": "975e20a0ab20c0c858f30abd60d75527c50203fcaaec7443dd4832539532bbf9",
+          "parentSHA256": "6a857c7bea99ac83b26913ee02eacb2e050fd07d61fb41033486196f579d8f78",
+          "priorReaderVerbatimOffsets": [
+            7084
+          ],
+          "quoteScopedPublisherNote": "",
+          "arabicWitnessSHA256": "49ab379666571be6cf5ef4f07b6f68de8183420801538230646a6deaee3a1004",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.17": {
+      "verse": "34:1",
+      "arabicParagraph": 19,
+      "sourceArabic": "وَهُوَ الْحَكِيمُ الْخَبِيرُ",
+      "arabicCodepointRange": [
+        138,
+        166
+      ],
+      "selections": [
+        {
+          "edition": "turkish_shahin",
+          "kind": "published-quran",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "O, hikmet sahibidir, (her şeyden) haberi olandır",
+          "range": [
+            110,
+            158
+          ],
+          "sha256": "251c5bad087a353e72ef1f2353ba83a847ad0c5a64549e847bae7d6b807e3a09",
+          "parentSHA256": "1fc4187e701cae59a2f7b9d78cf29e70c4163a4bf4f34be684960d0834ad6eff",
+          "priorReaderVerbatimOffsets": [
+            380,
+            740,
+            5054,
+            7600
+          ],
+          "quoteScopedPublisherNote": "",
+          "publisherFootnotes": "",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/en/browse/turkish_shahin/34"
+        }
+      ]
+    }
+  },
+  "sourceNotes": [
+    "18:1 Ruvvâd Tercüme Merkezinin, 9:124 Türkiye Diyanet Vakfının mealindendir. Diğer âyetler Ali Özek ve arkadaşlarının mealinden aktarılmıştır. Âyet alıntılarındaki parantez içi ifadeler ilgili meallere aittir.",
+    "İbn Mâce 3803, önceki Türkçe okuyucuda olduğu gibi rivayetin anlamı aktarılarak verilmiştir. Müslim 131b’nin son cümlesi önceki okuyucudaki Türkçe hadis alıntısıyla aynıdır; (isyana) açıklaması Türkçe çeviriye aittir.",
+    "İbn Mâce 3803 için el-Elbânî hasen değerlendirmesinde bulunmuştur. Dârüsselâm baskısında bu rivayet zayıf olarak değerlendirilir.",
+    "[Ali Özek ve arkadaşlarının meali](https://quranenc.com/en/browse/turkish_shahin/34).",
+    "[Ruvvâd Tercüme Merkezinin meali](https://quranenc.com/en/browse/turkish_rwwad/18).",
+    "[Türkiye Diyanet Vakfının Tevbe 9:124 meali](https://kuran.diyanet.gov.tr/mushaf/kuran-meal-1/tevbe-suresi-9/ayet-123/diyanet-vakfi-meali-4)."
+  ],
+  "indirectHadith": [
+    {
+      "reference": "Muslim 131a",
+      "paragraph": 17,
+      "recordIndex": 337,
+      "arabicNumber": "131.01",
+      "arabicTextSHA256": "4e7d427579cbbdff3b18fce89b36754091809d2f71fc42be70c1d7b5c8aa44bd"
+    },
+    {
+      "reference": "Bukhari 4712",
+      "paragraph": 18,
+      "recordIndex": 4727,
+      "arabicNumber": "4712",
+      "arabicTextSHA256": "239dabf8ec5c8784e37555298a3ccef792aeb979d276d21d76d37cb2e76415b7"
+    },
+    {
+      "reference": "Bukhari 3207",
+      "paragraph": 21,
+      "recordIndex": 3218,
+      "arabicNumber": "3207",
+      "arabicTextSHA256": "648a91f0453bd1e929a80f89be8890a0a4f2d8f7581da8f81efd109412601b2e"
+    }
+  ],
+  "hadithSourceNotes": {
+    "Ibn Majah 3803": {
+      "ArabicCompleteUnitSHA256": "4947662db6746be58e98765a1a7a154eb9b265321ed084b7d1a1778d9d128504",
+      "dossierSHA256": "fc48abb03b4bbd5319b39fcbfa22708e48324a39d2794e1aadd6141a279f36d2",
+      "references": [
+        "https://sunnah.com/ibnmajah:3803"
+      ],
+      "turkishArchiveComparator": {
+        "reference": "fawaz tur-ibnmajah 3803",
+        "sourceArchiveSHA256": "d3a03b59290ad48216ddbc05cbdbd8a030bb76a4728c228ffbec20e30b7b9d70",
+        "sourceUse": "Both direct Turkish formulations and the Diyanet Hadislerle İslâm counterpart were consulted for sense. Neither direct rendering is reproduced in this passage. The existing project paraphrase supplies both indirect clauses."
+      }
+    },
+    "Muslim 131b": {
+      "recordIndex": 338,
+      "arabicNumber": "131.02",
+      "arabicTextSHA256": "49ab379666571be6cf5ef4f07b6f68de8183420801538230646a6deaee3a1004",
+      "reference": "https://sunnah.com/muslim:131b"
+    }
+  }
+}
