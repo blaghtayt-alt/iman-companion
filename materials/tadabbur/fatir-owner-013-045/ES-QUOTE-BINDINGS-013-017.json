@@ -1,0 +1,74 @@
+{
+  "language": "es",
+  "arabicSectionsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "editions": {
+    "Noor": {
+      "sha256": "6675fe79f9f65ef5dd49a1f038c2f05f722f93f28c251c70605c60651d0666ed",
+      "edition": "QuranEnc Spanish, Latin America; spanish_montada_latin v1.0.1-csv.1"
+    },
+    "Garcia": {
+      "sha256": "c44b0eb1da043301b77891bc3b53a6da4a8e2ba5bf365a384423ec4b0a933da5",
+      "edition": "QuranEnc, Isa García; spanish_garcia v1.0.2-csv.1"
+    },
+    "HadeethEnc": {
+      "sha256": "0891849b88babecd6e4fb6c51b50702ff05f139f95d2a53fc6a926951022cff1",
+      "edition": "HadeethEnc Spanish v1.23.0, 22 June 2026"
+    },
+    "Colombo": {
+      "work": "Sahih Muslim by Imam Muslim ibn al-Hajjaj",
+      "translator": "Abdu Rahman Colombo al-Yerrahi; preface says based initially on Abdul Hamid Siddiqi English version and compared with Arabic.",
+      "publisher": "Oficina de Cultura y Difusión Islámica, Argentina",
+      "url": "https://d1.islamhouse.com/data/es/ih_books/parts/Sahih_Muslim/es_02_Los_funerales_en_el_Islam.pdf",
+      "pdf": {
+        "bytes": 50830963,
+        "sha256": "288d066f2ec52d3f6178bc2596ad8434c1d9b29dfafd80bb2af07ecdfe02fe8a"
+      },
+      "projection": {
+        "sha256": "8d44643f4aac6faa1ce9601547560fa09bb989bd5dba2ef5d71a2815baec7626"
+      },
+      "pageBase": 1,
+      "projectionNorm": "Collapse whitespace and strip outside text; printed words and accents retained."
+    },
+    "Hisnul": {
+      "work": "La Fortaleza del Musulmán, Saʿīd ibn ʿAlī ibn Wahf al-Qaḥṭānī",
+      "translator": "Álvaro Hernández Hernández",
+      "pdf": {
+        "sha256": "b186938d15fd61a4f1be3a306338f728204a2ca60eba58b2254bada80d2f98ff"
+      },
+      "pageText": {
+        "sha256": "b9c5d34c2d4b83028597d30052dbc3eb4bd14b923ea73222cae84c07d03b9767"
+      },
+      "sourceFit": {
+        "sha256": "ec645acb8bd6161e9acd61151f83ca49d78086faf383dfc68c57cd16d4b4f9f0"
+      }
+    }
+  },
+  "verses": {
+    "35:13": {
+      "reader": "ES-FINAL-013.md",
+      "sha256": "f4143f9b7b4dd90a10604d5329fb46bc35a2e836e8738c5749b91bb8b76b4f58",
+      "quotations": {}
+    },
+    "35:14": {
+      "reader": "ES-FINAL-014.md",
+      "sha256": "3205d70335a564ee04bbcdd7ebccac849129ca031648ccbc1f8ae481633ed9ca",
+      "quotations": {}
+    },
+    "35:15": {
+      "reader": "ES-FINAL-015.md",
+      "sha256": "7deec2ec1075636c7971b7ae7f229ebe84b36374232b6fdbdefe8db10871c260",
+      "quotations": {}
+    },
+    "35:16": {
+      "reader": "ES-FINAL-016.md",
+      "sha256": "4e1dcf336eddbb31906d262ea73f086d0a473891bc84dbba2143d8cf3e465fa6",
+      "quotations": {}
+    },
+    "35:17": {
+      "reader": "ES-FINAL-017.md",
+      "sha256": "98298e49e79b8968cf217d02526e6821ea76f154173409c320926676e501b62d",
+      "quotations": {}
+    }
+  },
+  "scope": "The Spanish rendering in 35:16 of the visitor’s allegation is indirect speech based on the verified Arabic. No verbatim Spanish witness is claimed for it."
+}
