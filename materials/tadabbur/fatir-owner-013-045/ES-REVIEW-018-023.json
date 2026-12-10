@@ -1,0 +1,153 @@
+{
+  "scope": "Spanish Fāṭir 35:18–23",
+  "decision": "AGREE",
+  "model": "gpt-6.2-astra",
+  "reasoningEffort": "xhigh",
+  "reviewerIndependentOfAuthor": true,
+  "reviewType": "Independent AI editorial review",
+  "readerSHA256": "a551c17aa48ed9be92bace4125a88949254a288551857792b2fa20db3963a82a",
+  "bindingSHA256": "4fad4d1691bc508bd240983015eff29584e97691ab780df26d7010657d206575",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "perAyahChecks": {
+    "18": {
+      "paragraphs": 5,
+      "sourceOccurrences": 10
+    },
+    "19": {
+      "paragraphs": 4,
+      "sourceOccurrences": 4
+    },
+    "20": {
+      "paragraphs": 3,
+      "sourceOccurrences": 2
+    },
+    "21": {
+      "paragraphs": 5,
+      "sourceOccurrences": 5
+    },
+    "22": {
+      "paragraphs": 4,
+      "sourceOccurrences": 3
+    },
+    "23": {
+      "paragraphs": 3,
+      "sourceOccurrences": 2
+    }
+  },
+  "bilingualPass": "Reconciled the 24 paragraphs to the Arabic, including the examples, contrasts, qualifiers, attribution, blessings and destinations of the citations. Verified the following changes on the revised reader.",
+  "targetLanguagePass": "Read the assembled Spanish separately, including the comparisons, shifts in addressee, punctuation at quoted boundaries, the hadith paraphrases and the three publisher notes. The account is intelligible as a standalone Spanish passage.",
+  "decisions": [
+    {
+      "scope": "35:18 ¶1",
+      "decision": "AGREE",
+      "checkedWording": "puede afectar a personas",
+      "reason": "The Arabic describes collective exposure without asserting equal severity."
+    },
+    {
+      "scope": "35:18 ¶3",
+      "decision": "AGREE",
+      "checkedWording": "seguir a otros cuando hacerlo contradiga un mandato de Al-lah",
+      "reason": "The condition modifies following others; the warning, three motives and accountability remain."
+    },
+    {
+      "scope": "35:20 ¶1",
+      "decision": "AGREE",
+      "checkedWording": "entre quien no ve y quien ve",
+      "reason": "The contrast is physical sight, with no suggestion of clairvoyance."
+    },
+    {
+      "scope": "35:21 ¶1",
+      "decision": "AGREE",
+      "checkedWording": "a quien no ve con quien ve",
+      "reason": "The same sight metaphor carries into the contrasting paths and their destinations."
+    },
+    {
+      "scope": "35:21 ¶2",
+      "decision": "AGREE",
+      "checkedWording": "tener presente lo que espera alcanzar en la otra vida",
+      "reason": "Retains the believer’s hope for the hereafter and the possibility of grief."
+    },
+    {
+      "scope": "35:22 ¶1",
+      "decision": "AGREE",
+      "checkedWording": "Si la fe apenas se refleja en sus obras y hace poco bien pese a estar en condiciones de hacerlo",
+      "reason": "The sign is weakness in conduct and in extending good despite ability, without presupposing a decline over time."
+    },
+    {
+      "scope": "35:22 ¶2",
+      "decision": "AGREE",
+      "checkedWording": "la retienen, y así la gente puede aprovecharla",
+      "reason": "People benefit as a result of the land retaining rain; the land is not assigned an intention."
+    },
+    {
+      "scope": "35:22 ¶4",
+      "decision": "AGREE",
+      "checkedWording": "merece mayor atención y tiempo la persona que se acerca buscando guía que la que se aparta",
+      "reason": "The seeker takes priority; the other person may yet receive guidance."
+    },
+    {
+      "scope": "35:23 ¶1",
+      "decision": "AGREE",
+      "checkedWording": "Al Mensajero ﷺ se le ha encomendado",
+      "reason": "The second prophetic blessing in the owner’s paragraph is retained."
+    },
+    {
+      "scope": "35:23 ¶3",
+      "decision": "AGREE",
+      "checkedWording": "cumplió el mandato de Al-lah de transmitir el mensaje y advertir a la gente",
+      "reason": "The mandate comprises both conveying the message and warning, regardless of how many respond."
+    },
+    {
+      "scope": "Reader credits",
+      "decision": "AGREE",
+      "checkedWording": "salvo 35:12, que conserva la traducción de Noor International para Latinoamérica",
+      "reason": "Distinguishes the earlier approved 35:12 source from García and credits the Spanish hadith edition separately."
+    }
+  ],
+  "verifiedSources": {
+    "orderedOccurrenceCount": 26,
+    "publishedQuranSelections": 29,
+    "publishedHadithSelections": 1,
+    "contextualArabicWordGlosses": 2,
+    "verbatimPublisherNotes": [
+      "67:22",
+      "2:221",
+      "35:23"
+    ],
+    "editions": {
+      "spanish_garcia": {
+        "version": "v1.0.2-csv.1",
+        "archiveSHA256": "c44b0eb1da043301b77891bc3b53a6da4a8e2ba5bf365a384423ec4b0a933da5"
+      },
+      "spanish_montada_latin": {
+        "version": "v1.0.1-csv.1",
+        "archiveSHA256": "6675fe79f9f65ef5dd49a1f038c2f05f722f93f28c251c70605c60651d0666ed"
+      }
+    },
+    "hadith": {
+      "edition": "HadeethEnc Español v1.23.0",
+      "id": "3695",
+      "reference": "at-Tirmidhī 2320",
+      "field": "hadith_text",
+      "range": [
+        111,
+        261
+      ],
+      "archiveSHA256": "0891849b88babecd6e4fb6c51b50702ff05f139f95d2a53fc6a926951022cff1",
+      "finding": "Verified the water clause against the published field and the earlier Spanish Fāṭir quotation. The two further hadith references are attributed, unquoted summaries."
+    },
+    "indirectHadith": [
+      {
+        "verse": "35:22",
+        "paragraph": 2,
+        "reference": "Al-Bukhārī 79 · Muslim 2282"
+      },
+      {
+        "verse": "35:23",
+        "paragraph": 3,
+        "reference": "Al-Bukhārī 5705 · Muslim 220"
+      }
+    ]
+  }
+}

@@ -39,7 +39,7 @@ The French translation now covers all 220 commentary paragraphs in verses 13–4
 
 [Verses 13–17](DE-FINAL-013-017.md) passed independent Arabic-to-German comparison and a separate German reading. See the [quotation bindings](DE-QUOTE-BINDINGS-013-017.json) and [review](DE-REVIEW-013-017.json).
 
-German verses 28–45, Spanish verses 18–45 and the other 15 target languages are pending. The [quotation index](QUOTE-INDEX.json) and [translation references](TRANSLATION-REFERENCES.json) cover the full submitted Arabic and the 19 target languages.
+German verses 28–45, Spanish verses 24–45 and the other 15 target languages are pending. The [quotation index](QUOTE-INDEX.json) and [translation references](TRANSLATION-REFERENCES.json) cover the full submitted Arabic and the 19 target languages.
 
 
 ### German verses 18–23
@@ -53,3 +53,7 @@ German verses 28–45, Spanish verses 18–45 and the other 15 target languages 
 ### Spanish verses 13–17
 
 [13](ES-FINAL-013.md) · [14](ES-FINAL-014.md) · [15](ES-FINAL-015.md) · [16](ES-FINAL-016.md) · [17](ES-FINAL-017.md) · [Quotation bindings](ES-QUOTE-BINDINGS-013-017.json) · [Independent review](ES-INDEPENDENT-REVIEW-013-017.json)
+
+### Spanish verses 18–23
+
+[Spanish reader](ES-FINAL-018-023.md) · [Quotation bindings](ES-QUOTE-BINDINGS-018-023.json) · [Independent review](ES-REVIEW-018-023.json)
