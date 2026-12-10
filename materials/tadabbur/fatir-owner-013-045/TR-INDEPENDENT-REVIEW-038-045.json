@@ -1,0 +1,40 @@
+{
+  "decision": "AGREE",
+  "locale": "tr",
+  "scope": "Turkish Fāṭir 35:38–45",
+  "reviewer": {
+    "role": "Independent Arabic–Turkish and standalone Turkish AI reviewer"
+  },
+  "readerSHA256": "97453084dece46c53f364781528d2155f01a162a6720c2eccb8b2186b4c366ee",
+  "bindingsSHA256": "50c33d6e639a39ca7b29d2b0652704082f933101cc7621f8f587b50d299f55a7",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:38": 2,
+    "35:39": 9,
+    "35:40": 8,
+    "35:41": 7,
+    "35:42": 8,
+    "35:43": 22,
+    "35:44": 5,
+    "35:45": 10
+  },
+  "boundOccurrences": 94,
+  "checkedSourceSelections": {
+    "TR-FATIR-038-SLICES.private.json": "ffaf4c3528bcf3b1b7ac0ba0a39a01c30bf8bb34287ced9cbe3fd4dd8d3170bb",
+    "TR-FATIR-039-SLICES.private.json": "827cb6408aa3782a15ff0323b834360c9afd5ea4676ada4176a927e6f18ea3a1",
+    "TR-FATIR-040-SLICES.private.json": "2967acb4c48703efa4a840a0918191760b1890dd101693d296127c801763b4a3",
+    "TR-FATIR-041-SLICES.private.json": "c937f06ea87962a0c7fce783f1235a4f33d0a3b2a73f1b30d6eaceb833cac959",
+    "TR-FATIR-042-SLICES.private.json": "792d1c9d95a635920e0baf8c7c3dcd756f733d327e382d056bb82a48aeee9e37",
+    "TR-FATIR-043-SLICES.private.json": "68ebb747c792d9e12125c09c313692b91070f091fb14d221823292e7e93f6366",
+    "TR-FATIR-044-SLICES.private.json": "f97d1d2c187f2d2774c44361909fff68ffd72318ac04f8f00fb4c5317135b69b",
+    "TR-FATIR-045-SLICES.private.json": "1908332ba8b059fde955a20c8c893549f404917133ca9da9836e8da900e8a573"
+  },
+  "checks": {
+    "bilingual": "Compared each complete paragraph to the owner Arabic for argument, qualifications, agency, examples and quoted versus indirect speech.",
+    "standalone": "Read the connected target text apart from the Arabic and rechecked the agreed edits in the final wording.",
+    "placements": "Replayed Arabic quotation offsets, rendered quote presence in the intended paragraph, and stored source selections and text hashes.",
+    "specific": "Distinguished the people who refused revelation, the historically Christian Byzantines, criminal accusations against chastity, and the two readings of people hating themselves. Verified separate publishers on 2:221, 6:157 and 35:42, the relative timing in Bukhari 3124, the reported speaker Waraqah, Tirmidhi and al-Albani on Tirmidhi 2654 and the subjective expectation around victory."
+  }
+}

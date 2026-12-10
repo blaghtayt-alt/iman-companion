@@ -202,3 +202,7 @@ Japanese commentary for 35:13–45 is complete.
 - [Final reader](ID-FINAL-031-032.md) · [Quotation bindings](ID-QUOTE-BINDINGS-031-032.json) · [Independent review](ID-INDEPENDENT-REVIEW-031-032.json)
 
 The Russian 35:31–37 quotation binding and review reflect a corrected publisher credit for Bukhārī 3350. The Russian reader text is identical.
+
+## Turkish · Fāṭir 35:38–45
+
+- [Final reader](TR-FINAL-038-045.md) · [Quotation bindings](TR-QUOTE-BINDINGS-038-045.json) · [Independent review](TR-INDEPENDENT-REVIEW-038-045.json)
