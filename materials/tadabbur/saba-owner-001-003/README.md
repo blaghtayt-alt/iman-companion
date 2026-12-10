@@ -81,3 +81,8 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 - [Final Simplified Chinese reader](ZH-FINAL-001.md)
 - [Exact quotation bindings](ZH-QUOTE-BINDINGS-001.json)
 - [Independent bilingual and standalone Chinese review](ZH-REVIEW-001.json)
+
+## Bengali · Sabaʾ 34:2–3
+
+- [34:2 final reader](BN-FINAL-002.md) · [quotation bindings](BN-QUOTE-BINDINGS-002.json) · [independent review](BN-REVIEW-002.json)
+- [34:3 final reader](BN-FINAL-003.md) · [quotation bindings](BN-QUOTE-BINDINGS-003.json) · [independent review](BN-REVIEW-003.json)
