@@ -160,3 +160,7 @@ Japanese commentary for 35:13–45 is complete.
 
 - [35:13–18 final reader](TR-FINAL-013-018.md) · [Quotation bindings](TR-QUOTE-BINDINGS-013-018.json) · [Independent review](TR-REVIEW-013-018.json)
 - [35:19–23 final reader](TR-FINAL-019-023.md) · [Quotation bindings](TR-QUOTE-BINDINGS-019-023.json) · [Independent review](TR-REVIEW-019-023.json)
+
+## Russian · Fāṭir 35:24–30
+
+- [Final reader](RU-FINAL-024-030.md) · [Quotation bindings](RU-QUOTE-BINDINGS-024-030.json) · [Independent review](RU-INDEPENDENT-REVIEW-024-030.json)
