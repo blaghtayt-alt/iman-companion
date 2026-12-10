@@ -184,3 +184,21 @@ Japanese commentary for 35:13–45 is complete.
 ## Indonesian · Fāṭir 35:24–27
 
 - [Final reader](ID-FINAL-024-027.md) · [Quotation bindings](ID-QUOTE-BINDINGS-024-027.json) · [Independent review](ID-INDEPENDENT-REVIEW-024-027.json)
+
+## Russian · Fāṭir 35:38–45
+
+- [Final reader](RU-FINAL-038-045.md) · [Quotation bindings](RU-QUOTE-BINDINGS-038-045.json) · [Independent review](RU-INDEPENDENT-REVIEW-038-045.json)
+
+## Turkish · Fāṭir 35:31–37
+
+- [Final reader](TR-FINAL-031-037.md) · [Quotation bindings](TR-QUOTE-BINDINGS-031-037.json) · [Independent review](TR-INDEPENDENT-REVIEW-031-037.json)
+
+## Indonesian · Fāṭir 35:28–30
+
+- [Final reader](ID-FINAL-028-030.md) · [Quotation bindings](ID-QUOTE-BINDINGS-028-030.json) · [Independent review](ID-INDEPENDENT-REVIEW-028-030.json)
+
+## Indonesian · Fāṭir 35:31–32
+
+- [Final reader](ID-FINAL-031-032.md) · [Quotation bindings](ID-QUOTE-BINDINGS-031-032.json) · [Independent review](ID-INDEPENDENT-REVIEW-031-032.json)
+
+The Russian 35:31–37 quotation binding and review reflect a corrected publisher credit for Bukhārī 3350. The Russian reader text is identical.

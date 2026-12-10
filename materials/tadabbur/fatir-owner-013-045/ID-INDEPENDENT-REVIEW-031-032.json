@@ -1,0 +1,28 @@
+{
+  "decision": "AGREE",
+  "locale": "id",
+  "scope": "Indonesian Fāṭir 35:31–32",
+  "reviewer": {
+    "role": "Independent Arabic–Indonesian and standalone Indonesian AI reviewer"
+  },
+  "readerSHA256": "3eb94db3e45986d0dbf037a1980e7c7279b6c98e9502c5151d6531108f784aeb",
+  "bindingsSHA256": "1fddeff66ff2d20d1c5561076e8ff1c6cc02de775e5fab4bdd8ae8599dfdf9d0",
+  "ownerSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:31": 3,
+    "35:32": 10
+  },
+  "boundOccurrences": 18,
+  "checkedSourceSelections": {
+    "ID-QURAN-SELECTIONS-031-032.private.json": "a362628d2284e231b93456ba4b7b81572b51d1e7db43f77eb0bc888edff6b5ed",
+    "ID-HADITH-WITNESSES-031-032.private.json": "515840ba72a933349c065c97e391ea98e58c5db304718f0bb1960440b5fca56f"
+  },
+  "checks": {
+    "bilingual": "Compared each complete paragraph to the owner Arabic for argument, qualifications, agency, examples and quoted versus indirect speech.",
+    "standalone": "Read the connected target text apart from the Arabic and rechecked the agreed edits in the final wording.",
+    "placements": "Replayed Arabic quotation offsets, rendered quote presence in the intended paragraph, and stored source selections and text hashes.",
+    "specific": "Checked the inclusive and restricted readings of the three groups and the semantic difference between those drawn near and those striving to draw near. Retained 5:48 note [281], 35:32 note [715] and the actual 817 and 3375 report boundaries."
+  }
+}

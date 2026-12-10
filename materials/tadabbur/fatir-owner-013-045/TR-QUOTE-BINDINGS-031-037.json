@@ -1,0 +1,2930 @@
+{
+  "scope": "Turkish Fāṭir 35:31–37",
+  "readerSHA256": "d7b2203d4553260344e2d3e52cb5527266aa7183568a55cfbd7e2369ad07e30a",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "sourceNotes": [
+    "Kur’an alıntılarında [Rowwad Çeviri Merkezi’nin Türkçe meali](https://quranenc.com/tr/browse/turkish_rwwad/35/31) (QuranEnc, 1.0.4) kullanılmıştır. Fâtır 35:34’te hüznün giderildiğini bildiren kısım, 35:35’ten alıntılar, Nûr 24:35 ve Fâtır 35:30’un ikinci cümlesi [Dr. Ali Özek ve arkadaşlarının mealinden](https://quranenc.com/tr/browse/turkish_shahin/35/34) (1.0.0) alınmıştır. […] işareti, çevirinin dışında bırakılan ara sözleri gösterir.",
+    "Yayımlanmış Türkçe hadis alıntıları [HadeethEnc Türkçe](https://hadeethenc.com/tr) 1.71.0 sürümündendir. Arapça kaynaktan bu çalışma için çevrilen rivayetler geçtikleri yerde belirtilmiştir.",
+    "Ümmü Seleme’nin hicreti İbn Hişâm’ın Sîre’sinden, yoksul muhacirlerin cennete önce girmesi Müslim 2979’dan anlam olarak aktarılmıştır. İbn Hibbân 974’te hazn kelimesi zorluğu, kök anlamıyla engebeli araziyi ifade eder."
+  ],
+  "editions": {
+    "turkish_rwwad": {
+      "edition": "turkish_rwwad",
+      "archiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+      "archiveURL": "https://quranenc.com/downloads/csv/turkish_rwwad_v1.0.4-csv.1.csv",
+      "version": "1.0.4",
+      "translator": "Rowwad Translation Center",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/en/browse/turkish_rwwad"
+    },
+    "hadeethenc_tr_v1.71.0": {
+      "edition": "HadeethEnc Türkçe",
+      "version": "1.71.0",
+      "archiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+      "updated": "2026-09-20 09:37:41",
+      "sourceURL": "https://hadeethenc.com/tr",
+      "versionCheckURL": "https://hadeethenc.com/en/check/tr/v1.71.0",
+      "conditionsURL": "https://hadeethenc.com/en",
+      "sourceCredit": "Hadis tercümeleri: HadeethEnc, Türkçe, sürüm 1.71.0 (20.09.2026).",
+      "scope": "Retain exact attributed excerpt and its version; render separate project meaning where a different interpretive wording is necessary."
+    },
+    "turkish_shahin": {
+      "edition": "turkish_shahin",
+      "archiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+      "archiveURL": "https://quranenc.com/downloads/csv/turkish_shahin_v1.0.0-csv.1.csv",
+      "version": "1.0.0",
+      "translator": "Dr. Ali Özek ve arkadaşları",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/en/browse/turkish_shahin",
+      "format": "SQLite verified same published edition",
+      "csvArchiveSHA256": "76fadcffdd6de4a3b1dfaca11070cc67986645e7e78a1dc465702f0b3ebe5efe"
+    }
+  },
+  "occurrences": {
+    "Q31-01": {
+      "verse": "35:31",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        136,
+        196
+      ],
+      "sourceArabic": "وَالَّذِي أَوْحَيْنَا إِلَيْكَ مِنَ الْكِتَابِ هُوَ الْحَقُّ",
+      "selections": [
+        {
+          "text": "Sana vahyettiğimiz kitap (Kur’an),",
+          "range": [
+            0,
+            34
+          ],
+          "parentSHA256": "998b690d62a15ca6fa2cf0e1093ffacc3d40210d95663bbdcf65c05fa86df68f",
+          "sha256": "1a93f8106ea2c1eae7cdf8c80343b95aa536ca4aff9ad6de1e88e19516bdc8f6",
+          "edition": "turkish_rwwad",
+          "reference": "35:31",
+          "rowID": "3691",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:31",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            77573,
+            77827
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "hak kitaptır.",
+          "range": [
+            66,
+            79
+          ],
+          "parentSHA256": "998b690d62a15ca6fa2cf0e1093ffacc3d40210d95663bbdcf65c05fa86df68f",
+          "sha256": "15678f79d8f074e149436407b697e782bab2e09ceadaf765eeb4f5f062fceae1",
+          "edition": "turkish_rwwad",
+          "reference": "35:31",
+          "rowID": "3691",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:31",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            77639,
+            77893
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Sana vahyettiğimiz kitap (Kur’an), […] hak kitaptır.”"
+    },
+    "Q31-02": {
+      "verse": "35:31",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        222,
+        226
+      ],
+      "sourceArabic": "هُوَ",
+      "selections": [
+        {
+          "kind": "lexical-example",
+          "text": "هُوَ",
+          "reference": "Fâtır 35:31 (Arapça dil örneği)",
+          "sourceArabic": "هُوَ",
+          "scope": "The separating pronoun itself, discussed as Arabic."
+        }
+      ],
+      "display": "“هُوَ”"
+    },
+    "Q31-03": {
+      "verse": "35:31",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        14,
+        46
+      ],
+      "sourceArabic": "مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ",
+      "selections": [
+        {
+          "text": "kendinden öncekini tasdik eden",
+          "range": [
+            35,
+            65
+          ],
+          "parentSHA256": "998b690d62a15ca6fa2cf0e1093ffacc3d40210d95663bbdcf65c05fa86df68f",
+          "sha256": "baf704b2cc7a68f104ce4fb5b852b1e2a7479ede055da5f36a24ae324df9572f",
+          "edition": "turkish_rwwad",
+          "reference": "35:31",
+          "rowID": "3691",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:31",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            77608,
+            77862
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“kendinden öncekini tasdik eden”"
+    },
+    "Q31-04": {
+      "verse": "35:31",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        222,
+        338
+      ],
+      "sourceArabic": "وَأَنْزَلْنَا إِلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ مِنَ الْكِتَابِ وَمُهَيْمِنًا عَلَيْهِ",
+      "selections": [
+        {
+          "text": "Kur’an’ı sana, önce gelen kitapları doğrulayıcı ve onların üzerine şahit olarak hak ile indirdik.",
+          "range": [
+            0,
+            97
+          ],
+          "parentSHA256": "fa517573375eaa74b74854c7bfba80a57c298521c0168fba172f48a431afb40b",
+          "sha256": "8fbace2ddb7f642011c960ce2580b674ecc3dc77474d26f7d5a8199bafaf77d0",
+          "edition": "turkish_rwwad",
+          "reference": "5:48",
+          "rowID": "717",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/5:48",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/5/48",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/5/48",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Kur’an’ı sana, önce gelen kitapları doğrulayıcı ve onların üzerine şahit olarak hak ile indirdik.”"
+    },
+    "Q31-05": {
+      "verse": "35:31",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        28,
+        71
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ بِعِبَادِهِ لَخَبِيرٌ بَصِيرٌ",
+      "selections": [
+        {
+          "text": "Şüphesiz Allah, (kullarından) hakkıyla haberdardır. Onları hakkıyla görür.",
+          "range": [
+            80,
+            154
+          ],
+          "parentSHA256": "998b690d62a15ca6fa2cf0e1093ffacc3d40210d95663bbdcf65c05fa86df68f",
+          "sha256": "8ad12333de00c26c92d6fa1b73f7e5991c365c77c428f292b68031600775a3e3",
+          "edition": "turkish_rwwad",
+          "reference": "35:31",
+          "rowID": "3691",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:31",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            77653
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/31",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Şüphesiz Allah, (kullarından) hakkıyla haberdardır. Onları hakkıyla görür.”"
+    },
+    "Q31-06": {
+      "verse": "35:31",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        253,
+        297
+      ],
+      "sourceArabic": "اللَّهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسَالَتَهُ",
+      "selections": [
+        {
+          "text": "Oysa Allah, peygamberliği kime vereceğini daha iyi bilir.",
+          "range": [
+            109,
+            166
+          ],
+          "parentSHA256": "8f314af6c3b1cb68899029823be866ad5351a05fd03d371070f5237c371b8031",
+          "sha256": "aa91940d261b2c4264eff35a7866a3c1ec561d2b0d586bf32f3d77be086eadc8",
+          "edition": "turkish_rwwad",
+          "reference": "6:124",
+          "rowID": "913",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/6:124",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/6/124",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            78570
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/6/124",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Oysa Allah, peygamberliği kime vereceğini daha iyi bilir.”"
+    },
+    "Q32-01": {
+      "verse": "35:32",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        109,
+        176
+      ],
+      "sourceArabic": "ثُمَّ أَوْرَثْنَا الْكِتَابَ الَّذِينَ اصْطَفَيْنَا مِنْ عِبَادِنَا",
+      "selections": [
+        {
+          "text": "Sonra bu kitaba, kullarımızdan seçtiğimizi mirasçı kılarız.",
+          "range": [
+            0,
+            59
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "838bde621515d5ee94936b839d3b3748dc4bc611763b32fc594b00470c6cb206",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79098
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Sonra bu kitaba, kullarımızdan seçtiğimizi mirasçı kılarız.”"
+    },
+    "Q32-02": {
+      "verse": "35:32",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        24,
+        46
+      ],
+      "sourceArabic": "أَوْرَثْنَا الْكِتَابَ",
+      "selections": [
+        {
+          "text": "bu kitaba,",
+          "range": [
+            6,
+            16
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "229d2d568e43fea88e7af40448f5ca285ad8dd38d4b74420602916e8796aa3d5",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79104
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "mirasçı kılarız.",
+          "range": [
+            43,
+            59
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "49f5c8b3a5d867ba712cea4a537748e602a2469297bd869dc6aaa918386595f8",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79141
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“bu kitaba, […] mirasçı kılarız.”"
+    },
+    "Q32-03": {
+      "verse": "35:32",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        84,
+        203
+      ],
+      "sourceArabic": "فَخَلَفَ مِنْ بَعْدِهِمْ خَلْفٌ وَرِثُوا الْكِتَابَ يَأْخُذُونَ عَرَضَ هَٰذَا الْأَدْنَىٰ وَيَقُولُونَ سَيُغْفَرُ لَنَا",
+      "selections": [
+        {
+          "text": "Onlardan sonra arkalarından kötü kimseler gelip yerlerine geçti. Kitaba da mirasçı oldular. Biz nasıl olsa bağışlanacağız diyerek, bu dünyanın geçici menfaatini alıyorlardı.",
+          "range": [
+            0,
+            173
+          ],
+          "parentSHA256": "31f45c06141d3f7bc0b94edd2efcd456d4e57bed6024322fd0834bf15f93de9a",
+          "sha256": "a024cadda8f046ad211fd13eedff4e550b7d7f5a55f5f27fceaf91b3c4829415",
+          "edition": "turkish_rwwad",
+          "reference": "7:169",
+          "rowID": "1123",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/7:169",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/7/169",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/7/169",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Onlardan sonra arkalarından kötü kimseler gelip yerlerine geçti. Kitaba da mirasçı oldular. Biz nasıl olsa bağışlanacağız diyerek, bu dünyanın geçici menfaatini alıyorlardı.”"
+    },
+    "S32-01": {
+      "verse": "35:32",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        451,
+        497
+      ],
+      "sourceArabic": "إن الله يرفع بهذا الكتاب أقوامًا ويضع به آخرين",
+      "selections": [
+        {
+          "text": "Allah bu Kur’an’la bazı kavimleri yükseltir, bazılarını da alçaltır.",
+          "range": [
+            123,
+            191
+          ],
+          "parentSHA256": "bae53fee8334beb3c8d86a50168c383a29a691b769356344a89c4f9374cd574a",
+          "sha256": "1c2cb53733416ecd167a662be0f5a5d95200966063f488cf94daf5c665f07ded",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "10119",
+          "parentPointer": "row:10119/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "be90968ee73971db3f5c9f35694a0039df2700163b781a9f620311921036c3b4",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/10119",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Müslim rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79839
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/10119",
+          "reference": "Müslim 817"
+        }
+      ],
+      "display": "“Allah bu Kur’an’la bazı kavimleri yükseltir, bazılarını da alçaltır.”"
+    },
+    "Q32-04": {
+      "verse": "35:32",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        99,
+        201
+      ],
+      "sourceArabic": "فَمِنْهُمْ ظَالِمٌ لِنَفْسِهِ وَمِنْهُمْ مُقْتَصِدٌ وَمِنْهُمْ سَابِقٌ بِالْخَيْرَاتِ بِإِذْنِ اللَّهِ",
+      "selections": [
+        {
+          "text": "Onlardan (insanlardan) kimi kendisine zulmeder, kimi ortadadır, kimi de Allah’ın izniyle hayırlarda öne geçmek için yarışır.",
+          "range": [
+            60,
+            184
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "052561c1642ea595102575074aa0058254ffbc1cb4a7489fb644e773f6e76e72",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79158,
+            80043
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Onlardan (insanlardan) kimi kendisine zulmeder, kimi ortadadır, kimi de Allah’ın izniyle hayırlarda öne geçmek için yarışır.”"
+    },
+    "Q32-05": {
+      "verse": "35:32",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        198,
+        261
+      ],
+      "sourceArabic": "أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَسَالَتْ أَوْدِيَةٌ بِقَدَرِهَا",
+      "selections": [
+        {
+          "text": "O, gökten su indirdi de dereler kendi ölçülerince dolup aktı",
+          "range": [
+            0,
+            60
+          ],
+          "parentSHA256": "3aef488a402d7bfeae3632ded479f6e7f5a307a131f71f3215cce2200b867ac0",
+          "sha256": "c1693bb5c45b404a62391f3dbaff41fcd735d2a8d0cfec57d1d25646cf54b1e7",
+          "edition": "turkish_rwwad",
+          "reference": "13:17",
+          "rowID": "1724",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/13:17",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/13/17",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/13/17",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“O, gökten su indirdi de dereler kendi ölçülerince dolup aktı”"
+    },
+    "Q32-06": {
+      "verse": "35:32",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        312,
+        342
+      ],
+      "sourceArabic": "جَنَّاتُ عَدْنٍ يَدْخُلُونَهَا",
+      "selections": [
+        {
+          "text": "(Onların mükâfatı), içine girecekleri Adn Cennetleri'dir.",
+          "range": [
+            0,
+            57
+          ],
+          "parentSHA256": "866f4de28adf4bfa778ef86001bd5c7a41bd42a4e259d0cb0c21a820f5f3190d",
+          "sha256": "f9b2044ac9ed325a3157b05215ce2cfe069dc09f93dd7ba2c325a8ffc8eeb200",
+          "edition": "turkish_rwwad",
+          "reference": "35:33",
+          "rowID": "3693",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:33",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            82210
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“(Onların mükâfatı), içine girecekleri Adn Cennetleri'dir.”"
+    },
+    "Q32-07": {
+      "verse": "35:32",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        448,
+        462
+      ],
+      "sourceArabic": "يَدْخُلُونَهَا",
+      "selections": [
+        {
+          "text": "içine girecekleri",
+          "range": [
+            20,
+            37
+          ],
+          "parentSHA256": "866f4de28adf4bfa778ef86001bd5c7a41bd42a4e259d0cb0c21a820f5f3190d",
+          "sha256": "c0000f0164f32e89e89e52937027879ee0088cdbf50c107977920ee996de6366",
+          "edition": "turkish_rwwad",
+          "reference": "35:33",
+          "rowID": "3693",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:33",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            82230
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“içine girecekleri”"
+    },
+    "Q32-08": {
+      "verse": "35:32",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        36,
+        52
+      ],
+      "sourceArabic": "بِإِذْنِ اللَّهِ",
+      "selections": [
+        {
+          "text": "Allah’ın izniyle",
+          "range": [
+            132,
+            148
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "308ff8dc2604af439d58da60beb6fbcbee5f6f794b5437be3618545179103260",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79230,
+            80115
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Allah’ın izniyle”"
+    },
+    "Q32-09": {
+      "verse": "35:32",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        246,
+        304
+      ],
+      "sourceArabic": "وَالسَّابِقُونَ السَّابِقُونَ ۝ أُولَٰئِكَ الْمُقَرَّبُونَ",
+      "selections": [
+        {
+          "text": "(Hayırda) önde olanlar, öncülerdir.",
+          "range": [
+            0,
+            35
+          ],
+          "parentSHA256": "a143e751fd588e652ccf6a4a2d1bfe077dc5062d8e0d9604c2d86987d7eb7aa9",
+          "sha256": "a143e751fd588e652ccf6a4a2d1bfe077dc5062d8e0d9604c2d86987d7eb7aa9",
+          "edition": "turkish_rwwad",
+          "reference": "56:10",
+          "rowID": "4989",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/56:10",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/56/10",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/56/10",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "İşte onlar, yakınlaştırılmış olanlardır.",
+          "range": [
+            0,
+            40
+          ],
+          "parentSHA256": "c17dfb4631696c23f722618d5073fdf8e831dfbb65a640953f9c4e2b4c796686",
+          "sha256": "c17dfb4631696c23f722618d5073fdf8e831dfbb65a640953f9c4e2b4c796686",
+          "edition": "turkish_rwwad",
+          "reference": "56:11",
+          "rowID": "4990",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/56:11",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/56/11",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/56/11",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“(Hayırda) önde olanlar, öncülerdir.” “İşte onlar, yakınlaştırılmış olanlardır.”"
+    },
+    "S32-02": {
+      "verse": "35:32",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        160,
+        191
+      ],
+      "sourceArabic": "لا يزال لسانك رطبًا من ذكر الله",
+      "selections": [
+        {
+          "text": "Dilinin daima Allah’ı zikretmekle ıslak kalmasına devam et.",
+          "range": [
+            203,
+            262
+          ],
+          "parentSHA256": "6a737f67d5eaf3f1617f6947ecbaceb6878e6ce5de8288b1b39935dc424026b1",
+          "sha256": "5f6308d2e3f5d5b69014668597a26c38e4b224e7f95e215f8f2975803756d563",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "4716",
+          "parentPointer": "row:4716/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "c23b2a88c1dcaf79fcae496ff4d1f9684780cbe95c6a7a0fa610c2c02a7f3b34",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/4716",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Tirmizî, İbn Mâce ve Ahmed rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            81564
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/4716",
+          "reference": "Tirmizî 3375"
+        }
+      ],
+      "display": "“Dilinin daima Allah’ı zikretmekle ıslak kalmasına devam et.”"
+    },
+    "Q32-10": {
+      "verse": "35:32",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        15,
+        48
+      ],
+      "sourceArabic": "ذَٰلِكَ هُوَ الْفَضْلُ الْكَبِيرُ",
+      "selections": [
+        {
+          "text": "İşte büyük fazilet budur.",
+          "range": [
+            185,
+            210
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "3ed247cd9e284e93de2e3a7e8a0ec090daa97d7e25fed5c84fd3ae358c8ae1d7",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79283
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İşte büyük fazilet budur.”"
+    },
+    "Q33-01": {
+      "verse": "35:33",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        84,
+        114
+      ],
+      "sourceArabic": "جَنَّاتُ عَدْنٍ يَدْخُلُونَهَا",
+      "selections": [
+        {
+          "text": "(Onların mükâfatı), içine girecekleri Adn Cennetleri'dir.",
+          "range": [
+            0,
+            57
+          ],
+          "parentSHA256": "866f4de28adf4bfa778ef86001bd5c7a41bd42a4e259d0cb0c21a820f5f3190d",
+          "sha256": "f9b2044ac9ed325a3157b05215ce2cfe069dc09f93dd7ba2c325a8ffc8eeb200",
+          "edition": "turkish_rwwad",
+          "reference": "35:33",
+          "rowID": "3693",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:33",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            82210
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“(Onların mükâfatı), içine girecekleri Adn Cennetleri'dir.”"
+    },
+    "Q33-02": {
+      "verse": "35:33",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        534,
+        630
+      ],
+      "sourceArabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُمْ بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
+      "selections": [
+        {
+          "text": "İman edip, soyları iman ile kendilerine uyanların biz evlatlarını da kendilerine katarız.",
+          "range": [
+            0,
+            89
+          ],
+          "parentSHA256": "095488f3eda88d7859f652a30c3422ef70771f3a3b049ce421e84a0c19f97043",
+          "sha256": "7eb5255d8368ab1ed9a7916b5c9243cc389d3602ed8dcf309a80a7ea1b2f59b1",
+          "edition": "turkish_rwwad",
+          "reference": "52:21",
+          "rowID": "4756",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/52:21",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/52/21",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/52/21",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İman edip, soyları iman ile kendilerine uyanların biz evlatlarını da kendilerine katarız.”"
+    },
+    "Q33-03": {
+      "verse": "35:33",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        159,
+        219
+      ],
+      "sourceArabic": "لَا يَمَسُّنَا فِيهَا نَصَبٌ وَلَا يَمَسُّنَا فِيهَا لُغُوبٌ",
+      "selections": [
+        {
+          "text": "Artık orada bize ne bir yorgunluk dokunacak, ne de orada bize bir usanç gelecektir.",
+          "range": [
+            70,
+            153
+          ],
+          "parentSHA256": "90a71cea8bf8be4cdcb6a25be2ec1a03a318a0181194584e9ae124e0f4e51738",
+          "sha256": "b01474f99e22f5288fab0ad0fa1db5fda44698b293e13f97fe088a18d7424d22",
+          "edition": "turkish_shahin",
+          "reference": "35:35",
+          "rowID": "3695",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Artık orada bize ne bir yorgunluk dokunacak, ne de orada bize bir usanç gelecektir.”"
+    },
+    "Q33-04": {
+      "verse": "35:33",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        118,
+        204
+      ],
+      "sourceArabic": "يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِنْ ذَهَبٍ وَلُؤْلُؤًا وَلِبَاسُهُمْ فِيهَا حَرِيرٌ",
+      "selections": [
+        {
+          "text": "Orada altın bilezikler ve incilerle süslenirler. Orada giyecekleri elbiseleri de ipektir.",
+          "range": [
+            58,
+            147
+          ],
+          "parentSHA256": "866f4de28adf4bfa778ef86001bd5c7a41bd42a4e259d0cb0c21a820f5f3190d",
+          "sha256": "82abbb02fbbf29315817e26d080efb590e36284cd89ebd81a131410f3fb8c3e8",
+          "edition": "turkish_rwwad",
+          "reference": "35:33",
+          "rowID": "3693",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:33",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            82268
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/33",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Orada altın bilezikler ve incilerle süslenirler. Orada giyecekleri elbiseleri de ipektir.”"
+    },
+    "Q33-05": {
+      "verse": "35:33",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        202,
+        240
+      ],
+      "sourceArabic": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+      "selections": [
+        {
+          "text": "Yaratan Rabbinin adıyla oku!",
+          "range": [
+            0,
+            28
+          ],
+          "parentSHA256": "a71c2d9ca4adc2ebcb5b4a17a2684120af3fec2feb93b3e4e155e58cc157d24f",
+          "sha256": "a71c2d9ca4adc2ebcb5b4a17a2684120af3fec2feb93b3e4e155e58cc157d24f",
+          "edition": "turkish_rwwad",
+          "reference": "96:1",
+          "rowID": "6107",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/96:1",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/96/1",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            68861,
+            84137
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/96/1",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Yaratan Rabbinin adıyla oku!”"
+    },
+    "Q33-06": {
+      "verse": "35:33",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        262,
+        321
+      ],
+      "sourceArabic": "يَا أَيُّهَا الْمُزَّمِّلُ ۝ قُمِ اللَّيْلَ إِلَّا قَلِيلًا",
+      "selections": [
+        {
+          "text": "Ey örtüsüne bürünmüş olan!",
+          "range": [
+            0,
+            26
+          ],
+          "parentSHA256": "1e8a05f4b582badb688c40aedaecaeb1361d6e63aa266fbcc9d01238a542d1f8",
+          "sha256": "1e8a05f4b582badb688c40aedaecaeb1361d6e63aa266fbcc9d01238a542d1f8",
+          "edition": "turkish_rwwad",
+          "reference": "73:1",
+          "rowID": "5476",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/73:1",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/73/1",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/73/1",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Gece kalk, ancak birazı dışında.",
+          "range": [
+            0,
+            32
+          ],
+          "parentSHA256": "fcef0cb4450428f7057a7024cf03cf754cc6374065200bff194bf1a3e7f29344",
+          "sha256": "fcef0cb4450428f7057a7024cf03cf754cc6374065200bff194bf1a3e7f29344",
+          "edition": "turkish_rwwad",
+          "reference": "73:2",
+          "rowID": "5477",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/73:2",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/73/2",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            84168
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/73/2",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Ey örtüsüne bürünmüş olan!” “Gece kalk, ancak birazı dışında.”"
+    },
+    "Q33-07": {
+      "verse": "35:33",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        346,
+        390
+      ],
+      "sourceArabic": "يَا أَيُّهَا الْمُدَّثِّرُ ۝ قُمْ فَأَنْذِرْ",
+      "selections": [
+        {
+          "text": "Ey elbisesine bürünen!",
+          "range": [
+            0,
+            22
+          ],
+          "parentSHA256": "46468c471e3dd56f7f0982edf714da7ef9fb4283ae298ca59c87bbe93ab2ad19",
+          "sha256": "46468c471e3dd56f7f0982edf714da7ef9fb4283ae298ca59c87bbe93ab2ad19",
+          "edition": "turkish_rwwad",
+          "reference": "74:1",
+          "rowID": "5496",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/74:1",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/74/1",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/74/1",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Kalk ve uyar!",
+          "range": [
+            0,
+            13
+          ],
+          "parentSHA256": "1fde5b3b98bca03e9d77769d6442107333b7b02dcca84ce4db938ce03d4e3089",
+          "sha256": "1fde5b3b98bca03e9d77769d6442107333b7b02dcca84ce4db938ce03d4e3089",
+          "edition": "turkish_rwwad",
+          "reference": "74:2",
+          "rowID": "5497",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/74:2",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/74/2",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            84203
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/74/2",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Ey elbisesine bürünen!” “Kalk ve uyar!”"
+    },
+    "S33-01": {
+      "verse": "35:33",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        99,
+        123
+      ],
+      "sourceArabic": "الأنصار شعار والناس دثار",
+      "selections": [
+        {
+          "text": "Ensar, insan teninin hemen üzerindeki elbise gibidir, insanlar da o elbisenin üstündeki elbise gibidirler.",
+          "range": [
+            1600,
+            1706
+          ],
+          "parentSHA256": "873fce12f378236d1825ae903c254ab18aa083103f4138c1cb68ea15295c05f2",
+          "sha256": "ecc92769d1b35f84cb280c8752981a61b42b3795fe318ad2c53d91d611761d57",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "4458",
+          "parentPointer": "row:4458/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "7027d86318d1e82a334b3ab82fcb1dfb783dfd29eb67c759699977a500dc3594",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/4458",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Muttefekun Aleyh]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/4458",
+          "reference": "Buhârî 4330"
+        }
+      ],
+      "display": "“Ensar, insan teninin hemen üzerindeki elbise gibidir, insanlar da o elbisenin üstündeki elbise gibidirler.”"
+    },
+    "S33-02": {
+      "verse": "35:33",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        119,
+        141
+      ],
+      "sourceArabic": "ذهب أهل الدثور بالأجور",
+      "selections": [
+        {
+          "text": "Zenginler sevapları alıp götürdüler.",
+          "range": [
+            186,
+            222
+          ],
+          "parentSHA256": "dfb77be8808352ec5f8605daa3b808713603aab63e59bf14d14bfe8af8aa1857",
+          "sha256": "9f86154f335e8569ff9bea761a4672d85954891ed75180f2ad4802c781b5b8a2",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "4558",
+          "parentPointer": "row:4558/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "04fcff4f2d3ab242dbd7a23dde7630539feeb2fb95d8ef609a7749f3e4eb4523",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/4558",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Müslim rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            84493
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/4558",
+          "reference": "Müslim 1006"
+        }
+      ],
+      "display": "“Zenginler sevapları alıp götürdüler.”"
+    },
+    "Q33-08": {
+      "verse": "35:33",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        90,
+        259
+      ],
+      "sourceArabic": "وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ تُرِيدُ زِينَةَ الْحَيَاةِ الدُّنْيَا",
+      "selections": [
+        {
+          "text": "Sabah, akşam Rablerinin yüzünü dileyerek O’na dua edenlerle beraber sen de sabret. Dünya hayatının süslerini arzulayarak, gözünü onlardan ayırma.",
+          "range": [
+            0,
+            145
+          ],
+          "parentSHA256": "591f718671251886f2c6f4ce15094da0f4a8e65059f0068ea611584cbaf0fb58",
+          "sha256": "b986cf2305569fb72015330b8c942590dbbcbbc872cf3a8e08b9cbbe3f929594",
+          "edition": "turkish_rwwad",
+          "reference": "18:28",
+          "rowID": "2168",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/18:28",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/18/28",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/18/28",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Sabah, akşam Rablerinin yüzünü dileyerek O’na dua edenlerle beraber sen de sabret. Dünya hayatının süslerini arzulayarak, gözünü onlardan ayırma.”"
+    },
+    "Q34-01": {
+      "verse": "35:34",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        47,
+        108
+      ],
+      "sourceArabic": "وَقَالُوا الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ",
+      "selections": [
+        {
+          "text": "(Cennette şöyle) derler: Bizden tasayı gideren Allah’a hamdolsun.",
+          "range": [
+            0,
+            65
+          ],
+          "parentSHA256": "5704cd6c9deb20cb78c0e97ceccd5db3942e90446cc2a51496f1431b4147882b",
+          "sha256": "ab1f21892f46c32324f40b1cfc1aa1f74f9b8eba7d66c9e039c48a47550407e9",
+          "edition": "turkish_shahin",
+          "reference": "35:34",
+          "rowID": "3694",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:34",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/34",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            85310
+          ],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/34",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“(Cennette şöyle) derler: Bizden tasayı gideren Allah’a hamdolsun.”"
+    },
+    "Q34-02": {
+      "verse": "35:34",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        315,
+        330
+      ],
+      "sourceArabic": "أَذْهَبَ عَنَّا",
+      "selections": [
+        {
+          "text": "Bizden",
+          "range": [
+            25,
+            31
+          ],
+          "parentSHA256": "5704cd6c9deb20cb78c0e97ceccd5db3942e90446cc2a51496f1431b4147882b",
+          "sha256": "cef90c77f6fdfeb6097fd5201ece9e04314d13015412227d49382b761732695f",
+          "edition": "turkish_shahin",
+          "reference": "35:34",
+          "rowID": "3694",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:34",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/34",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            85335,
+            85552,
+            85594
+          ],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/34",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "gideren",
+          "range": [
+            39,
+            46
+          ],
+          "parentSHA256": "5704cd6c9deb20cb78c0e97ceccd5db3942e90446cc2a51496f1431b4147882b",
+          "sha256": "30c5b454d455b4333108bc1902b56c9a6c85a87f6a5bc3a6ac4064b207290728",
+          "edition": "turkish_shahin",
+          "reference": "35:34",
+          "rowID": "3694",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:34",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/34",
+          "priorReleasedGitMatches": [
+            {
+              "path": "materials/tadabbur/fatir-owner-final-002/reader-tr.md",
+              "fileSHA256": "569f96a1d1d1b1d40dde4b16f34f44a21b9181d2ee322bd1e6f7421eba4e410e",
+              "normalizedLFCodepointOffsets": [
+                662
+              ]
+            }
+          ],
+          "previousPrivateNormalizedLFOffsets": [
+            4202,
+            5140,
+            85349,
+            85566
+          ],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/34",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Bizden […] gideren”"
+    },
+    "Q34-03": {
+      "verse": "35:34",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        195,
+        348
+      ],
+      "sourceArabic": "وَالَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًا وَقِيَامًا ۝ وَالَّذِينَ يَقُولُونَ رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+      "selections": [
+        {
+          "text": "Onlar, Rablerine secde ederek ve kıyama durarak gecelerler.",
+          "range": [
+            0,
+            59
+          ],
+          "parentSHA256": "12aade584dda20352600bffa080a602c8ad69b8d4f78d2b157d214c90772bee2",
+          "sha256": "12aade584dda20352600bffa080a602c8ad69b8d4f78d2b157d214c90772bee2",
+          "edition": "turkish_rwwad",
+          "reference": "25:64",
+          "rowID": "2919",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/25:64",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/25/64",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/25/64",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Onlar: \"Rabbimiz, Cehennem azabını bizden uzaklaştır. Çünkü onun azabı süreklidir.\" derler.",
+          "range": [
+            0,
+            91
+          ],
+          "parentSHA256": "f784caa4adbe214adfc552ddddfa7822a97a194b6d83d0cbb3e5f8857c4eab6f",
+          "sha256": "f784caa4adbe214adfc552ddddfa7822a97a194b6d83d0cbb3e5f8857c4eab6f",
+          "edition": "turkish_rwwad",
+          "reference": "25:65",
+          "rowID": "2920",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/25:65",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/25/65",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/25/65",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Onlar, Rablerine secde ederek ve kıyama durarak gecelerler.” “Onlar: \"Rabbimiz, Cehennem azabını bizden uzaklaştır. Çünkü onun azabı süreklidir.\" derler.”"
+    },
+    "S34-01": {
+      "verse": "35:34",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        223,
+        287
+      ],
+      "sourceArabic": "اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحَزْن إذا شئت سهلًا",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "Allah’ım! Sen kolaylaştırmadıkça hiçbir şey kolay olmaz. Dilersen güç olanı da kolaylaştırırsın.",
+          "reference": "İbn Hibbân 974",
+          "arabicWitness": {
+            "arabicParentSHA256": "5fe77c342722347c32537503bc9d2faa4fc2d029c99cb3048774d63dbb725e80",
+            "arabicWitnessText": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ سَهْلًا إِذَا شِئْتَ",
+            "arabicWitnessRange": [
+              392,
+              493
+            ],
+            "arabicWitnessSHA256": "82cb6ef733fdc2a96b1aa5756ffcb5127c4c17121300db40316a7c46edc47281"
+          },
+          "originalURL": "https://hadis.uk/saxix-ibn-xibban-xadis-974/88333/"
+        }
+      ],
+      "display": "“Allah’ım! Sen kolaylaştırmadıkça hiçbir şey kolay olmaz. Dilersen güç olanı da kolaylaştırırsın.”"
+    },
+    "Q34-04": {
+      "verse": "35:34",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        156,
+        197
+      ],
+      "sourceArabic": "إِنَّ الَّذِينَ يَتْلُونَ كِتَابَ اللَّهِ",
+      "selections": [
+        {
+          "text": "Allah'ın kitabını okuyanlar",
+          "range": [
+            0,
+            27
+          ],
+          "parentSHA256": "606b6236eeeaa59f854c82ddeb9d3bf4c5e5d5490626ace017b43575509c6314",
+          "sha256": "7d034b502601128457af87078cb1f766784bd87d08ed8781683100dafebef8d4",
+          "edition": "turkish_rwwad",
+          "reference": "35:29",
+          "rowID": "3689",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:29",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/29",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            70361,
+            70862
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/29",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Allah'ın kitabını okuyanlar”"
+    },
+    "Q34-05": {
+      "verse": "35:34",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        419,
+        483
+      ],
+      "sourceArabic": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+      "selections": [
+        {
+          "text": "Gerçekten, gece kalkışı etki bakımından daha kuvvetli ve okuma bakımından da daha sağlamdır.",
+          "range": [
+            0,
+            92
+          ],
+          "parentSHA256": "92ed14069ccf5283e4626a998dc7144c4c7d02996346300932d187a0a8f28648",
+          "sha256": "92ed14069ccf5283e4626a998dc7144c4c7d02996346300932d187a0a8f28648",
+          "edition": "turkish_rwwad",
+          "reference": "73:6",
+          "rowID": "5481",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/73:6",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/73/6",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            86693
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/73/6",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Gerçekten, gece kalkışı etki bakımından daha kuvvetli ve okuma bakımından da daha sağlamdır.”"
+    },
+    "Q34-06": {
+      "verse": "35:34",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        104,
+        149
+      ],
+      "sourceArabic": "يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ",
+      "selections": [
+        {
+          "text": "mübarek bir ağaçtan, yani zeytinden (çıkan yağdan) tutuşturulur.",
+          "range": [
+            230,
+            294
+          ],
+          "parentSHA256": "087c4268692f4da20087eb0067c2694ff54d41f6edd37c684faac80b44869a50",
+          "sha256": "0535a9d5cd0433076b93cb441d350570aacad6a062117c13004be7acab28b7c1",
+          "edition": "turkish_shahin",
+          "reference": "24:35",
+          "rowID": "2826",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/24:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/24/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/24/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“mübarek bir ağaçtan, yani zeytinden (çıkan yağdan) tutuşturulur.”"
+    },
+    "Q34-07": {
+      "verse": "35:34",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        281,
+        377
+      ],
+      "sourceArabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُمْ بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
+      "selections": [
+        {
+          "text": "İman edip, soyları iman ile kendilerine uyanların biz evlatlarını da kendilerine katarız.",
+          "range": [
+            0,
+            89
+          ],
+          "parentSHA256": "095488f3eda88d7859f652a30c3422ef70771f3a3b049ce421e84a0c19f97043",
+          "sha256": "7eb5255d8368ab1ed9a7916b5c9243cc389d3602ed8dcf309a80a7ea1b2f59b1",
+          "edition": "turkish_rwwad",
+          "reference": "52:21",
+          "rowID": "4756",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/52:21",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/52/21",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/52/21",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İman edip, soyları iman ile kendilerine uyanların biz evlatlarını da kendilerine katarız.”"
+    },
+    "S34-02": {
+      "verse": "35:34",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        183,
+        210
+      ],
+      "sourceArabic": "إني حرمت الجنة على الكافرين",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "Ben cenneti inkâr edenlere haram kıldım.",
+          "reference": "Buhârî 3350",
+          "arabicWitness": {
+            "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+            "recordIndex": 3361,
+            "parentTextSHA256": "bfb7ab06c8c95c0fd9648de2edfa5bae5e02c3ba1d2e5843e30f296d939bdaf8",
+            "verifiedArabicClause": "إني حرمت الجنة على الكافرين"
+          },
+          "originalURL": "https://sunnah.com/bukhari:3350"
+        }
+      ],
+      "display": "“Ben cenneti inkâr edenlere haram kıldım.”"
+    },
+    "S34-03": {
+      "verse": "35:34",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        234,
+        282
+      ],
+      "sourceArabic": "لا والله يا رب، ما مر بي بؤس قط، ولا رأيت شدة قط",
+      "selections": [
+        {
+          "text": "Hayır, vallahi Rabbim! Hiçbir yoksulluk ve sıkıntı görmedim, zorluk ve darlık çekmedim",
+          "range": [
+            632,
+            718
+          ],
+          "parentSHA256": "b673a1ef5c4233f8effa14b31473711d750cec9946286353eb856d56563bef02",
+          "sha256": "aad8230e22d10ca37dfad84d80c2078ede38c526b8b4c5c827e91b667991aa0a",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "4248",
+          "parentPointer": "row:4248/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "05668b11dc1dbcb27b90f9fe9abe665c0622e1cf045aab4f9570acfcf8c9b069",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/4248",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Müslim rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            88160
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/4248",
+          "reference": "Müslim 2807"
+        }
+      ],
+      "display": "“Hayır, vallahi Rabbim! Hiçbir yoksulluk ve sıkıntı görmedim, zorluk ve darlık çekmedim”"
+    },
+    "Q34-08": {
+      "verse": "35:34",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        86,
+        118
+      ],
+      "sourceArabic": "إِنَّ رَبَّنَا لَغَفُورٌ شَكُورٌ",
+      "selections": [
+        {
+          "text": "Şüphesiz Rabbimiz çok bağışlayıcı Şekûr'dur (Karşılıkları bol bol verir).",
+          "range": [
+            52,
+            125
+          ],
+          "parentSHA256": "f92eadd4633de1c85a275aea79ee789f416a674b0a6d725765fdbbb550b96d71",
+          "sha256": "04d32ee85cbb6af4754359cfc5df7f4c3b2b692c691b52fa82c8be05738c68cd",
+          "edition": "turkish_rwwad",
+          "reference": "35:34",
+          "rowID": "3694",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:34",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/34",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/34",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Şüphesiz Rabbimiz çok bağışlayıcı Şekûr'dur (Karşılıkları bol bol verir).”"
+    },
+    "Q34-09": {
+      "verse": "35:34",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        399,
+        478
+      ],
+      "sourceArabic": "لِيُوَفِّيَهُمْ أُجُورَهُمْ وَيَزِيدَهُمْ مِنْ فَضْلِهِ إِنَّهُ غَفُورٌ شَكُورٌ",
+      "selections": [
+        {
+          "text": "Çünkü Allah, onların mükâfatlarını tam öder ve lütfundan onlara fazlasını da verir.",
+          "range": [
+            0,
+            83
+          ],
+          "parentSHA256": "060ba488e8c30329478d4bccdb179c33f667633871d166f8013d6bb796410e87",
+          "sha256": "d758176e6202bfc183e3050e788eebd84f9d68dd6534074ebb3e9b373a0189c4",
+          "edition": "turkish_rwwad",
+          "reference": "35:30",
+          "rowID": "3690",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:30",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/30",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            74675,
+            74943
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/30",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Şüphesiz O, çok bağışlayan, şükrün karşılığını bol bol verendir.",
+          "range": [
+            84,
+            148
+          ],
+          "parentSHA256": "704f6f98a49d9810c4963dcd488ddd7809f9aabbf367cdeadce349ff8ec2911a",
+          "sha256": "3cc715bc679f778b12bd67e64984c9ff3140d98ea8806731887f61e26641fad5",
+          "edition": "turkish_shahin",
+          "reference": "35:30",
+          "rowID": "3690",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:30",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/30",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/30",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Çünkü Allah, onların mükâfatlarını tam öder ve lütfundan onlara fazlasını da verir.” “Şüphesiz O, çok bağışlayan, şükrün karşılığını bol bol verendir.”"
+    },
+    "Q35-01": {
+      "verse": "35:35",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        36,
+        87
+      ],
+      "sourceArabic": "الَّذِي أَحَلَّنَا دَارَ الْمُقَامَةِ مِنْ فَضْلِهِ",
+      "selections": [
+        {
+          "text": "O (Rab) ki lütfuyla bizi asıl oturulacak yurda (cennete) yerleştirdi.",
+          "range": [
+            0,
+            69
+          ],
+          "parentSHA256": "90a71cea8bf8be4cdcb6a25be2ec1a03a318a0181194584e9ae124e0f4e51738",
+          "sha256": "946d7c5b24d27b0f57c2cf5af1a6a327a065ed6c3edbfca45e84d67e1a6c2f0b",
+          "edition": "turkish_shahin",
+          "reference": "35:35",
+          "rowID": "3695",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“O (Rab) ki lütfuyla bizi asıl oturulacak yurda (cennete) yerleştirdi.”"
+    },
+    "Q35-02": {
+      "verse": "35:35",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        157,
+        206
+      ],
+      "sourceArabic": "كَمَا أَخْرَجَكَ رَبُّكَ مِنْ بَيْتِكَ بِالْحَقِّ",
+      "selections": [
+        {
+          "text": "Nitekim Rabbin, seni hak uğrunda evinden çıkardığında",
+          "range": [
+            0,
+            53
+          ],
+          "parentSHA256": "f90f30eb236c7bb42d0ceecbe0e3a19c8903bd957b6404f03b1a2bbe4e394b04",
+          "sha256": "d405e1fe521177fc4491c742b3ba2e2a2f65db5176f065ea2dbc5fab5222cf3c",
+          "edition": "turkish_rwwad",
+          "reference": "8:5",
+          "rowID": "1165",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/8:5",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/8/5",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/8/5",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Nitekim Rabbin, seni hak uğrunda evinden çıkardığında”"
+    },
+    "Q35-03": {
+      "verse": "35:35",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        257,
+        333
+      ],
+      "sourceArabic": "وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ الْمُؤْمِنِينَ مَقَاعِدَ لِلْقِتَالِ",
+      "selections": [
+        {
+          "text": "Hani sen Müminleri (Uhud’da) savaş mevzilerine yerleştirmek için, sabah erken ailenden (evinden) ayrılmıştın.",
+          "range": [
+            0,
+            109
+          ],
+          "parentSHA256": "9ec2187b05e8966309da9c5745de28f7ad1f5044186bb6c5d08fca418bd76f14",
+          "sha256": "42ae104f7637b941e5ac680225eef1d75a16b0a73369d99b0a3cd017571c6733",
+          "edition": "turkish_rwwad",
+          "reference": "3:121",
+          "rowID": "414",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/3:121",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/3/121",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/3/121",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Hani sen Müminleri (Uhud’da) savaş mevzilerine yerleştirmek için, sabah erken ailenden (evinden) ayrılmıştın.”"
+    },
+    "Q35-04": {
+      "verse": "35:35",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        38,
+        168
+      ],
+      "sourceArabic": "وَمَنْ يَخْرُجْ مِنْ بَيْتِهِ مُهَاجِرًا إِلَى اللَّهِ وَرَسُولِهِ ثُمَّ يُدْرِكْهُ الْمَوْتُ فَقَدْ وَقَعَ أَجْرُهُ عَلَى اللَّهِ",
+      "selections": [
+        {
+          "text": "Kim, evinden Allah’a ve Rasûlüne hicret etmek için ayrılır da kendisine ölüm yetişirse, onun mükâfatı Allah’a aittir.",
+          "range": [
+            79,
+            196
+          ],
+          "parentSHA256": "e818bb8e4208adc81c193eae2ae7e0d0e318adc54c61274fa631a19c28b0031f",
+          "sha256": "390358e411697eb10125d542673860015e7a2f9ed72c3d94a3eba35361c8959e",
+          "edition": "turkish_rwwad",
+          "reference": "4:100",
+          "rowID": "593",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/4:100",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/4/100",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/4/100",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Kim, evinden Allah’a ve Rasûlüne hicret etmek için ayrılır da kendisine ölüm yetişirse, onun mükâfatı Allah’a aittir.”"
+    },
+    "S35-01": {
+      "verse": "35:35",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        200,
+        225
+      ],
+      "sourceArabic": "ومن يهاجر إلى الله ورسوله",
+      "selections": [
+        {
+          "kind": "lexical-example",
+          "text": "Kim Allah’a ve elçisine hicret ederse",
+          "reference": "Fâtır 35:35 (Arapça dil örneği)",
+          "sourceArabic": "ومن يهاجر إلى الله ورسوله",
+          "scope": "An imagined alternative for grammatical comparison, not a scripture quotation."
+        }
+      ],
+      "display": "“Kim Allah’a ve elçisine hicret ederse”"
+    },
+    "Q35-05": {
+      "verse": "35:35",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        110,
+        170
+      ],
+      "sourceArabic": "لَا يَمَسُّنَا فِيهَا نَصَبٌ وَلَا يَمَسُّنَا فِيهَا لُغُوبٌ",
+      "selections": [
+        {
+          "text": "Artık orada bize ne bir yorgunluk dokunacak, ne de orada bize bir usanç gelecektir.",
+          "range": [
+            70,
+            153
+          ],
+          "parentSHA256": "90a71cea8bf8be4cdcb6a25be2ec1a03a318a0181194584e9ae124e0f4e51738",
+          "sha256": "b01474f99e22f5288fab0ad0fa1db5fda44698b293e13f97fe088a18d7424d22",
+          "edition": "turkish_shahin",
+          "reference": "35:35",
+          "rowID": "3695",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Artık orada bize ne bir yorgunluk dokunacak, ne de orada bize bir usanç gelecektir.”"
+    },
+    "Q35-06": {
+      "verse": "35:35",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        84,
+        110
+      ],
+      "sourceArabic": "فَإِذَا فَرَغْتَ فَانْصَبْ",
+      "selections": [
+        {
+          "text": "O halde boş kaldığın zaman (ibadet ve dua ile) yorul.",
+          "range": [
+            0,
+            53
+          ],
+          "parentSHA256": "0c8a1b8f4c2e9f9f48f9b15b350fc4624107c72f70981064265701d74e69ee53",
+          "sha256": "0c8a1b8f4c2e9f9f48f9b15b350fc4624107c72f70981064265701d74e69ee53",
+          "edition": "turkish_rwwad",
+          "reference": "94:7",
+          "rowID": "6097",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/94:7",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/94/7",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            90555
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/94/7",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“O halde boş kaldığın zaman (ibadet ve dua ile) yorul.”"
+    },
+    "Q35-07": {
+      "verse": "35:35",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        152,
+        180
+      ],
+      "sourceArabic": "لَا يَمَسُّنَا فِيهَا نَصَبٌ",
+      "selections": [
+        {
+          "text": "Artık orada bize ne bir yorgunluk dokunacak",
+          "range": [
+            70,
+            113
+          ],
+          "parentSHA256": "90a71cea8bf8be4cdcb6a25be2ec1a03a318a0181194584e9ae124e0f4e51738",
+          "sha256": "166831010bbbec2717237ef8adae092230a986efa2fa567ed93010955b55bb6b",
+          "edition": "turkish_shahin",
+          "reference": "35:35",
+          "rowID": "3695",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Artık orada bize ne bir yorgunluk dokunacak”"
+    },
+    "S35-02": {
+      "verse": "35:35",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        302,
+        349
+      ],
+      "sourceArabic": "نعمتان مغبون فيهما كثير من الناس: الصحة والفراغ",
+      "selections": [
+        {
+          "text": "İki nimet vardır ki, insanların pek çoğu bunların kıymetini bilmeyerek aldanmaktadır: Sağlık ve boş vakit.",
+          "range": [
+            137,
+            243
+          ],
+          "parentSHA256": "2b7d2ee7502ba6558da4ffc340e87b04b256af7fd1f6a4e45a10133900af04e6",
+          "sha256": "7d9f32d2be6b6a8a0a2ef1f7f42c2dc53e6050600bd03fbaa4827bbf71d6813e",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "5449",
+          "parentPointer": "row:5449/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "1fc33e8a6c8ed71b3eb12acfd18a9d1352224d6c0604dbd0f90334013d65d667",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/5449",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Buhârî rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            90804
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/5449",
+          "reference": "Buhârî 6412"
+        }
+      ],
+      "display": "“İki nimet vardır ki, insanların pek çoğu bunların kıymetini bilmeyerek aldanmaktadır: Sağlık ve boş vakit.”"
+    },
+    "Q35-08": {
+      "verse": "35:35",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        61,
+        74
+      ],
+      "sourceArabic": "مِنْ فَضْلِهِ",
+      "selections": [
+        {
+          "text": "lütfuyla",
+          "range": [
+            11,
+            19
+          ],
+          "parentSHA256": "90a71cea8bf8be4cdcb6a25be2ec1a03a318a0181194584e9ae124e0f4e51738",
+          "sha256": "09cdfc5c1870df34071c18eee54d6bb7331b9c099f8fc177c9f3ee81a6d3cb24",
+          "edition": "turkish_shahin",
+          "reference": "35:35",
+          "rowID": "3695",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "priorReleasedGitMatches": [
+            {
+              "path": "materials/tadabbur/fatir-owner-final-012/reader-tr.md",
+              "fileSHA256": "5f9e4d4e1251716399d2fd4aef93287a1570104547eed5e313d92d49f65d89d5",
+              "normalizedLFCodepointOffsets": [
+                193
+              ]
+            }
+          ],
+          "previousPrivateNormalizedLFOffsets": [
+            19364,
+            31599,
+            34769,
+            44626
+          ],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“lütfuyla”"
+    },
+    "Q35-09": {
+      "verse": "35:35",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        161,
+        211
+      ],
+      "sourceArabic": "وَمِنْهُمْ سَابِقٌ بِالْخَيْرَاتِ بِإِذْنِ اللَّهِ",
+      "selections": [
+        {
+          "text": "kimi de Allah’ın izniyle hayırlarda öne geçmek için yarışır.",
+          "range": [
+            124,
+            184
+          ],
+          "parentSHA256": "1a38c04621445d4a8f4218e232078cd1805e3a3bdf2a3d584231f516cc1001be",
+          "sha256": "712f045f8ee2016f0480de93f2aea4605eef46b47768355d62f0c588cb139522",
+          "edition": "turkish_rwwad",
+          "reference": "35:32",
+          "rowID": "3692",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:32",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            79222,
+            80107
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/32",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“kimi de Allah’ın izniyle hayırlarda öne geçmek için yarışır.”"
+    },
+    "Q36-01": {
+      "verse": "35:36",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        63,
+        183
+      ],
+      "sourceArabic": "وَالَّذِينَ كَفَرُوا لَهُمْ نَارُ جَهَنَّمَ لَا يُقْضَىٰ عَلَيْهِمْ فَيَمُوتُوا وَلَا يُخَفَّفُ عَنْهُمْ مِنْ عَذَابِهَا",
+      "selections": [
+        {
+          "text": "O kâfirlere gelince, onlar için Cehennem ateşi vardır. Orada canları alınmaz ki ölsünler. Kendilerinden onun azabı da hafifletilmez.",
+          "range": [
+            0,
+            132
+          ],
+          "parentSHA256": "7277d42c7d7c422abaecc4e70c157596b28323e2875bf3b6213fc8c5081ec034",
+          "sha256": "02d10da7e15c2458717e2f014515600d726463960194470a84e7493a5b2e6e60",
+          "edition": "turkish_rwwad",
+          "reference": "35:36",
+          "rowID": "3696",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:36",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            91488,
+            91815
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“O kâfirlere gelince, onlar için Cehennem ateşi vardır. Orada canları alınmaz ki ölsünler. Kendilerinden onun azabı da hafifletilmez.”"
+    },
+    "Q36-02": {
+      "verse": "35:36",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        203,
+        209
+      ],
+      "sourceArabic": "لَهُمْ",
+      "selections": [
+        {
+          "text": "onlar için",
+          "range": [
+            21,
+            31
+          ],
+          "parentSHA256": "7277d42c7d7c422abaecc4e70c157596b28323e2875bf3b6213fc8c5081ec034",
+          "sha256": "3eee75acde73969a64ec684a2b14c69863210f9dd0b0e3c40b7388a653967c96",
+          "edition": "turkish_rwwad",
+          "reference": "35:36",
+          "rowID": "3696",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:36",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "priorReleasedGitMatches": [
+            {
+              "path": "materials/tadabbur/fatir-owner-final-003-009/reader-tr.md",
+              "fileSHA256": "fc5a8ecdab6e409965607f3473671227bd9868704488f4a5aa99d39f4b1f6239",
+              "normalizedLFCodepointOffsets": [
+                10158
+              ]
+            },
+            {
+              "path": "materials/tadabbur/fatir-owner-final-010/reader-tr.md",
+              "fileSHA256": "279b582f49a9e01349ed1f6b1008bfc6a3b55e523d78117250948763f89516dd",
+              "normalizedLFCodepointOffsets": [
+                150,
+                3744
+              ]
+            }
+          ],
+          "previousPrivateNormalizedLFOffsets": [
+            25166,
+            91509,
+            91836
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“onlar için”"
+    },
+    "Q36-03": {
+      "verse": "35:36",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        121,
+        182
+      ],
+      "sourceArabic": "وَيَأْتِيهِ الْمَوْتُ مِنْ كُلِّ مَكَانٍ وَمَا هُوَ بِمَيِّتٍ",
+      "selections": [
+        {
+          "text": "Ölüm kendisini her yandan gelip saracak, fakat bir türlü ölemeyecektir.",
+          "range": [
+            69,
+            140
+          ],
+          "parentSHA256": "b15275ae156ab65224b2d0f35a70236b8ffb696d05253fa0ff5cc911243a8916",
+          "sha256": "351479027fc953fdb09fc1adea1dea0791a2acaae51e28a93968d9cef7aa1308",
+          "edition": "turkish_rwwad",
+          "reference": "14:17",
+          "rowID": "1767",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/14:17",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/14/17",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            92168
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/14/17",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Ölüm kendisini her yandan gelip saracak, fakat bir türlü ölemeyecektir.”"
+    },
+    "Q36-04": {
+      "verse": "35:36",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        328,
+        404
+      ],
+      "sourceArabic": "وَنَادَوْا يَا مَالِكُ لِيَقْضِ عَلَيْنَا رَبُّكَ قَالَ إِنَّكُمْ مَاكِثُونَ",
+      "selections": [
+        {
+          "text": "\"Ey Malik! Rabbin işimizi bitirsin.\" diye haykırırlar. O da: \"Siz, kalıcısınız!\" der.",
+          "range": [
+            0,
+            85
+          ],
+          "parentSHA256": "136a6f60dec87a2a38111c89c7435dfd85297ef0fb29efd4d839c5245956dff6",
+          "sha256": "136a6f60dec87a2a38111c89c7435dfd85297ef0fb29efd4d839c5245956dff6",
+          "edition": "turkish_rwwad",
+          "reference": "43:77",
+          "rowID": "4402",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/43:77",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/43/77",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            92266
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/43/77",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“\"Ey Malik! Rabbin işimizi bitirsin.\" diye haykırırlar. O da: \"Siz, kalıcısınız!\" der.”"
+    },
+    "Q36-05": {
+      "verse": "35:36",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        514,
+        554
+      ],
+      "sourceArabic": "وَلَا يُخَفَّفُ عَنْهُمْ مِنْ عَذَابِهَا",
+      "selections": [
+        {
+          "text": "Kendilerinden onun azabı da hafifletilmez.",
+          "range": [
+            90,
+            132
+          ],
+          "parentSHA256": "7277d42c7d7c422abaecc4e70c157596b28323e2875bf3b6213fc8c5081ec034",
+          "sha256": "cabe1986bcb063fed44df1005a25b43e4eb8cba4447b217d5ef37c8e1c01f7d0",
+          "edition": "turkish_rwwad",
+          "reference": "35:36",
+          "rowID": "3696",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:36",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            91578,
+            91905
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Kendilerinden onun azabı da hafifletilmez.”"
+    },
+    "Q36-06": {
+      "verse": "35:36",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        15,
+        46
+      ],
+      "sourceArabic": "كَذَٰلِكَ نَجْزِي كُلَّ كَفُورٍ",
+      "selections": [
+        {
+          "text": "İşte biz, küfürde ileri giden her nankörü böyle cezalandırırız.",
+          "range": [
+            133,
+            196
+          ],
+          "parentSHA256": "7277d42c7d7c422abaecc4e70c157596b28323e2875bf3b6213fc8c5081ec034",
+          "sha256": "b99b6e1b896b77861350d2cc2bfed101794138da30b958a8e844da7bf594aa5b",
+          "edition": "turkish_rwwad",
+          "reference": "35:36",
+          "rowID": "3696",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:36",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            91621
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İşte biz, küfürde ileri giden her nankörü böyle cezalandırırız.”"
+    },
+    "Q36-07": {
+      "verse": "35:36",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        56,
+        63
+      ],
+      "sourceArabic": "كَفُورٍ",
+      "selections": [
+        {
+          "text": "küfürde ileri giden her nankörü",
+          "range": [
+            143,
+            174
+          ],
+          "parentSHA256": "7277d42c7d7c422abaecc4e70c157596b28323e2875bf3b6213fc8c5081ec034",
+          "sha256": "7bb0313960973d7100b3849517ffc4b6f035bc0d916a9fd13f5ad7361f53956f",
+          "edition": "turkish_rwwad",
+          "reference": "35:36",
+          "rowID": "3696",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:36",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            91631
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/36",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“küfürde ileri giden her nankörü”"
+    },
+    "Q36-08": {
+      "verse": "35:36",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        198,
+        213
+      ],
+      "sourceArabic": "غَفُورٌ شَكُورٌ",
+      "selections": [
+        {
+          "text": "çok bağışlayan, şükrün karşılığını bol bol verendir.",
+          "range": [
+            96,
+            148
+          ],
+          "parentSHA256": "704f6f98a49d9810c4963dcd488ddd7809f9aabbf367cdeadce349ff8ec2911a",
+          "sha256": "1f54c57de2221c63ca8ce25579a2dc089139bccb85a956ea46f957dd0580bb2b",
+          "edition": "turkish_shahin",
+          "reference": "35:30",
+          "rowID": "3690",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/35:30",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/35/30",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/35/30",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“çok bağışlayan, şükrün karşılığını bol bol verendir.”"
+    },
+    "Q37-01": {
+      "verse": "35:37",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        99,
+        126
+      ],
+      "sourceArabic": "وَهُمْ يَصْطَرِخُونَ فِيهَا",
+      "selections": [
+        {
+          "text": "Onlar orada:",
+          "range": [
+            0,
+            12
+          ],
+          "parentSHA256": "21db02d4d387c3437ab6ed7080d02e2722cc08c82cf5abc20ee83cb1d74629d6",
+          "sha256": "bc4a45ae28de6ffac087f46babff00b5c1b75722f1673f1752d378695abe2a26",
+          "edition": "turkish_rwwad",
+          "reference": "35:37",
+          "rowID": "3697",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:37",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            93126,
+            93479
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "diye feryad ederler.",
+          "range": [
+            89,
+            109
+          ],
+          "parentSHA256": "21db02d4d387c3437ab6ed7080d02e2722cc08c82cf5abc20ee83cb1d74629d6",
+          "sha256": "36d37a42a2f9f5ad4f83bb17b582640f29afd87a5ae051f73a61beb071c697db",
+          "edition": "turkish_rwwad",
+          "reference": "35:37",
+          "rowID": "3697",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:37",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            93215,
+            93568
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Onlar orada: […] diye feryad ederler.”"
+    },
+    "S37-01": {
+      "verse": "35:37",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        90,
+        123
+      ],
+      "sourceArabic": "ضرس الكافر أو ناب الكافر مثل أُحد",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "İnkârcının azı dişi yahut köpek dişi Uhud Dağı gibidir.",
+          "reference": "Müslim 2851",
+          "arabicWitness": {
+            "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+            "recordIndex": 7184,
+            "parentTextSHA256": "89a3f6fdf53a08037ed7c8b875e7d692a5bffc90ebda03f2943ae206b26df615",
+            "verifiedArabicClause": "ضرس الكافر أو ناب الكافر مثل أُحد"
+          },
+          "originalURL": "https://sunnah.com/muslim:2851"
+        }
+      ],
+      "display": "“İnkârcının azı dişi yahut köpek dişi Uhud Dağı gibidir.”"
+    },
+    "Q37-02": {
+      "verse": "35:37",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        282,
+        368
+      ],
+      "sourceArabic": "كُلَّمَا نَضِجَتْ جُلُودُهُمْ بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا الْعَذَابَ",
+      "selections": [
+        {
+          "text": "Derileri yanıp döküldükçe, azabı tatmaları için onların derilerini yenileyeceğiz.",
+          "range": [
+            57,
+            138
+          ],
+          "parentSHA256": "12f5de6ed5af3f077f0355acd4ed96696c0e35e4f6d4f87e6e9ed50013e6a750",
+          "sha256": "e8f461037f91b476c79e0e99da8243a3a51f8a01f7c9921e1faed870ecfff699",
+          "edition": "turkish_rwwad",
+          "reference": "4:56",
+          "rowID": "549",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/4:56",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/4/56",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            94725
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/4/56",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Derileri yanıp döküldükçe, azabı tatmaları için onların derilerini yenileyeceğiz.”"
+    },
+    "Q37-03": {
+      "verse": "35:37",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        241,
+        368
+      ],
+      "sourceArabic": "وَتَرَى الْمُجْرِمِينَ يَوْمَئِذٍ مُقَرَّنِينَ فِي الْأَصْفَادِ ۝ سَرَابِيلُهُمْ مِنْ قَطِرَانٍ وَتَغْشَىٰ وُجُوهَهُمُ النَّارُ",
+      "selections": [
+        {
+          "text": "O gün, suçluları zincirlere vurulmuş olarak görürsün.",
+          "range": [
+            0,
+            53
+          ],
+          "parentSHA256": "e2445752905089a6ab178aba96c03a2e0eba4306bd0e5650bf697a99197fa001",
+          "sha256": "e2445752905089a6ab178aba96c03a2e0eba4306bd0e5650bf697a99197fa001",
+          "edition": "turkish_rwwad",
+          "reference": "14:49",
+          "rowID": "1799",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/14:49",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/14/49",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/14/49",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Gömlekleri katrandandır. Yüzlerini de ateş bürüyecektir.",
+          "range": [
+            0,
+            56
+          ],
+          "parentSHA256": "0fbc1e245b0539970276453d23a18b219d15a0789d6425933e32949f6323d194",
+          "sha256": "0fbc1e245b0539970276453d23a18b219d15a0789d6425933e32949f6323d194",
+          "edition": "turkish_rwwad",
+          "reference": "14:50",
+          "rowID": "1800",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/14:50",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/14/50",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/14/50",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“O gün, suçluları zincirlere vurulmuş olarak görürsün.” “Gömlekleri katrandandır. Yüzlerini de ateş bürüyecektir.”"
+    },
+    "Q37-04": {
+      "verse": "35:37",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        606,
+        748
+      ],
+      "sourceArabic": "فَالْيَوْمَ الَّذِينَ آمَنُوا مِنَ الْكُفَّارِ يَضْحَكُونَ ۝ عَلَى الْأَرَائِكِ يَنْظُرُونَ ۝ هَلْ ثُوِّبَ الْكُفَّارُ مَا كَانُوا يَفْعَلُونَ",
+      "selections": [
+        {
+          "text": "İşte bugün Müminler kâfirlere gülerler.",
+          "range": [
+            0,
+            39
+          ],
+          "parentSHA256": "1a2ffcd3f0bafe680475bc549aa9bc00d17cb6248ac42d9f3bd2b5865dd59d32",
+          "sha256": "1a2ffcd3f0bafe680475bc549aa9bc00d17cb6248ac42d9f3bd2b5865dd59d32",
+          "edition": "turkish_rwwad",
+          "reference": "83:34",
+          "rowID": "5882",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/83:34",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/83/34",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/83/34",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Koltuklar üzerinde (etrafı) seyrederler.",
+          "range": [
+            0,
+            40
+          ],
+          "parentSHA256": "14609074f166b55b3cbb89f5003fdabf5adf32ab5d2790eaa303b89cf5ad48a8",
+          "sha256": "14609074f166b55b3cbb89f5003fdabf5adf32ab5d2790eaa303b89cf5ad48a8",
+          "edition": "turkish_rwwad",
+          "reference": "83:35",
+          "rowID": "5883",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/83:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/83/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/83/35",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Kâfirler yapmakta olduklarının karşılığını gördüler mi?",
+          "range": [
+            0,
+            55
+          ],
+          "parentSHA256": "867cdd5c35917a2c37eb510a8843616a9b9cfd0f8a8b2fcbd86ce2cd0ce14d37",
+          "sha256": "867cdd5c35917a2c37eb510a8843616a9b9cfd0f8a8b2fcbd86ce2cd0ce14d37",
+          "edition": "turkish_rwwad",
+          "reference": "83:36",
+          "rowID": "5884",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/83:36",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/83/36",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/83/36",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İşte bugün Müminler kâfirlere gülerler.” “Koltuklar üzerinde (etrafı) seyrederler.” “Kâfirler yapmakta olduklarının karşılığını gördüler mi?”"
+    },
+    "Q37-05": {
+      "verse": "35:37",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        36,
+        105
+      ],
+      "sourceArabic": "رَبَّنَا أَخْرِجْنَا نَعْمَلْ صَالِحًا غَيْرَ الَّذِي كُنَّا نَعْمَلُ",
+      "selections": [
+        {
+          "text": "Rabbimiz! Bizi çıkar, (önce) yaptığımızın yerine salih ameller işleyelim!",
+          "range": [
+            14,
+            87
+          ],
+          "parentSHA256": "21db02d4d387c3437ab6ed7080d02e2722cc08c82cf5abc20ee83cb1d74629d6",
+          "sha256": "04fd521f77aca7f3aece2c30d5e19b79567a9998bc5ff8d455069dca5a569968",
+          "edition": "turkish_rwwad",
+          "reference": "35:37",
+          "rowID": "3697",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:37",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            93140,
+            93493
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Rabbimiz! Bizi çıkar, (önce) yaptığımızın yerine salih ameller işleyelim!”"
+    },
+    "Q37-06": {
+      "verse": "35:37",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        121,
+        151
+      ],
+      "sourceArabic": "غَيْرَ الَّذِي كُنَّا نَعْمَلُ",
+      "selections": [
+        {
+          "text": "(önce) yaptığımızın yerine",
+          "range": [
+            36,
+            62
+          ],
+          "parentSHA256": "21db02d4d387c3437ab6ed7080d02e2722cc08c82cf5abc20ee83cb1d74629d6",
+          "sha256": "a174e11c1a1618ba6784fe2aaad13ac15d152297e7af1403f5d50b65bc4cf15b",
+          "edition": "turkish_rwwad",
+          "reference": "35:37",
+          "rowID": "3697",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:37",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            93162,
+            93515
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“(önce) yaptığımızın yerine”"
+    },
+    "S37-02": {
+      "verse": "35:37",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        33,
+        51
+      ],
+      "sourceArabic": "وأصدقها حارث وهمام",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "Bu isimlerden insanın durumunu en doğru anlatanlar Hâris ve Hemmâm’dır.",
+          "reference": "Ebû Dâvûd 4950",
+          "arabicWitness": {
+            "arabicParentSHA256": "e32e7c099fd4aafe8468be4954866ba2fa3e31271350ecff8749a21d0c22a3d2",
+            "arabicWitnessText": "وَأَصْدَقُهَا حَارِثٌ وَهَمَّامٌ",
+            "arabicWitnessRange": [
+              433,
+              465
+            ],
+            "arabicWitnessSHA256": "9812a2ba2e2d31376f55bc3ab63077c17c49099ce1b1491046fdfb62a273c67d"
+          },
+          "originalURL": "https://sunnah.com/abudawud:4950"
+        }
+      ],
+      "display": "“Bu isimlerden insanın durumunu en doğru anlatanlar Hâris ve Hemmâm’dır.”"
+    },
+    "S37-03": {
+      "verse": "35:37",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        344,
+        387
+      ],
+      "sourceArabic": "كل الناس يغدو، فبائع نفسه فمعتقها أو موبقها",
+      "selections": [
+        {
+          "text": "Herkes sabahtan (pazara çıkar) nefsini satar; kimi onu azat kimi de helak eder.",
+          "range": [
+            360,
+            439
+          ],
+          "parentSHA256": "5c5c98c4120fe7e64092c7207655c8adc57e04ec42fe6b1a6e409de1ea5d212c",
+          "sha256": "0ff5d53c338e108d10b26da888e7817743115009762d0f3044cc19a01d0b4c83",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "65004",
+          "parentPointer": "row:65004/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "485ce48c069386e21c276261e7206152151375c8fb6f362a27ebd1e26358233c",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/65004",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Müslim rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            95343
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/65004",
+          "reference": "Müslim 223"
+        }
+      ],
+      "display": "“Herkes sabahtan (pazara çıkar) nefsini satar; kimi onu azat kimi de helak eder.”"
+    },
+    "Q37-07": {
+      "verse": "35:37",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        120,
+        231
+      ],
+      "sourceArabic": "إِنْ تَكُونُوا تَأْلَمُونَ فَإِنَّهُمْ يَأْلَمُونَ كَمَا تَأْلَمُونَ وَتَرْجُونَ مِنَ اللَّهِ مَا لَا يَرْجُونَ",
+      "selections": [
+        {
+          "text": "Siz (yaralanıp) acı duyuyorsanız onlar da sizin hissettiğiniz gibi acı duyuyor. Onların ümit etmediği şeyi (sevap ve zaferi) siz Allah Teâlâ'dan ümit edersiniz.",
+          "range": [
+            57,
+            217
+          ],
+          "parentSHA256": "c9633770214c8bb625b813bd6e2a5613ab2b1a9633ef251a49eceb6d9a6078dc",
+          "sha256": "eec42964d7fe30a6a10e93947f0ba94f8b7c4251c1ea2827ff0781b2ec1fd1f0",
+          "edition": "turkish_rwwad",
+          "reference": "4:104",
+          "rowID": "597",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/4:104",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/4/104",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/4/104",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Siz (yaralanıp) acı duyuyorsanız onlar da sizin hissettiğiniz gibi acı duyuyor. Onların ümit etmediği şeyi (sevap ve zaferi) siz Allah Teâlâ'dan ümit edersiniz.”"
+    },
+    "Q37-08": {
+      "verse": "35:37",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        49,
+        131
+      ],
+      "sourceArabic": "أَوَلَمْ نُعَمِّرْكُمْ مَا يَتَذَكَّرُ فِيهِ مَنْ تَذَكَّرَ وَجَاءَكُمُ النَّذِيرُ",
+      "selections": [
+        {
+          "text": "Size düşünecek kimsenin düşünebileceği kadar bir ömür vermedik mi? Size uyarıcı da gelmedi mi?",
+          "range": [
+            110,
+            204
+          ],
+          "parentSHA256": "21db02d4d387c3437ab6ed7080d02e2722cc08c82cf5abc20ee83cb1d74629d6",
+          "sha256": "64df62604759e5767f238ebffae183b4fb3b5ffb261affe57ae1b5398c08035a",
+          "edition": "turkish_rwwad",
+          "reference": "35:37",
+          "rowID": "3697",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:37",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            93236,
+            95548
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Size düşünecek kimsenin düşünebileceği kadar bir ömür vermedik mi? Size uyarıcı da gelmedi mi?”"
+    },
+    "S37-04": {
+      "verse": "35:37",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        208,
+        255
+      ],
+      "sourceArabic": "أعذر الله إلى امرئ أخّر أجله حتى بلّغه ستين سنة",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "Allah, ecelini altmış yaşına ulaşıncaya kadar ertelediği kimseye mazeret ileri sürecek bir şey bırakmamıştır.",
+          "reference": "Buhârî 6419",
+          "arabicWitness": {
+            "arabicParentSHA256": "07e9dd431444a9ea71afc5f7313c8d3bbc4077dbdba0a9a514215d223f594dc8",
+            "arabicWitnessText": "أَعْذَرَ اللَّهُ إِلَى امْرِئٍ أَخَّرَ أَجَلَهُ حَتَّى بَلَّغَهُ سِتِّينَ سَنَةً",
+            "arabicWitnessRange": [
+              238,
+              318
+            ],
+            "arabicWitnessSHA256": "6247865b7739ef994b5a4448d3bcf9889ba3ef6b50a40ca552c701e1e8d99b5a"
+          },
+          "originalURL": "https://sunnah.com/bukhari:6419"
+        }
+      ],
+      "display": "“Allah, ecelini altmış yaşına ulaşıncaya kadar ertelediği kimseye mazeret ileri sürecek bir şey bırakmamıştır.”"
+    },
+    "Q37-09": {
+      "verse": "35:37",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        120,
+        164
+      ],
+      "sourceArabic": "وَلَوْ رُدُّوا لَعَادُوا لِمَا نُهُوا عَنْهُ",
+      "selections": [
+        {
+          "text": "Eğer (dünyaya) geri gönderilseler yine kendilerine yasak edilen şeylere döneceklerdir.",
+          "range": [
+            66,
+            152
+          ],
+          "parentSHA256": "b77afe4a2f4873658d032535822f3ece5079ad88e935c2910fad7d6db93736c7",
+          "sha256": "accbe97425d36ddc27987d1fa1988077a2e301395c6495f2aafc6eb8906320b9",
+          "edition": "turkish_rwwad",
+          "reference": "6:28",
+          "rowID": "817",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/6:28",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/6/28",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            96562
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/6/28",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Eğer (dünyaya) geri gönderilseler yine kendilerine yasak edilen şeylere döneceklerdir.”"
+    },
+    "Q37-10": {
+      "verse": "35:37",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        22,
+        65
+      ],
+      "sourceArabic": "فَذُوقُوا فَمَا لِلظَّالِمِينَ مِنْ نَصِيرٍ",
+      "selections": [
+        {
+          "text": "Şimdi tadın (azabı)! Zalimlerin yardımcısı yoktur.",
+          "range": [
+            205,
+            255
+          ],
+          "parentSHA256": "21db02d4d387c3437ab6ed7080d02e2722cc08c82cf5abc20ee83cb1d74629d6",
+          "sha256": "2182749b80db745f8c0f3300f3ce46507d7068501c2c7c89c110c776bf325cd4",
+          "edition": "turkish_rwwad",
+          "reference": "35:37",
+          "rowID": "3697",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:37",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            93331
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/37",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Şimdi tadın (azabı)! Zalimlerin yardımcısı yoktur.”"
+    }
+  },
+  "indirectHadith": [
+    {
+      "kind": "historical-sira",
+      "paragraph": 3,
+      "reference": "Ibn Hishām, al-Sīra al-nabawiyya, 1/469–470 (owner edition)",
+      "scope": "Umm Salama, Abū Salama and their son Salama, their separation and reunion in Medina. Ibn Isḥāq transmits her account. The source edition in this check has distinct pagination.",
+      "witnesses": [
+        {
+          "sourceURL": "https://arabic-keyboard.info/books/ar/read-book/%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D8%A8%D9%86-%D9%87%D8%B4%D8%A7%D9%85-%D8%AA-%D8%B7%D9%87-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81-%D8%B3%D8%B9%D8%AF",
+          "archiveSHA256": "c7e07192130cf963a43c367ec05e85f678cbaa16b48bbc2f14e16a7185574855",
+          "pointer": "lines 2091 onward"
+        }
+      ],
+      "verse": "35:33"
+    },
+    {
+      "paragraph": 4,
+      "reference": "Muslim 2979",
+      "scope": "Poor emigrants enter Paradise forty autumns before the rich. The transmitter is ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ; no narrower descriptor for the rich is asserted. Indirect only.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=20492",
+          "locator": 2979
+        },
+        {
+          "sourceURL": "https://d1.islamhouse.com/data/ru/ih_books/single/ru_sahih_muslim.pdf#page=838",
+          "archiveSHA256": "80a024f17e743e859a808088f904ad4ded9a3d78dc88b31e7d37742b877d7cd6",
+          "abridgedItem": 2097,
+          "physicalPage": 838
+        }
+      ],
+      "verse": "35:33"
+    }
+  ]
+}

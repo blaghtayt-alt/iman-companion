@@ -1,0 +1,3307 @@
+{
+  "scope": "Russian Fāṭir 35:38–45",
+  "readerSHA256": "d88da22be66706bee82d4c4bf887b65b3642c53fd8d13d75a4e99f1740b52a30",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "sourceNotes": [
+    "Перевод смыслов аятов Корана — центр «Руввад ат-Тарджама», русская версия 1.0.1, QuranEnc.",
+    "Русский перевод хадисов — HadeethEnc, версия 2.25.0.",
+    "Для 28:82 использован перевод Абу Аделя, QuranEnc, версия 1.0.0.",
+    "Аль-Бухари, № 3826: слова Зайда ибн ‘Амра. Ат-Тирмизи, № 2654: слова о трёх побуждениях к поиску знания. Эти отрывки переданы по смыслу с арабского. Ат-Тирмизи привёл замечание о памяти одного из передатчиков, а аль-Альбани оценил хадис № 2654 как хороший.",
+    "Для 33:23 использован перевод Абу Аделя, QuranEnc, версия 1.0.0.",
+    "Аль-Бухари, № 3 и 3039. Русский перевод Абдуллы Нирши, сокращённый сборник аз-Зубайди.",
+    "В рассказе о солнце (аль-Бухари, № 3124) указано время послеполуденной молитвы или близкое к нему. В размышлении говорится о приближении заката.",
+    "Абу Дауд, № 4338; ср. ат-Тирмизи, № 2168. Слова «от Него» есть в арабском тексте, приведённом HadeethEnc, и в параллельной передаче у ат-Тирмизи.",
+    "В параллельном издании сокращённого сборника аль-Бухари поясняется, что Хубал был идолом в Каабе, которому поклонялись люди из племени Бану Кинана (прим. 257), а аль-‘Узза — именем женского божества (прим. 258).",
+    "Ат-Табарани, «Аль-Му‘джам аль-кабир», № 3718. Смысл слов о мольбе притесняемого передан с арабского; аль-Альбани оценил хадис как хороший («Сахих аль-джами‘», № 117).",
+    "30:2 [56] Словом «ар-рум» арабы называли византийцев — население Восточной Римской империи, именовавшее себя «ромеями» (romaioi). Поэтому перевод «ромеи» в данном контексте точнее, чем «римляне», поскольку речь идёт не о жителях Западной Римской империи.",
+    "85:1 [74] Эти термины обозначают двенадцать секторов, на которые делится эклиптика, и которые используются для описания положения Солнца, Луны и планет (в астрономии и астрологии)."
+  ],
+  "editions": {
+    "russian_rwwad": {
+      "edition": "russian_rwwad",
+      "translator": "Russian Translation – Rowwad Translation Center",
+      "version": "1.0.1",
+      "archiveSHA256": "afa61d8a18a8865080809b742700cffced5eb017f7e3eab143aef68eb22782bc",
+      "archiveURL": "https://quranenc.com/downloads/csv/russian_rwwad_v1.0.1-csv.1.csv",
+      "sourceHeader": "Translation Info:\n#---------------------------\n# Translation of the meanings of the Noble Qur'an\n# Language: Russian\n# Translation ID: russian_rwwad\n# Source: https://quranenc.com\n# URL: https://quranenc.com/en/browse/russian_rwwad\n# Last update: 2026-03-29 15:06:16 (v1.0.1-csv.1)\n# Check for updates: https://quranenc.com/check/russian_rwwad/v1.0.1-csv.1\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------"
+    },
+    "russian_aboadel": {
+      "edition": "russian_aboadel",
+      "translator": "Абу Адель",
+      "version": "1.0.0",
+      "archiveURL": "https://quranenc.com/downloads/csv/russian_aboadel_v1.0.0-csv.1.csv",
+      "archiveSHA256": "770d7034516619bba67e7a02794e223a972114b616783a63919e60241d6ee7b5",
+      "sourceHeader": "Translation Info:\n#---------------------------\n# Translation of the meanings of the Noble Qur'an\n# Language: Russian\n# Translation ID: russian_aboadel\n# Source: https://quranenc.com\n# URL: https://quranenc.com/en/browse/russian_aboadel\n# Last update: 2026-02-14 14:03:26 (v1.0.0-csv.1)\n# Check for updates: https://quranenc.com/check/russian_aboadel/v1.0.0-csv.1\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------"
+    },
+    "hadeethenc_ru_v2.25.0": {
+      "edition": "hadeethenc_ru_v2.25.0",
+      "translator": "HadeethEnc Russian translation; individual translator not specified",
+      "version": "2.25.0",
+      "sourceURL": "https://hadeethenc.com/ru",
+      "sourceHeader": "#---------------------------\n# Translated Prophetic Hadiths\n# Language: Русский\n# Source: https://hadeethenc.com/ru\n# Last update: 2026-06-20 17:20:24 (v2.25.0)\n# Check for updates: https://hadeethenc.com/en/check/ru/v2.25.0\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------",
+      "archiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64"
+    },
+    "owner_arabic": {
+      "edition": "owner_arabic",
+      "description": "Exact Arabic grammatical or lexical token in the source commentary."
+    },
+    "iman_ru_from_cited_arabic": {
+      "edition": "iman_ru_from_cited_arabic",
+      "translator": "Передача смысла проекта по указанному арабскому источнику."
+    },
+    "bukhari_ru_nirsha_zubaydi": {
+      "edition": "bukhari_ru_nirsha_zubaydi",
+      "translator": "Абдулла Нирша",
+      "publication": "Сахих аль-Бухари (Мухтасар), труд аз-Зубайди",
+      "sourceURL": "https://www.muslim-library.com/dl/books/ru4264.pdf",
+      "archiveSHA256": "63707db77c080a40f1409f02e0d003243f87b1148b93353a40cf8169f0841e63"
+    }
+  },
+  "occurrences": {
+    "Q38-01": {
+      "verse": "35:38",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        235,
+        324
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ عَالِمُ غَيْبِ السَّمَاوَاتِ وَالْأَرْضِ إِنَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:38",
+          "rowID": "3698",
+          "text": "Воистину, Аллах — знающий сокровенное небес и земли. Воистину, Он — знающий то, что таится в сердцах.",
+          "range": [
+            0,
+            101
+          ],
+          "parentSHA256": "783b2e103e8b36584c6bee99b507cfb633621bdb5c58013ed358c8e829c99f50",
+          "sha256": "783b2e103e8b36584c6bee99b507cfb633621bdb5c58013ed358c8e829c99f50",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Аллах — знающий сокровенное небес и земли. Воистину, Он — знающий то, что таится в сердцах.»"
+    },
+    "Q38-02": {
+      "verse": "35:38",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        489,
+        558
+      ],
+      "sourceArabic": "وَلَوْ رُدُّوا لَعَادُوا لِمَا نُهُوا عَنْهُ وَإِنَّهُمْ لَكَاذِبُونَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "6:28",
+          "rowID": "817",
+          "text": "А если бы они были возвращены, то непременно вернулись бы к тому, что им запрещалось, и, воистину, они — лжецы",
+          "range": [
+            57,
+            167
+          ],
+          "parentSHA256": "af7d54687a351657b23aa0e275e89d0acb2b4b429ee788c8be3d0eb44a6fe963",
+          "sha256": "28cacc2e8fc0814eee019fa38665ceae6834f7704e8513a2936c9e87456d2d5e",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/6",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«А если бы они были возвращены, то непременно вернулись бы к тому, что им запрещалось, и, воистину, они — лжецы»"
+    },
+    "Q38-03": {
+      "verse": "35:38",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        133,
+        165
+      ],
+      "sourceArabic": "غَيْبِ السَّمَاوَاتِ وَالْأَرْضِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:38",
+          "rowID": "3698",
+          "text": "сокровенное небес и земли",
+          "range": [
+            26,
+            51
+          ],
+          "parentSHA256": "783b2e103e8b36584c6bee99b507cfb633621bdb5c58013ed358c8e829c99f50",
+          "sha256": "cefb21a4731c851626ae151cd0937d2d27462ec0823382446bb490fddb0cfa47",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«сокровенное небес и земли»"
+    },
+    "Q38-04": {
+      "verse": "35:38",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        326,
+        360
+      ],
+      "sourceArabic": "إِنَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:38",
+          "rowID": "3698",
+          "text": "Воистину, Он — знающий то, что таится в сердцах",
+          "range": [
+            53,
+            100
+          ],
+          "parentSHA256": "783b2e103e8b36584c6bee99b507cfb633621bdb5c58013ed358c8e829c99f50",
+          "sha256": "150653b9de4f2c82587f1265159955a59c3356d857cb466c76b1abf6564bfe22",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Он — знающий то, что таится в сердцах»"
+    },
+    "Q39-01": {
+      "verse": "35:39",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        18,
+        65
+      ],
+      "sourceArabic": "هُوَ الَّذِي جَعَلَكُمْ خَلَائِفَ فِي الْأَرْضِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:39",
+          "rowID": "3699",
+          "text": "Он — Тот, Кто сделал вас преемниками на земле",
+          "range": [
+            0,
+            45
+          ],
+          "parentSHA256": "5b04300ed43a8382e92eb27d4dcb862f85f03e66578de4dda2159b3983007856",
+          "sha256": "a5bfb06f529fcef3ed69dae25f7b5f5620782e66f74084ab899a4491f4af33cd",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Он — Тот, Кто сделал вас преемниками на земле»"
+    },
+    "Q39-02": {
+      "verse": "35:39",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        276,
+        338
+      ],
+      "sourceArabic": "وَاذْكُرُوا إِذْ جَعَلَكُمْ خُلَفَاءَ مِنْ بَعْدِ قَوْمِ نُوحٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "7:69",
+          "rowID": "1023",
+          "text": "И вспомните, как Он сделал вас преемниками после народа Нуха",
+          "range": [
+            133,
+            193
+          ],
+          "parentSHA256": "585c3eef6d59ff52488d418203a4a6d3bed8095c5708bf97ded7e727d94d773a",
+          "sha256": "8c44c05b21dd59d39cfaece0f713bd575d4812501b347bbe66b5165a1b372171",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/7",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И вспомните, как Он сделал вас преемниками после народа Нуха»"
+    },
+    "Q39-03": {
+      "verse": "35:39",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        130,
+        280
+      ],
+      "sourceArabic": "إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَنْ يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنْسَانُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "33:72",
+          "rowID": "3605",
+          "text": "Воистину, Мы предложили доверенное [Аллахом] небесам, земле и горам, но они отказались нести его и устрашились его, а человек понёс его",
+          "range": [
+            0,
+            135
+          ],
+          "parentSHA256": "83a8f10a846689c7d1b773c602b63b3cc4954854c697af999584899d970b46ef",
+          "sha256": "ba0c55cf523a32d834baf7bddc320ecb05b9407e425e21edcb2c12fddf5a9e41",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/33",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Мы предложили доверенное [Аллахом] небесам, земле и горам, но они отказались нести его и устрашились его, а человек понёс его»"
+    },
+    "Q39-04": {
+      "verse": "35:39",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        349,
+        382
+      ],
+      "sourceArabic": "فَمَنْ كَفَرَ فَعَلَيْهِ كُفْرُهُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:39",
+          "rowID": "3699",
+          "text": "Кто отверг веру — на том [бремя] его неверия",
+          "range": [
+            47,
+            91
+          ],
+          "parentSHA256": "5b04300ed43a8382e92eb27d4dcb862f85f03e66578de4dda2159b3983007856",
+          "sha256": "c6616286be7c4036094347b3ed097adc63091131ee2d18e58ccaf323eff70856",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Кто отверг веру — на том [бремя] его неверия»"
+    },
+    "Q39-05": {
+      "verse": "35:39",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        164,
+        234
+      ],
+      "sourceArabic": "وَلَا يَزِيدُ الْكَافِرِينَ كُفْرُهُمْ عِنْدَ رَبِّهِمْ إِلَّا مَقْتًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:39",
+          "rowID": "3699",
+          "text": "И это неверие не прибавляет отвергшим веру ничего перед их Господом, кроме ненависти",
+          "range": [
+            93,
+            177
+          ],
+          "parentSHA256": "5b04300ed43a8382e92eb27d4dcb862f85f03e66578de4dda2159b3983007856",
+          "sha256": "eaa9151edb03bdfd89eba9a62bc811a761e8e5868aba829daf6ec2eafd7403c5",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И это неверие не прибавляет отвергшим веру ничего перед их Господом, кроме ненависти»"
+    },
+    "Q39-06": {
+      "verse": "35:39",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        204,
+        276
+      ],
+      "sourceArabic": "يَا لَيْتَ لَنَا مِثْلَ مَا أُوتِيَ قَارُونُ إِنَّهُ لَذُو حَظٍّ عَظِيمٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "28:79",
+          "rowID": "3331",
+          "text": "О, если бы у нас было подобное тому, что дано Каруну! Воистину, он — обладатель великой доли!",
+          "range": [
+            97,
+            190
+          ],
+          "parentSHA256": "fdf4625fe8492c8330119aa3fbb8677465f0ff8655a8ef6229a803a9231222ce",
+          "sha256": "e1bd4823ed54400776a2536e73cc64363800dccbcc6e477eba1fda33b2a86915",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/28",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«О, если бы у нас было подобное тому, что дано Каруну! Воистину, он — обладатель великой доли!»"
+    },
+    "Q39-07": {
+      "verse": "35:39",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        385,
+        477
+      ],
+      "sourceArabic": "لَوْلَا أَنْ مَنَّ اللَّهُ عَلَيْنَا لَخَسَفَ بِنَا وَيْكَأَنَّهُ لَا يُفْلِحُ الْكَافِرُونَ",
+      "selections": [
+        {
+          "edition": "russian_aboadel",
+          "reference": "28:82",
+          "rowID": "3334",
+          "text": "Если бы не проявил Аллах милость к нам, то непременно заставил бы (землю) поглотить нас (за то, что мы сказали). О, похоже, что не обретут успеха неверующие (ни в этом мире, ни в Вечной жизни)!",
+          "range": [
+            225,
+            418
+          ],
+          "parentSHA256": "70739cd66389ecd6e140a8298f760d82157fc6b2adaef5650f43e5ce19ac42c1",
+          "sha256": "249b744bcdd69a60c9be4dc74e06232fc4a634fbdf27b84d01b068f4e31ebf53",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Абу Адель",
+          "link": "https://quranenc.com/ru/browse/russian_aboadel/28",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Если бы не проявил Аллах милость к нам, то непременно заставил бы (землю) поглотить нас (за то, что мы сказали). О, похоже, что не обретут успеха неверующие (ни в этом мире, ни в Вечной жизни)!»"
+    },
+    "Q39-08": {
+      "verse": "35:39",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        116,
+        176
+      ],
+      "sourceArabic": "وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ وَلَوْ أَعْجَبَكُمْ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "2:221",
+          "rowID": "228",
+          "text": "ибо верующий раб лучше придающего Ему сотоварищей, даже если он восхищает вас",
+          "range": [
+            238,
+            315
+          ],
+          "parentSHA256": "ec9da51e4f6af44763e6d225979df4605b09ab0de7a81fddafb46d0d696424cd",
+          "sha256": "6856e148130117aef230f89a49346d2bc33ba6db751d8aadfdcb74592ff9b94d",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/2",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«ибо верующий раб лучше придающего Ему сотоварищей, даже если он восхищает вас»"
+    },
+    "S39-01": {
+      "verse": "35:39",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        332,
+        400
+      ],
+      "sourceArabic": "لو كانت الدنيا تعدل عند الله جناح بعوضة، ما سقى كافرًا منها شربة ماء",
+      "selections": [
+        {
+          "edition": "hadeethenc_ru_v2.25.0",
+          "kind": "published-hadith",
+          "reference": "Tirmidhī 2320",
+          "rowID": "3695",
+          "text": "Если бы мир этот стоил у Аллаха хотя бы комариного крыла, то Он не дал бы из него неверующему и глотка воды",
+          "range": [
+            126,
+            233
+          ],
+          "parentSHA256": "c9aed277a7fd9bd022377c6d5f9c6ef433c60243f448753c29ebb1b3d418a85d",
+          "sha256": "6f9e778215e1c86dc19270370afdd62dcbca43489d06af54e8cc9367785840b5",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://hadeethenc.com/ru/browse/hadith/3695",
+          "parentArchiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64",
+          "parentRowPointer": "sheet1!E467",
+          "matchedArabicSHA256": "850dfbdf57bfba782db6ca51107400ce890bfb1138d7fbb7d032df0ebb6cc2a2",
+          "arabicGrade": "صحيح",
+          "russianGrade": "[Достоверный]",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/ru/browse/hadith/3695"
+        }
+      ],
+      "display": "«Если бы мир этот стоил у Аллаха хотя бы комариного крыла, то Он не дал бы из него неверующему и глотка воды»"
+    },
+    "Q39-09": {
+      "verse": "35:39",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        42,
+        181
+      ],
+      "sourceArabic": "إِنَّ الَّذِينَ كَفَرُوا يُنَادَوْنَ لَمَقْتُ اللَّهِ أَكْبَرُ مِنْ مَقْتِكُمْ أَنْفُسَكُمْ إِذْ تُدْعَوْنَ إِلَى الْإِيمَانِ فَتَكْفُرُونَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "40:10",
+          "rowID": "4143",
+          "text": "Воистину, тем, которые отвергли веру, будет сказано: «Ненависть Аллаха к вам больше вашей ненависти к самим себе: когда вас звали к вере, вы отвергали!»",
+          "range": [
+            0,
+            152
+          ],
+          "parentSHA256": "cb0a04d8ccc3e4152c3c9bc5e3b7f26a99c40502fb76459c95b8552130b77100",
+          "sha256": "cb0a04d8ccc3e4152c3c9bc5e3b7f26a99c40502fb76459c95b8552130b77100",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/40",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "„Воистину, тем, которые отвергли веру, будет сказано: «Ненависть Аллаха к вам больше вашей ненависти к самим себе: когда вас звали к вере, вы отвергали!»“"
+    },
+    "Q39-10": {
+      "verse": "35:39",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        234,
+        281
+      ],
+      "sourceArabic": "إِذْ تُدْعَوْنَ إِلَى الْإِيمَانِ فَتَكْفُرُونَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "40:10",
+          "rowID": "4143",
+          "text": "когда вас звали к вере, вы отвергали",
+          "range": [
+            114,
+            150
+          ],
+          "parentSHA256": "cb0a04d8ccc3e4152c3c9bc5e3b7f26a99c40502fb76459c95b8552130b77100",
+          "sha256": "92932e0dc9fe4a6bf371c4d8680c0ae3226a97c6fdbab8d8940cb407c8c53274",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/40",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«когда вас звали к вере, вы отвергали»"
+    },
+    "Q39-11": {
+      "verse": "35:39",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        15,
+        69
+      ],
+      "sourceArabic": "وَلَا يَزِيدُ الْكَافِرِينَ كُفْرُهُمْ إِلَّا خَسَارًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:39",
+          "rowID": "3699",
+          "text": "оно же не прибавляет им ничего, кроме убытка",
+          "range": [
+            179,
+            223
+          ],
+          "parentSHA256": "5b04300ed43a8382e92eb27d4dcb862f85f03e66578de4dda2159b3983007856",
+          "sha256": "785ff30ec35473b705772555c2e84240641dfe632ac6665917d14b71ffdbfe89",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«оно же не прибавляет им ничего, кроме убытка»"
+    },
+    "Q40-01": {
+      "verse": "35:40",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        108,
+        255
+      ],
+      "sourceArabic": "قُلْ أَرَأَيْتُمْ شُرَكَاءَكُمُ الَّذِينَ تَدْعُونَ مِنْ دُونِ اللَّهِ أَرُونِي مَاذَا خَلَقُوا مِنَ الْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِي السَّمَاوَاتِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:40",
+          "rowID": "3700",
+          "text": "Скажи: «Видели ли вы ваших сотоварищей, к которым вы взываете помимо Аллаха? Покажите мне, что они сотворили на земле. Или же у них есть доля в небесах?",
+          "range": [
+            0,
+            152
+          ],
+          "parentSHA256": "600415a7e84ed09ae19150b0994f891231682bb9fc33c741fc67cf57badeae84",
+          "sha256": "a4bdf42afec7bd0479a31bb1b5138f7d85fb1db11f69dbd98b0dab09d0c67490",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "„Скажи: «Видели ли вы ваших сотоварищей, к которым вы взываете помимо Аллаха? Покажите мне, что они сотворили на земле. Или же у них есть доля в небесах?»“"
+    },
+    "Q40-02": {
+      "verse": "35:40",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        456,
+        513
+      ],
+      "sourceArabic": "أَمْ آتَيْنَاهُمْ كِتَابًا فَهُمْ عَلَىٰ بَيِّنَتٍ مِنْهُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:40",
+          "rowID": "3700",
+          "text": "Или же Мы даровали им Писание, так что они [опираются] на ясное знамение из него?",
+          "range": [
+            153,
+            234
+          ],
+          "parentSHA256": "600415a7e84ed09ae19150b0994f891231682bb9fc33c741fc67cf57badeae84",
+          "sha256": "3c44c87215bfb2ec2a96982090e62d016bbdeb77503bb0d8d1bdf288bbca422f",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Или же Мы даровали им Писание, так что они [опираются] на ясное знамение из него?»"
+    },
+    "Q40-03": {
+      "verse": "35:40",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        211,
+        304
+      ],
+      "sourceArabic": "إِنَّ الَّذِينَ تَدْعُونَ مِنْ دُونِ اللَّهِ لَنْ يَخْلُقُوا ذُبَابًا وَلَوِ اجْتَمَعُوا لَهُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "22:73",
+          "rowID": "2668",
+          "text": "Воистину, те, к кому вы взываете помимо Аллаха, не сотворят и мухи, даже если соберутся для этого все вместе",
+          "range": [
+            55,
+            163
+          ],
+          "parentSHA256": "fdb405f0e171cacf34322200d9ab1fdd410ecd562c9c028a9fa361b9ef4dd0ec",
+          "sha256": "b8bf7397bcf5e8f3ebd6000d2c0de3d4c54230f963d3f7f7b566b7b700d1eaac",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/22",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, те, к кому вы взываете помимо Аллаха, не сотворят и мухи, даже если соберутся для этого все вместе»"
+    },
+    "Q40-04": {
+      "verse": "35:40",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        369,
+        463
+      ],
+      "sourceArabic": "وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "2:23",
+          "rowID": "30",
+          "text": "Если вы пребываете в сомнении о том, что Мы ниспослали Нашему рабу, то представьте суру, подобную этой",
+          "range": [
+            0,
+            102
+          ],
+          "parentSHA256": "4271e209ad1ecece4ded47e1aa217fc078a1de81ddc8660765cdd8948088a4c0",
+          "sha256": "4b50d92770907a662e96de8348020b9d9c2cbb0c9daeea889703142105f66636",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/2",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Если вы пребываете в сомнении о том, что Мы ниспослали Нашему рабу, то представьте суру, подобную этой»"
+    },
+    "Q40-05": {
+      "verse": "35:40",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        503,
+        535
+      ],
+      "sourceArabic": "أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "7:54",
+          "rowID": "1008",
+          "text": "Знайте же: Ему принадлежит сотворение и повеление",
+          "range": [
+            229,
+            278
+          ],
+          "parentSHA256": "c4e33c3af107e77bc8cf6c9dd9c9c03b80b5d152a9f666f5cd6e2ec58db88751",
+          "sha256": "7603fb1d03335a3761204cc8cda1cb6fe1657734a4f5c1a943c851d89e244d91",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/7",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Знайте же: Ему принадлежит сотворение и повеление»"
+    },
+    "Q40-06": {
+      "verse": "35:40",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        139,
+        204
+      ],
+      "sourceArabic": "بَلْ إِنْ يَعِدُ الظَّالِمُونَ بَعْضُهُمْ بَعْضًا إِلَّا غُرُورًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:40",
+          "rowID": "3700",
+          "text": "Нет, напротив, несправедливые обещают друг другу лишь обольщение",
+          "range": [
+            236,
+            300
+          ],
+          "parentSHA256": "600415a7e84ed09ae19150b0994f891231682bb9fc33c741fc67cf57badeae84",
+          "sha256": "fcb22a93e6d11304a3e4395a07abec7f2ffc0c74f22b90002717dac57c7d725f",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Нет, напротив, несправедливые обещают друг другу лишь обольщение»"
+    },
+    "Q40-07": {
+      "verse": "35:40",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        122,
+        220
+      ],
+      "sourceArabic": "إِنَّمَا اتَّخَذْتُمْ مِنْ دُونِ اللَّهِ أَوْثَانًا مَوَدَّةَ بَيْنِكُمْ فِي الْحَيَاةِ الدُّنْيَا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "29:25",
+          "rowID": "3365",
+          "text": "Воистину, вы избрали себе идолов вместо Аллаха лишь ради взаимной привязанности в этой мирской жизни",
+          "range": [
+            14,
+            114
+          ],
+          "parentSHA256": "f893b21a57f15b9f78c91129f9f6df94288ddd0cd817e99ad29391a72ddff01b",
+          "sha256": "db119fe842210191046f271e6a28c5655af566819b7a0cdb234f5b0464571931",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/29",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, вы избрали себе идолов вместо Аллаха лишь ради взаимной привязанности в этой мирской жизни»"
+    },
+    "Q40-08": {
+      "verse": "35:40",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        82,
+        184
+      ],
+      "sourceArabic": "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَهُ خُوَارٌ فَقَالُوا هَٰذَا إِلَٰهُكُمْ وَإِلَٰهُ مُوسَىٰ فَنَسِيَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "20:88",
+          "rowID": "2436",
+          "text": "И он вывел им тельца — тело, издающее мычание. И они сказали: «Это — ваш бог и бог Мусы, но он забыл».",
+          "range": [
+            0,
+            102
+          ],
+          "parentSHA256": "7184896fe119abb749ceba7ea2ecf76f65b303225ee7dc1a3c7628787a9b2a5d",
+          "sha256": "7184896fe119abb749ceba7ea2ecf76f65b303225ee7dc1a3c7628787a9b2a5d",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/20",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "„И он вывел им тельца — тело, издающее мычание. И они сказали: «Это — ваш бог и бог Мусы, но он забыл».“"
+    },
+    "Q40-09": {
+      "verse": "35:40",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        296,
+        390
+      ],
+      "sourceArabic": "أَفَلَا يَرَوْنَ أَلَّا يَرْجِعُ إِلَيْهِمْ قَوْلًا وَلَا يَمْلِكُ لَهُمْ ضَرًّا وَلَا نَفْعًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "20:89",
+          "rowID": "2437",
+          "text": "Неужели они не видели, что он не отвечает им ни словом и не властен причинить им ни вреда, ни пользы?",
+          "range": [
+            0,
+            101
+          ],
+          "parentSHA256": "f305aea5373ea719f3b324b9e1fed079c1c60d60e49f20609249a4183693128a",
+          "sha256": "f305aea5373ea719f3b324b9e1fed079c1c60d60e49f20609249a4183693128a",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/20",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Неужели они не видели, что он не отвечает им ни словом и не властен причинить им ни вреда, ни пользы?»"
+    },
+    "Q40-10": {
+      "verse": "35:40",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        135,
+        258
+      ],
+      "sourceArabic": "مَا لَهُمْ بِهِ مِنْ عِلْمٍ وَلَا لِآبَائِهِمْ كَبُرَتْ كَلِمَةً تَخْرُجُ مِنْ أَفْوَاهِهِمْ إِنْ يَقُولُونَ إِلَّا كَذِبًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "18:5",
+          "rowID": "2145",
+          "text": "Нет у них об этом никакого знания, ни у их отцов. Велики слова, выходящие из их уст: они говорят не иначе как ложь.",
+          "range": [
+            0,
+            115
+          ],
+          "parentSHA256": "83e4a4f92a7ddb8141fc6a6dd30a326791eef83eee4000968f4450a4c40febc5",
+          "sha256": "83e4a4f92a7ddb8141fc6a6dd30a326791eef83eee4000968f4450a4c40febc5",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/18",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Нет у них об этом никакого знания, ни у их отцов. Велики слова, выходящие из их уст: они говорят не иначе как ложь.»"
+    },
+    "Q40-11": {
+      "verse": "35:40",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        388,
+        417
+      ],
+      "sourceArabic": "كَانَا يَأْكُلَانِ الطَّعَامَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "5:75",
+          "rowID": "744",
+          "text": "Оба они ели пищу",
+          "range": [
+            99,
+            115
+          ],
+          "parentSHA256": "3c66507e987ad85a0fd828fcb9e12262cde8e452561a402486a0e43a7ee0dbe3",
+          "sha256": "16698bf7741e6e3f4cd475e06ceafe44bb85d810cafb8428a599b52d2643f084",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/5",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Оба они ели пищу»"
+    },
+    "Q40-12": {
+      "verse": "35:40",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        534,
+        667
+      ],
+      "sourceArabic": "يَا أَيُّهَا النَّاسُ إِنَّ وَعْدَ اللَّهِ حَقٌّ فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا وَلَا يَغُرَّنَّكُمْ بِاللَّهِ الْغَرُورُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:5",
+          "rowID": "3665",
+          "text": "О люди! Воистину, обещание Аллаха истинно. Так пусть же не обольстит вас мирская жизнь, и пусть не обольстит вас в отношении Аллаха обольститель.",
+          "range": [
+            0,
+            145
+          ],
+          "parentSHA256": "ae41adc1022fbdc13b86ec5ffcfb2a8802f19aab6e8ceda2c58a3c690e3b8cb2",
+          "sha256": "ae41adc1022fbdc13b86ec5ffcfb2a8802f19aab6e8ceda2c58a3c690e3b8cb2",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«О люди! Воистину, обещание Аллаха истинно. Так пусть же не обольстит вас мирская жизнь, и пусть не обольстит вас в отношении Аллаха обольститель.»"
+    },
+    "Q40-13": {
+      "verse": "35:40",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        767,
+        832
+      ],
+      "sourceArabic": "بَلْ إِنْ يَعِدُ الظَّالِمُونَ بَعْضُهُمْ بَعْضًا إِلَّا غُرُورًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:40",
+          "rowID": "3700",
+          "text": "Нет, напротив, несправедливые обещают друг другу лишь обольщение",
+          "range": [
+            236,
+            300
+          ],
+          "parentSHA256": "600415a7e84ed09ae19150b0994f891231682bb9fc33c741fc67cf57badeae84",
+          "sha256": "fcb22a93e6d11304a3e4395a07abec7f2ffc0c74f22b90002717dac57c7d725f",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Нет, напротив, несправедливые обещают друг другу лишь обольщение»"
+    },
+    "Q41-01": {
+      "verse": "35:41",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        221,
+        283
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ يُمْسِكُ السَّمَاوَاتِ وَالْأَرْضَ أَنْ تَزُولَا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:41",
+          "rowID": "3701",
+          "text": "Воистину, Аллах удерживает небеса и землю, чтобы они не сошли [со своих мест]",
+          "range": [
+            0,
+            77
+          ],
+          "parentSHA256": "b1b698d0e0bc02f15e4b007fbd51d3bebd3f82ab38e1d1b06a93bb0da8a061c9",
+          "sha256": "f4d9f8130e087f6c54d50a057f3894e7dc75eb74a1972c07240966809cde0df4",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Аллах удерживает небеса и землю, чтобы они не сошли [со своих мест]»"
+    },
+    "Q41-02": {
+      "verse": "35:41",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        258,
+        320
+      ],
+      "sourceArabic": "وَلَئِنْ زَالَتَا إِنْ أَمْسَكَهُمَا مِنْ أَحَدٍ مِنْ بَعْدِهِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:41",
+          "rowID": "3701",
+          "text": "и если бы они сошли, то никто, кроме Него, не удержал бы их",
+          "range": [
+            79,
+            138
+          ],
+          "parentSHA256": "b1b698d0e0bc02f15e4b007fbd51d3bebd3f82ab38e1d1b06a93bb0da8a061c9",
+          "sha256": "59e80eed05f985b1ccd1314061496531eb6ae8181cb72b10482124e4cd32c63c",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«и если бы они сошли, то никто, кроме Него, не удержал бы их»"
+    },
+    "Q41-03": {
+      "verse": "35:41",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        63,
+        94
+      ],
+      "sourceArabic": "إِنَّهُ كَانَ حَلِيمًا غَفُورًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:41",
+          "rowID": "3701",
+          "text": "Воистину, Он всегда был [и пребудет] сдержанным, прощающим",
+          "range": [
+            140,
+            198
+          ],
+          "parentSHA256": "b1b698d0e0bc02f15e4b007fbd51d3bebd3f82ab38e1d1b06a93bb0da8a061c9",
+          "sha256": "58e0f07346636bb93526784bb6fd5d67633b3d8ff1cf05adcf215e41964d6d5f",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Он всегда был [и пребудет] сдержанным, прощающим»"
+    },
+    "Q41-04": {
+      "verse": "35:41",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        284,
+        374
+      ],
+      "sourceArabic": "إِنْ يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ ۝ وَمَا ذَٰلِكَ عَلَى اللَّهِ بِعَزِيزٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:16",
+          "rowID": "3676",
+          "text": "Если Он пожелает, Он погубит вас и приведёт [на ваше место] новое творение.",
+          "range": [
+            0,
+            75
+          ],
+          "parentSHA256": "45cb5be4a646886e4a8efe24ffaa3dd116603f3a46f52cd76170693396d61128",
+          "sha256": "45cb5be4a646886e4a8efe24ffaa3dd116603f3a46f52cd76170693396d61128",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:17",
+          "rowID": "3677",
+          "text": "И для Аллаха — это вовсе не трудно.",
+          "range": [
+            0,
+            35
+          ],
+          "parentSHA256": "75f609c901b56aef57c2ea28957a2af1ca0ac6dbf866d6a42805d797ebd964cb",
+          "sha256": "75f609c901b56aef57c2ea28957a2af1ca0ac6dbf866d6a42805d797ebd964cb",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Если Он пожелает, Он погубит вас и приведёт [на ваше место] новое творение. И для Аллаха — это вовсе не трудно.»"
+    },
+    "Q41-05": {
+      "verse": "35:41",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        418,
+        508
+      ],
+      "sourceArabic": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِمَا كَسَبُوا مَا تَرَكَ عَلَىٰ ظَهْرِهَا مِنْ دَابَّةٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:45",
+          "rowID": "3705",
+          "text": "Если бы Аллах взыскивал с людей за то, что они приобрели, то не оставил бы на её поверхности ни одного живого существа",
+          "range": [
+            0,
+            118
+          ],
+          "parentSHA256": "3d52317a05b554792e42f2625a55688ef6cbedef53bd35ce1eb156fbfdfb6ec5",
+          "sha256": "e917a529e7aa793e674c43ca79b62e649182090453045a4a8e10d50cf80eaf86",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Если бы Аллах взыскивал с людей за то, что они приобрели, то не оставил бы на её поверхности ни одного живого существа»"
+    },
+    "Q41-06": {
+      "verse": "35:41",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        85,
+        203
+      ],
+      "sourceArabic": "وَإِنْ مِنْ شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَٰكِنْ لَا تَفْقَهُونَ تَسْبِيحَهُمْ إِنَّهُ كَانَ حَلِيمًا غَفُورًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "17:44",
+          "rowID": "2073",
+          "text": "И нет ничего, что бы ни прославляло Его хвалой, но вы не понимаете их прославления. Воистину, Он всегда был [и пребудет] сдержанным, прощающим",
+          "range": [
+            55,
+            197
+          ],
+          "parentSHA256": "ec56e9e5d6452b76a83818ecfc90db8598a2dd6b3ff4248671f2672084e724c1",
+          "sha256": "ac065204bf5a922e17bae9a1e92cdb169d42d14ff82365bd5de33ebca269201c",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/17",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И нет ничего, что бы ни прославляло Его хвалой, но вы не понимаете их прославления. Воистину, Он всегда был [и пребудет] сдержанным, прощающим»"
+    },
+    "Q42-01": {
+      "verse": "35:42",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        58,
+        171
+      ],
+      "sourceArabic": "وَأَقْسَمُوا بِاللَّهِ جَهْدَ أَيْمَانِهِمْ لَئِنْ جَاءَهُمْ نَذِيرٌ لَيَكُونُنَّ أَهْدَىٰ مِنْ إِحْدَى الْأُمَمِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:42",
+          "rowID": "3702",
+          "text": "Они поклялись Аллахом — самой твёрдой из своих клятв — что если к ним придёт предостерегающий, то они непременно последуют более верным путём, чем любая другая община",
+          "range": [
+            0,
+            166
+          ],
+          "parentSHA256": "2de714d7c3cb56e53c1ee49dc3c975191481a661ac97672f5142e67af7bc9346",
+          "sha256": "f02063ad65dc783a01c6dc16cd0d95d4fdbe1b94469df1f3af9c0cf790b93567",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Они поклялись Аллахом — самой твёрдой из своих клятв — что если к ним придёт предостерегающий, то они непременно последуют более верным путём, чем любая другая община»"
+    },
+    "Q42-02": {
+      "verse": "35:42",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        240,
+        260
+      ],
+      "sourceArabic": "جَهْدَ أَيْمَانِهِمْ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:42",
+          "rowID": "3702",
+          "text": "самой твёрдой из своих клятв",
+          "range": [
+            24,
+            52
+          ],
+          "parentSHA256": "2de714d7c3cb56e53c1ee49dc3c975191481a661ac97672f5142e67af7bc9346",
+          "sha256": "6d53b233ba4e8ecd0eaa71542f2b09036237647714269bf4b6f89f155cf72cef",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«самой твёрдой из своих клятв»"
+    },
+    "Q42-03": {
+      "verse": "35:42",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        274,
+        280
+      ],
+      "sourceArabic": "لَئِنْ",
+      "selections": [
+        {
+          "edition": "owner_arabic",
+          "kind": "arabic-language-example",
+          "reference": "Fāṭir 35:42",
+          "rowID": "Q42-03",
+          "text": "لَئِنْ",
+          "range": [
+            274,
+            280
+          ],
+          "parentSHA256": "0cc795d29f9d50847eb36f8ebce340e61057529ea84df9b24f5a752331de0758",
+          "sha256": "22f15b9e7f1f1547da6fe31fa46ae5a40ffb50885df960eed44a0024e5197370",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "«لَئِنْ»"
+    },
+    "Q42-04": {
+      "verse": "35:42",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        307,
+        319
+      ],
+      "sourceArabic": "لَيَكُونُنَّ",
+      "selections": [
+        {
+          "edition": "owner_arabic",
+          "kind": "arabic-language-example",
+          "reference": "Fāṭir 35:42",
+          "rowID": "Q42-04",
+          "text": "لَيَكُونُنَّ",
+          "range": [
+            307,
+            319
+          ],
+          "parentSHA256": "0cc795d29f9d50847eb36f8ebce340e61057529ea84df9b24f5a752331de0758",
+          "sha256": "32b50c0072eaa1d036783e3de230a98951ae7dadad1b2783d9c317421019fe68",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "«لَيَكُونُنَّ»"
+    },
+    "Q42-05": {
+      "verse": "35:42",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        405,
+        488
+      ],
+      "sourceArabic": "أَوْ تَقُولُوا لَوْ أَنَّا أُنْزِلَ عَلَيْنَا الْكِتَابُ لَكُنَّا أَهْدَىٰ مِنْهُمْ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "6:157",
+          "rowID": "946",
+          "text": "Или чтобы вы не сказали: «Если бы нам было ниспослано Писание, мы последовали бы верному руководству лучше, чем они!»",
+          "range": [
+            0,
+            117
+          ],
+          "parentSHA256": "15ce7794348abdd7c8a589ab86c4f51f8bfc490ab07a095a824333c50f6df8e0",
+          "sha256": "ca1202d6f81e9222e09a6b7938592f055a5e96259a135740259a05e1a15da226",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/6",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "„Или чтобы вы не сказали: «Если бы нам было ниспослано Писание, мы последовали бы верному руководству лучше, чем они!»“"
+    },
+    "S42-01": {
+      "verse": "35:42",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        220,
+        313
+      ],
+      "sourceArabic": "الشاة خلقها الله، وأنزل لها من السماء الماء، وأنبت لها من الأرض، ثم تذبحونها على غير اسم الله",
+      "selections": [
+        {
+          "edition": "iman_ru_from_cited_arabic",
+          "kind": "project-hadith-rendering",
+          "reference": "Bukhārī 3826",
+          "rowID": "S42-01",
+          "text": "Аллах создал овцу, ниспослал для неё с неба воду и взрастил для неё корм из земли. А вы закалываете её во имя кого-то иного, кроме Аллаха!",
+          "range": null,
+          "sha256": "de853c96ab8214ef80a7a205ca6fa138ef99536b25bcef695bc4d7303806c8a0",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://sunnah.com/bukhari:3826",
+          "parentArchiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicParentSHA256": "b0e27aa49603be217ebc8a6fb5107d9fbed42e21607d48b7f85118a84a40ee09",
+          "arabicWitnessText": "الشَّاةُ خَلَقَهَا اللَّهُ، وَأَنْزَلَ لَهَا مِنَ السَّمَاءِ الْمَاءَ، وَأَنْبَتَ لَهَا مِنَ الأَرْضِ، ثُمَّ تَذْبَحُونَهَا عَلَى غَيْرِ اسْمِ اللَّهِ",
+          "arabicWitnessRange": [
+            655,
+            805
+          ],
+          "arabicWitnessSHA256": "1c1a4aca7d88922813f8c57ebef057ef98421649df8d80c26901e2caf631759e",
+          "originalURL": "https://sunnah.com/bukhari:3826"
+        }
+      ],
+      "display": "«Аллах создал овцу, ниспослал для неё с неба воду и взрастил для неё корм из земли. А вы закалываете её во имя кого-то иного, кроме Аллаха!» (передача смысла арабского текста, аль-Бухари 3826)"
+    },
+    "S42-02": {
+      "verse": "35:42",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        145,
+        180
+      ],
+      "sourceArabic": "من تقرب إلي شبرًا تقربت إليه ذراعًا",
+      "selections": [
+        {
+          "edition": "hadeethenc_ru_v2.25.0",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 7405; Muslim 2675",
+          "rowID": "3636",
+          "text": "Кто приблизится ко Мне на пядь, к тому Я приближусь на локоть",
+          "range": [
+            363,
+            424
+          ],
+          "parentSHA256": "70a9321f28a8b09b014e55c8bebc751822cd69059bb41a854a37e1ee929849cc",
+          "sha256": "64829d329752014cdb21301dc81db4e43535755ea18400ae9a4cac9b163ef8d4",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://hadeethenc.com/ru/browse/hadith/3636",
+          "parentArchiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64",
+          "parentRowPointer": "sheet1!E456",
+          "matchedArabicSHA256": "815218745e9efd8ce170aa89a894c405bf39ec59dd92470619fcd4884d5a427d",
+          "arabicGrade": "صحيح",
+          "russianGrade": "[Достоверный хадис]",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/ru/browse/hadith/3636"
+        }
+      ],
+      "display": "«Кто приблизится ко Мне на пядь, к тому Я приближусь на локоть»"
+    },
+    "Q42-06": {
+      "verse": "35:42",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        388,
+        519
+      ],
+      "sourceArabic": "إِنَّ فِيهَا قَوْمًا جَبَّارِينَ وَإِنَّا لَنْ نَدْخُلَهَا حَتَّىٰ يَخْرُجُوا مِنْهَا فَإِنْ يَخْرُجُوا مِنْهَا فَإِنَّا دَاخِلُونَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "5:22",
+          "rowID": "691",
+          "text": "Воистину, в ней — народ исполинов, и, воистину, мы ни за что не войдём туда, пока не выйдут они оттуда. Если же они выйдут из неё, тогда, воистину, мы войдём",
+          "range": [
+            22,
+            179
+          ],
+          "parentSHA256": "b4fdadb19252e7478323e82b26f7a97b552a75357083e0fd1c394d140e0332a7",
+          "sha256": "ab7397b28db746dcebecac4fb0c1cd16b2e5b2ad360ba39ed993f77bb3d3f6d1",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/5",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, в ней — народ исполинов, и, воистину, мы ни за что не войдём туда, пока не выйдут они оттуда. Если же они выйдут из неё, тогда, воистину, мы войдём»"
+    },
+    "Q42-07": {
+      "verse": "35:42",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        297,
+        352
+      ],
+      "sourceArabic": "وَوَضَعْنَا عَنْكَ وِزْرَكَ ۝ الَّذِي أَنْقَضَ ظَهْرَكَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "94:2",
+          "rowID": "6092",
+          "text": "и не сняли с тебя ношу,",
+          "range": [
+            0,
+            23
+          ],
+          "parentSHA256": "d2ef3b97c4e56dbbccc469603c94320b7fca8499ed8c25171019650b9ef819ba",
+          "sha256": "d2ef3b97c4e56dbbccc469603c94320b7fca8499ed8c25171019650b9ef819ba",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/94",
+          "publisherFootnotes": {}
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "94:3",
+          "rowID": "6093",
+          "text": "которая отягощала твою спину",
+          "range": [
+            0,
+            28
+          ],
+          "parentSHA256": "d809620c249f317e8139b89d3398442731f5b1127b407c790e1f2cf3260ab59c",
+          "sha256": "80388ed7bcf1b69df4174daf5625b0239e651985669f9f057936db9ea5be2347",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/94",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«и не сняли с тебя ношу, которая отягощала твою спину»"
+    },
+    "S42-03": {
+      "verse": "35:42",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        605,
+        672
+      ],
+      "sourceArabic": "ليجاري به العلماء، أو ليماري به السفهاء، أو يصرف به وجوه الناس إليه",
+      "selections": [
+        {
+          "edition": "iman_ru_from_cited_arabic",
+          "kind": "project-hadith-rendering",
+          "reference": "Tirmidhī 2654",
+          "rowID": "S42-03",
+          "text": "мериться знаниями с учёными, препираться с невеждами или привлекать к себе внимание людей",
+          "range": null,
+          "sha256": "e6fec880d2105595a9f0c41258479c1e99e7e79ca40bcedba21a98152bae75c9",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://sunnah.com/tirmidhi:2654",
+          "parentArchiveSHA256": "de2031568a420d8267f2230c7ac3834cd3886d5707eb65d66b13039c0a4ee107",
+          "arabicParentSHA256": "58f7b162084d942297c6ade0b94312baff9d4e2f3be59bac3f79c592e7553b3f",
+          "arabicWitnessText": "لِيُجَارِيَ بِهِ العُلَمَاءَ أَوْ لِيُمَارِيَ بِهِ السُّفَهَاءَ أَوْ يَصْرِفَ بِهِ وُجُوهَ النَّاسِ إِلَيْهِ",
+          "arabicWitnessRange": [
+            305,
+            413
+          ],
+          "arabicWitnessSHA256": "75d099e6cc574a30a993d535a37eb307a1fa3cac097ccb6cad1943562608580f",
+          "originalURL": "https://sunnah.com/tirmidhi:2654"
+        }
+      ],
+      "display": "«мериться знаниями с учёными, препираться с невеждами или привлекать к себе внимание людей» (передача смысла арабского текста, ат-Тирмизи 2654. Ат-Тирмизи высказал сомнение в надёжности памяти одного из передатчиков, а аль-Альбани счёл хадис хорошим)"
+    },
+    "Q42-08": {
+      "verse": "35:42",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        245,
+        366
+      ],
+      "sourceArabic": "فَلَمَّا كُتِبَ عَلَيْهِمُ الْقِتَالُ إِذَا فَرِيقٌ مِنْهُمْ يَخْشَوْنَ النَّاسَ كَخَشْيَةِ اللَّهِ أَوْ أَشَدَّ خَشْيَةً",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "4:77",
+          "rowID": "570",
+          "text": "Но когда им было предписано сражение, вот — часть их стала бояться людей, как боятся Аллаха, или даже сильнее",
+          "range": [
+            112,
+            221
+          ],
+          "parentSHA256": "1375dd869f113202dce93e2962c45435291fe8309811c2b2ac418ccd7a5c56d6",
+          "sha256": "bba03cff78eaae0719cdab758e4c2c9772033ffed43b544b3eb3a5725961d2d9",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/4",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Но когда им было предписано сражение, вот — часть их стала бояться людей, как боятся Аллаха, или даже сильнее»"
+    },
+    "Q42-09": {
+      "verse": "35:42",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        395,
+        506
+      ],
+      "sourceArabic": "وَلَقَدْ كُنْتُمْ تَمَنَّوْنَ الْمَوْتَ مِنْ قَبْلِ أَنْ تَلْقَوْهُ فَقَدْ رَأَيْتُمُوهُ وَأَنْتُمْ تَنْظُرُونَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "3:143",
+          "rowID": "436",
+          "text": "Действительно, вы желали смерти [на пути Аллаха] прежде, чем встретили её, а теперь увидели её своими глазами.",
+          "range": [
+            0,
+            110
+          ],
+          "parentSHA256": "a440d6969bf5d8198c9b3660c562012a6636311cd4477c12fa84ff3cbe9434f7",
+          "sha256": "a440d6969bf5d8198c9b3660c562012a6636311cd4477c12fa84ff3cbe9434f7",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/3",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Действительно, вы желали смерти [на пути Аллаха] прежде, чем встретили её, а теперь увидели её своими глазами.»"
+    },
+    "Q42-10": {
+      "verse": "35:42",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        388,
+        469
+      ],
+      "sourceArabic": "وَأَنْفِقُوا فِي سَبِيلِ اللَّهِ وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "2:195",
+          "rowID": "202",
+          "text": "Расходуйте на пути Аллаха и не ввергайте себя своими же руками в погибель",
+          "range": [
+            0,
+            73
+          ],
+          "parentSHA256": "7dd7ceb1e5028d4601a537ada77085bc8e49b10d6ab1fec6f575ca374b85a828",
+          "sha256": "8b5a96243095769b8ba187cb542dbb4ca6807a134e428d530e7424a2d8647dba",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/2",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Расходуйте на пути Аллаха и не ввергайте себя своими же руками в погибель»"
+    },
+    "Q42-11": {
+      "verse": "35:42",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        52,
+        108
+      ],
+      "sourceArabic": "فَلَمَّا جَاءَهُمْ نَذِيرٌ مَا زَادَهُمْ إِلَّا نُفُورًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:42",
+          "rowID": "3702",
+          "text": "Но когда предостерегающий явился к ним, то это прибавило им лишь отвращения",
+          "range": [
+            168,
+            243
+          ],
+          "parentSHA256": "2de714d7c3cb56e53c1ee49dc3c975191481a661ac97672f5142e67af7bc9346",
+          "sha256": "05b2c10153dc5fd3514390bccf20bc8d87b1cb1d5a5c099501ead6b4256b1ccb",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Но когда предостерегающий явился к ним, то это прибавило им лишь отвращения»"
+    },
+    "Q43-01": {
+      "verse": "35:43",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        118,
+        165
+      ],
+      "sourceArabic": "اسْتِكْبَارًا فِي الْأَرْضِ وَمَكْرَ السَّيِّئِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:43",
+          "rowID": "3703",
+          "text": "возгордившись на земле и замышляя злое коварство",
+          "range": [
+            21,
+            69
+          ],
+          "parentSHA256": "91de6dd64996a6f689f9fb3967968fb70ef6ad7d1089bb04a86749b1be79daf1",
+          "sha256": "763d04e627a02db15a088529daf59d6fb2afafd1d09bfcf8f4acc2573911460a",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«возгордившись на земле и замышляя злое коварство»"
+    },
+    "Q43-02": {
+      "verse": "35:43",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        314,
+        390
+      ],
+      "sourceArabic": "لَوْلَا نُزِّلَ هَٰذَا الْقُرْآنُ عَلَىٰ رَجُلٍ مِنَ الْقَرْيَتَيْنِ عَظِيمٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "43:31",
+          "rowID": "4356",
+          "text": "Почему же этот Коран не был ниспослан какому-либо великому мужу из этих двух селений?",
+          "range": [
+            16,
+            101
+          ],
+          "parentSHA256": "c4b1ff19f78d0bc55f1c4cb03bea6e173e7431b2574270976e7714d745cc00c2",
+          "sha256": "e318f3a58a21240c650b3999e34bc92448c601987816036a65ef50fc07e83369",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/43",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Почему же этот Коран не был ниспослан какому-либо великому мужу из этих двух селений?»"
+    },
+    "Q43-03": {
+      "verse": "35:43",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        481,
+        566
+      ],
+      "sourceArabic": "قَالَ الَّذِينَ لَا يَرْجُونَ لِقَاءَنَا ائْتِ بِقُرْآنٍ غَيْرِ هَٰذَا أَوْ بَدِّلْهُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "10:15",
+          "rowID": "1379",
+          "text": "те, которые не надеются на встречу с Нами, говорят: «Принеси нам иной Коран, не такой, как этот, или замени его!",
+          "range": [
+            37,
+            149
+          ],
+          "parentSHA256": "967d505f739628f15946198ab3a2e2fb7c8cbd3761d67f0495395a6c354df2bc",
+          "sha256": "3026130ea3958df8dbf616f8bb7a87c8f30fb35ed175c56ddd50f8f5dd9b6506",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/10",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "„те, которые не надеются на встречу с Нами, говорят: «Принеси нам иной Коран, не такой, как этот, или замени его!»“"
+    },
+    "S43-01": {
+      "verse": "35:43",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        121,
+        158
+      ],
+      "sourceArabic": "لم يأت رجل قط بمثل ما جئت به إلا عودي",
+      "selections": [
+        {
+          "edition": "bukhari_ru_nirsha_zubaydi",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 3",
+          "rowID": "3",
+          "text": "когда бы ни являлся человек с чем-либо подобным тому, что принёс с собой ты, с ним всегда враждовали",
+          "range": [
+            8,
+            108
+          ],
+          "parentSHA256": "68e95bd84e911e5e4a67c10193c9f832ef04da0ee3a46f2946a48c76a7a3ecfd",
+          "sha256": "bf894f15012047b83d82c5a2d795f9f034cc41177240dc065fa768e3e58f9c71",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=14",
+          "parentArchiveSHA256": "63707db77c080a40f1409f02e0d003243f87b1148b93353a40cf8169f0841e63",
+          "printedSourceImageSHA256": "353f7b6e609baad54b55d97190032c0f539c1c3099651e120b28c5d8865c6819",
+          "parentDefinition": "Complete speaker turn in verified printed page, visually transcribed; ranges within speech excluding non-spoken note numbers.",
+          "publisher": "Абдулла Нирша · сокращённый сборник аз-Зубайди",
+          "originalURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=14"
+        }
+      ],
+      "display": "«когда бы ни являлся человек с чем-либо подобным тому, что принёс с собой ты, с ним всегда враждовали»"
+    },
+    "Q43-04": {
+      "verse": "35:43",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        375,
+        458
+      ],
+      "sourceArabic": "إِنِّي أَخَافُ أَنْ يُبَدِّلَ دِينَكُمْ أَوْ أَنْ يُظْهِرَ فِي الْأَرْضِ الْفَسَادَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "40:26",
+          "rowID": "4159",
+          "text": "Воистину, я боюсь, что он изменит вашу религию или распространит на земле беззаконие",
+          "range": [
+            80,
+            164
+          ],
+          "parentSHA256": "8ab721eab56cebd54a4539e40be38c0933d16ca8c75f79f94b10c070334cc40f",
+          "sha256": "7bb154a18dc3e9446f492d2e969144832d032a2cb48cfea8e0d3fba15edd2b3a",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/40",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, я боюсь, что он изменит вашу религию или распространит на земле беззаконие»"
+    },
+    "Q43-05": {
+      "verse": "35:43",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        88,
+        140
+      ],
+      "sourceArabic": "وَلَا يَحِيقُ الْمَكْرُ السَّيِّئُ إِلَّا بِأَهْلِهِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:43",
+          "rowID": "3703",
+          "text": "Но злое коварство не поражает никого, кроме тех, кто его замышляет",
+          "range": [
+            71,
+            137
+          ],
+          "parentSHA256": "91de6dd64996a6f689f9fb3967968fb70ef6ad7d1089bb04a86749b1be79daf1",
+          "sha256": "313b30e4efcec505d72ed5397421edd68daa592f7ec1e698a98ca0c80bcf0704",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Но злое коварство не поражает никого, кроме тех, кто его замышляет»"
+    },
+    "S43-02": {
+      "verse": "35:43",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        150,
+        154
+      ],
+      "sourceArabic": "يحيق",
+      "selections": [
+        {
+          "edition": "owner_arabic",
+          "kind": "arabic-language-example",
+          "reference": "Fāṭir 35:43",
+          "rowID": "S43-02",
+          "text": "يحيق",
+          "range": [
+            150,
+            154
+          ],
+          "parentSHA256": "3902d45cbb362e307373493a1005407d5c28477366cbc3893a0e36cf88f735f1",
+          "sha256": "865336380c0bfd49b7bdc66e6a9f82c45c057620be716741f5dfdccf50841b43",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "«يحيق»"
+    },
+    "Q43-06": {
+      "verse": "35:43",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        333,
+        377
+      ],
+      "sourceArabic": "فَلَا تَذْهَبْ نَفْسُكَ عَلَيْهِمْ حَسَرَاتٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:8",
+          "rowID": "3668",
+          "text": "Так не скорби же о них до изнеможения",
+          "range": [
+            192,
+            229
+          ],
+          "parentSHA256": "95022619ac03741c34dda78704c18d816f617138cdd2b51a5057559075e89ba6",
+          "sha256": "d8fae621c1cd256d83a651acd66f6842e087554d19dae026f4fa2f39b89b3fde",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Так не скорби же о них до изнеможения»"
+    },
+    "Q43-07": {
+      "verse": "35:43",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        463,
+        495
+      ],
+      "sourceArabic": "وَمَكْرُ أُولَٰئِكَ هُوَ يَبُورُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:10",
+          "rowID": "3670",
+          "text": "и козни таких будут тщетны",
+          "range": [
+            193,
+            219
+          ],
+          "parentSHA256": "83695f772b12c87dcfaed60d2fe132b977eea4c8b63622e4b93ad25a43817ab2",
+          "sha256": "45f38e1e167d93ffefcf13f7d03cf3db791becfaf62b6e9d94d203b658255054",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«и козни таких будут тщетны»"
+    },
+    "Q43-08": {
+      "verse": "35:43",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        15,
+        62
+      ],
+      "sourceArabic": "فَهَلْ يَنْظُرُونَ إِلَّا سُنَّتَ الْأَوَّلِينَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:43",
+          "rowID": "3703",
+          "text": "Ожидают ли они чего-либо, кроме участи прежних поколений?",
+          "range": [
+            139,
+            196
+          ],
+          "parentSHA256": "91de6dd64996a6f689f9fb3967968fb70ef6ad7d1089bb04a86749b1be79daf1",
+          "sha256": "6b0759767c58c3db8eeeab3b2e08bc703827cff45af9c79e838783e2f7c39e9c",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Ожидают ли они чего-либо, кроме участи прежних поколений?»"
+    },
+    "Q43-09": {
+      "verse": "35:43",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        192,
+        277
+      ],
+      "sourceArabic": "فَلَنْ تَجِدَ لِسُنَّتِ اللَّهِ تَبْدِيلًا وَلَنْ تَجِدَ لِسُنَّتِ اللَّهِ تَحْوِيلًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:43",
+          "rowID": "3703",
+          "text": "Но ты никогда не найдёшь для установленного Аллахом порядка замены и никогда не найдёшь для установленного Аллахом порядка отклонения",
+          "range": [
+            197,
+            330
+          ],
+          "parentSHA256": "91de6dd64996a6f689f9fb3967968fb70ef6ad7d1089bb04a86749b1be79daf1",
+          "sha256": "51a5c86fa9a69b79533887793e84ef2bbce704e44d7e23e507d6d572ed0b17fa",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Но ты никогда не найдёшь для установленного Аллахом порядка замены и никогда не найдёшь для установленного Аллахом порядка отклонения»"
+    },
+    "Q43-10": {
+      "verse": "35:43",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        610,
+        724
+      ],
+      "sourceArabic": "مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلَا مُمْسِكَ لَهَا وَمَا يُمْسِكْ فَلَا مُرْسِلَ لَهُ مِنْ بَعْدِهِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:2",
+          "rowID": "3662",
+          "text": "То, что Аллах откроет людям из Своей милости, никто не удержит. А то, что Он удержит, никто после Него не пошлёт.",
+          "range": [
+            0,
+            113
+          ],
+          "parentSHA256": "eb4b6e1c2d20030b53e68a9575d0fa82377a7bc3eec47f46227b7dd6b8109528",
+          "sha256": "75beb70ffb95e9a176614e1ab9cdd369c7a2d41e75f89d40f4901a7168659e69",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«То, что Аллах откроет людям из Своей милости, никто не удержит. А то, что Он удержит, никто после Него не пошлёт.»"
+    },
+    "S43-03": {
+      "verse": "35:43",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        252,
+        293
+      ],
+      "sourceArabic": "إنك مأمورة وأنا مأمور، اللهم احبسها علينا",
+      "selections": [
+        {
+          "edition": "hadeethenc_ru_v2.25.0",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 3124",
+          "rowID": "3288",
+          "text": "И ты, и я – оба выполняем веления Аллаха, о Аллах, останови его для нас!",
+          "range": [
+            616,
+            688
+          ],
+          "parentSHA256": "86f09c28f9c942774e003f1e21f8bcf5e27f8a3a668572fb6c1bdac318afb96c",
+          "sha256": "2252beb094438342df0b4af517679d87eb699c0cefe082ad28de1c82779fb337",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://hadeethenc.com/ru/browse/hadith/3288",
+          "parentArchiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64",
+          "parentRowPointer": "sheet1!E251",
+          "matchedArabicSHA256": "e77f70e60a81d1bd49cd810e8d7bb35843aae4b600a71e906dd9fb4e48dd83c6",
+          "arabicGrade": "صحيح",
+          "russianGrade": "[Достоверный]",
+          "reusedOpeningRU35_13SHA256": "3371813afee9bf15c2c1b4bc42f0441102c013c89e718d12bcb5ce628700cf4a",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/ru/browse/hadith/3288"
+        }
+      ],
+      "display": "«И ты, и я – оба выполняем веления Аллаха, о Аллах, останови его для нас!»"
+    },
+    "S43-04": {
+      "verse": "35:43",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        174,
+        187
+      ],
+      "sourceArabic": "أُعْلُ هُبَلْ",
+      "selections": [
+        {
+          "edition": "bukhari_ru_nirsha_zubaydi",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 3039",
+          "rowID": "1239",
+          "text": "возвышайся, Хубал!",
+          "range": [
+            19,
+            37
+          ],
+          "parentSHA256": "662101790c139c919a5fa9fd0b9b14fd191d431536cf4801a6c6a81978ade945",
+          "sha256": "0e24c977d980c4a3ad89e96938f1b1635fd42f9b5eb17a393bb00a99d8b856b9",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237",
+          "parentArchiveSHA256": "63707db77c080a40f1409f02e0d003243f87b1148b93353a40cf8169f0841e63",
+          "printedSourceImageSHA256": "c3fb2bd5611455c84955a2aa059e1c39e7d508a396c31f8620bd591a721f0eb5",
+          "parentDefinition": "Complete speaker turn in verified printed page, visually transcribed; ranges within speech excluding non-spoken note numbers.",
+          "parallelEditionNote": {
+            "sourceURL": "https://www.muslim-library.com/dl/books/ru4263.pdf#page=424",
+            "archiveSHA256": "4b1e52f4c317ee531e1b4770e179d41fac1c70d244c4fe3723ca76d759c972b3",
+            "referenceNumber": 257,
+            "correspondingMarkInQuotedEdition": 9,
+            "content": "[257] Хубал - имя находившегося в Каабе идола, которому поклонялись люди из племени бану кинана.",
+            "status": "Number and wording are from the parallel edition; no claim that its note body is identical to the other printed edition."
+          },
+          "publisher": "Абдулла Нирша · сокращённый сборник аз-Зубайди",
+          "originalURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237"
+        }
+      ],
+      "display": "«возвышайся, Хубал!»"
+    },
+    "S43-05": {
+      "verse": "35:43",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        222,
+        236
+      ],
+      "sourceArabic": "الله أعلى وأجل",
+      "selections": [
+        {
+          "edition": "bukhari_ru_nirsha_zubaydi",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 3039",
+          "rowID": "1239",
+          "text": "Аллах более высок и велик!",
+          "range": [
+            0,
+            26
+          ],
+          "parentSHA256": "ed0f46e6752877700c08dc84c9c053b02d9cb29298517db77d33226aae7340fa",
+          "sha256": "ed0f46e6752877700c08dc84c9c053b02d9cb29298517db77d33226aae7340fa",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237",
+          "parentArchiveSHA256": "63707db77c080a40f1409f02e0d003243f87b1148b93353a40cf8169f0841e63",
+          "printedSourceImageSHA256": "c3fb2bd5611455c84955a2aa059e1c39e7d508a396c31f8620bd591a721f0eb5",
+          "parentDefinition": "Complete speaker turn in verified printed page, visually transcribed; ranges within speech excluding non-spoken note numbers.",
+          "publisher": "Абдулла Нирша · сокращённый сборник аз-Зубайди",
+          "originalURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237"
+        }
+      ],
+      "display": "«Аллах более высок и велик!»"
+    },
+    "S43-06": {
+      "verse": "35:43",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        250,
+        271
+      ],
+      "sourceArabic": "لنا العزى ولا عزى لكم",
+      "selections": [
+        {
+          "edition": "bukhari_ru_nirsha_zubaydi",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 3039",
+          "rowID": "1239",
+          "text": "Поистине, есть у нас (идол) аль-‘Уззы, а у вас нет!",
+          "range": [
+            0,
+            51
+          ],
+          "parentSHA256": "f3940ec8d6c8c038d89404e01161d719d8c4ae509045eeb10a487c91c2f8431b",
+          "sha256": "f3940ec8d6c8c038d89404e01161d719d8c4ae509045eeb10a487c91c2f8431b",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237",
+          "parentArchiveSHA256": "63707db77c080a40f1409f02e0d003243f87b1148b93353a40cf8169f0841e63",
+          "printedSourceImageSHA256": "c3fb2bd5611455c84955a2aa059e1c39e7d508a396c31f8620bd591a721f0eb5",
+          "parentDefinition": "Complete speaker turn in verified printed page, visually transcribed; ranges within speech excluding non-spoken note numbers.",
+          "parallelEditionNote": {
+            "sourceURL": "https://www.muslim-library.com/dl/books/ru4263.pdf#page=424",
+            "archiveSHA256": "4b1e52f4c317ee531e1b4770e179d41fac1c70d244c4fe3723ca76d759c972b3",
+            "referenceNumber": 258,
+            "correspondingMarkInQuotedEdition": 10,
+            "content": "[258] Аль-'Узза (могущественная) - имя женского божества.",
+            "status": "Number and wording are from the parallel edition; no claim that its note body is identical to the other printed edition."
+          },
+          "publisher": "Абдулла Нирша · сокращённый сборник аз-Зубайди",
+          "originalURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237"
+        }
+      ],
+      "display": "«Поистине, есть у нас (идол) аль-‘Уззы, а у вас нет!»"
+    },
+    "S43-07": {
+      "verse": "35:43",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        287,
+        311
+      ],
+      "sourceArabic": "الله مولانا ولا مولى لكم",
+      "selections": [
+        {
+          "edition": "bukhari_ru_nirsha_zubaydi",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 3039",
+          "rowID": "1239",
+          "text": "Наш Покровитель — Аллах, а у вас нет Покровителя!",
+          "range": [
+            0,
+            49
+          ],
+          "parentSHA256": "8a936c2c608993af7c04e5a6adb06ecc128d0f53868443ad81928c0b892430cd",
+          "sha256": "8a936c2c608993af7c04e5a6adb06ecc128d0f53868443ad81928c0b892430cd",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237",
+          "parentArchiveSHA256": "63707db77c080a40f1409f02e0d003243f87b1148b93353a40cf8169f0841e63",
+          "printedSourceImageSHA256": "c3fb2bd5611455c84955a2aa059e1c39e7d508a396c31f8620bd591a721f0eb5",
+          "parentDefinition": "Complete speaker turn in verified printed page, visually transcribed; ranges within speech excluding non-spoken note numbers.",
+          "publisher": "Абдулла Нирша · сокращённый сборник аз-Зубайди",
+          "originalURL": "https://www.muslim-library.com/dl/books/ru4264.pdf#page=237"
+        }
+      ],
+      "display": "«Наш Покровитель — Аллах, а у вас нет Покровителя!»"
+    },
+    "Q43-11": {
+      "verse": "35:43",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        32,
+        135
+      ],
+      "sourceArabic": "إِنَّا لَنَنْصُرُ رُسُلَنَا وَالَّذِينَ آمَنُوا فِي الْحَيَاةِ الدُّنْيَا وَيَوْمَ يَقُومُ الْأَشْهَادُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "40:51",
+          "rowID": "4184",
+          "text": "Воистину, Мы поможем Нашим посланникам и тем, которые уверовали — в мирской жизни и в тот день, когда предстанут свидетели",
+          "range": [
+            0,
+            122
+          ],
+          "parentSHA256": "fcadc1db50bb1455196f04feb9e15b14e769c3cc25e90a92798781e74d090c52",
+          "sha256": "93fffa5cd0b4e22cf6d891b8b46f77dc226e67f2bbf142ae0a0af39b48541acd",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/40",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Мы поможем Нашим посланникам и тем, которые уверовали — в мирской жизни и в тот день, когда предстанут свидетели»"
+    },
+    "Q43-12": {
+      "verse": "35:43",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        430,
+        522
+      ],
+      "sourceArabic": "فَإِمَّا نُرِيَنَّكَ بَعْضَ الَّذِي نَعِدُهُمْ أَوْ نَتَوَفَّيَنَّكَ فَإِلَيْنَا يُرْجَعُونَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "40:77",
+          "rowID": "4210",
+          "text": "И Мы либо непременно покажем тебе часть того, что обещаем им, либо мы упокоим тебя и к Нам они будут возвращены",
+          "range": [
+            54,
+            165
+          ],
+          "parentSHA256": "c9130b9af3f3dadaef3f8d92644682a546687caad4988aa1f06f4326de4fc5d0",
+          "sha256": "3f1dd18c8ca50b3d6c9840a0b20cbe55ae870c6867df91be722fbbd4bff72464",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/40",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И Мы либо непременно покажем тебе часть того, что обещаем им, либо мы упокоим тебя и к Нам они будут возвращены»"
+    },
+    "Q43-13": {
+      "verse": "35:43",
+      "arabicParagraph": 12,
+      "arabicCodepointRange": [
+        165,
+        267
+      ],
+      "sourceArabic": "وَطَائِفَةٌ قَدْ أَهَمَّتْهُمْ أَنْفُسُهُمْ يَظُنُّونَ بِاللَّهِ غَيْرَ الْحَقِّ ظَنَّ الْجَاهِلِيَّةِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "3:154",
+          "rowID": "447",
+          "text": "а другая часть была озабочена собой и думала об Аллахе не по праву — подобно домыслам эпохи невежества",
+          "range": [
+            90,
+            192
+          ],
+          "parentSHA256": "a32e98be9ff71c6ab9bb3a7321c8fe986540e680484e16eae3b6cfc9dfa694f1",
+          "sha256": "85317b43b76907c68fe8dc301e9c21db972ac7fe356170698640a349265bdd7f",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/3",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«а другая часть была озабочена собой и думала об Аллахе не по праву — подобно домыслам эпохи невежества»"
+    },
+    "S43-08": {
+      "verse": "35:43",
+      "arabicParagraph": 15,
+      "arabicCodepointRange": [
+        159,
+        173
+      ],
+      "sourceArabic": "فزت ورب الكعبة",
+      "selections": [
+        {
+          "edition": "hadeethenc_ru_v2.25.0",
+          "kind": "published-hadith",
+          "reference": "Bukhārī 4091",
+          "rowID": "3597",
+          "text": "Преуспел я, клянусь Господом Каабы!",
+          "range": [
+            925,
+            960
+          ],
+          "parentSHA256": "0a76c0be0e6086cad99a51154d98592ba0c754822a218d86b43b83695fc12c03",
+          "sha256": "e96ba7586486c2a1ac6c276f9fe9bf235825caa88080e9ebc916bcd519880179",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://hadeethenc.com/ru/browse/hadith/3597",
+          "parentArchiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64",
+          "parentRowPointer": "sheet1!E443",
+          "matchedArabicSHA256": "025d6876894548a0da63714f650cc76eafbc119c3e5abd0bc7111130273db05a",
+          "arabicGrade": "صحيح",
+          "russianGrade": "[Достоверный]",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/ru/browse/hadith/3597"
+        }
+      ],
+      "display": "«Преуспел я, клянусь Господом Каабы!»"
+    },
+    "Q43-14": {
+      "verse": "35:43",
+      "arabicParagraph": 15,
+      "arabicCodepointRange": [
+        297,
+        450
+      ],
+      "sourceArabic": "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ فَمِنْهُمْ مَنْ قَضَىٰ نَحْبَهُ وَمِنْهُمْ مَنْ يَنْتَظِرُ وَمَا بَدَّلُوا تَبْدِيلًا",
+      "selections": [
+        {
+          "edition": "russian_aboadel",
+          "reference": "33:23",
+          "rowID": "3556",
+          "text": "Среди верующих есть люди, которые правдивы в том, в чём они заключили с Аллахом завет [исполняют данное Аллаху обещание и проявляют терпение при трудностях]. И среди них (есть) такие, что (уже) исполнили своё обязательство [сражались, пока не погибли на пути Аллаха, или умерли, будучи искренними в Вере], и среди них (есть) такие, что ожидают (одно из двух благ: либо победу, либо смерть на пути Аллаха) и не заменили они (этот завет) (в отличие от лицемеров) никакой заменой",
+          "range": [
+            4,
+            480
+          ],
+          "parentSHA256": "19d5d68e755588be826d3f3e75bb0dc2c00ba7b3c8ccd86b8662befc52b0c328",
+          "sha256": "3bb86f69832610aebe7ad43e7b3d6b815a89c3a93b6c40935569ac02de142300",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Абу Адель",
+          "link": "https://quranenc.com/ru/browse/russian_aboadel/33",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Среди верующих есть люди, которые правдивы в том, в чём они заключили с Аллахом завет [исполняют данное Аллаху обещание и проявляют терпение при трудностях]. И среди них (есть) такие, что (уже) исполнили своё обязательство [сражались, пока не погибли на пути Аллаха, или умерли, будучи искренними в Вере], и среди них (есть) такие, что ожидают (одно из двух благ: либо победу, либо смерть на пути Аллаха) и не заменили они (этот завет) (в отличие от лицемеров) никакой заменой»"
+    },
+    "S43-09": {
+      "verse": "35:43",
+      "arabicParagraph": 16,
+      "arabicCodepointRange": [
+        78,
+        104
+      ],
+      "sourceArabic": "يا أمه اصبري فإنك على الحق",
+      "selections": [
+        {
+          "edition": "hadeethenc_ru_v2.25.0",
+          "kind": "published-hadith",
+          "reference": "Muslim 3005",
+          "rowID": "3303",
+          "text": "Матушка, терпи, ведь ты на истине",
+          "range": [
+            5277,
+            5310
+          ],
+          "parentSHA256": "6022ae03cc87945d8d82516c1f40ae65e16c00aa4920e99b2226898a1898e426",
+          "sha256": "24d5908a7f694b6cfcb5f43dd48cb1c7082a4e055330c745fb43824c81ef6563",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://hadeethenc.com/ru/browse/hadith/3303",
+          "parentArchiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64",
+          "parentRowPointer": "sheet1!E257",
+          "matchedArabicSHA256": "bb17958869ec760019000da3e1513e59bcfbcd059ed77478b2701ceb64631a10",
+          "arabicGrade": "صحيح",
+          "russianGrade": "[Достоверный хадис]",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/ru/browse/hadith/3303"
+        }
+      ],
+      "display": "«Матушка, терпи, ведь ты на истине»"
+    },
+    "Q43-15": {
+      "verse": "35:43",
+      "arabicParagraph": 18,
+      "arabicCodepointRange": [
+        50,
+        102
+      ],
+      "sourceArabic": "وَلَا يَحِيقُ الْمَكْرُ السَّيِّئُ إِلَّا بِأَهْلِهِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:43",
+          "rowID": "3703",
+          "text": "Но злое коварство не поражает никого, кроме тех, кто его замышляет",
+          "range": [
+            71,
+            137
+          ],
+          "parentSHA256": "91de6dd64996a6f689f9fb3967968fb70ef6ad7d1089bb04a86749b1be79daf1",
+          "sha256": "313b30e4efcec505d72ed5397421edd68daa592f7ec1e698a98ca0c80bcf0704",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Но злое коварство не поражает никого, кроме тех, кто его замышляет»"
+    },
+    "Q43-16": {
+      "verse": "35:43",
+      "arabicParagraph": 18,
+      "arabicCodepointRange": [
+        402,
+        431
+      ],
+      "sourceArabic": "وَلَا تَلْمِزُوا أَنْفُسَكُمْ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "49:11",
+          "rowID": "4623",
+          "text": "Не порочьте самих себя",
+          "range": [
+            166,
+            188
+          ],
+          "parentSHA256": "1158fd2c57b74aa3b09a684e08fefd49e114e2ccf1b3a7823177d0adac7d9489",
+          "sha256": "4faf0a14712c7d3d56f5e1484acc301d2083af1d95b72131606006e84852b567",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/49",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Не порочьте самих себя»"
+    },
+    "S43-10": {
+      "verse": "35:43",
+      "arabicParagraph": 19,
+      "arabicCodepointRange": [
+        348,
+        421
+      ],
+      "sourceArabic": "إن الناس إذا رأوا الظالم فلم يأخذوا على يديه أوشك أن يعمهم الله بعقاب منه",
+      "selections": [
+        {
+          "edition": "hadeethenc_ru_v2.25.0",
+          "kind": "published-hadith",
+          "reference": "Abū Dāwūd 4338; cf. Tirmidhī 2168",
+          "rowID": "3470",
+          "text": "Поистине, когда люди видят притеснителя и не хватают его за руки, наказание Аллаха уже скоро постигнет их всех",
+          "range": [
+            358,
+            468
+          ],
+          "parentSHA256": "0f05483c7bad6a33208fe182c47fbe45b7d2a199513b4017cb0608a0d6bb4d4a",
+          "sha256": "a3796defe0f44025b1131a09441bd7b9341954a763ebc765b5a7a3e124611c52",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://hadeethenc.com/ru/browse/hadith/3470",
+          "parentArchiveSHA256": "f48cb54fe49b093b793182dc7fadbd9c7c551b27e99febab23fb3d6ca21b8b64",
+          "parentRowPointer": "sheet1!E368",
+          "matchedArabicSHA256": "ff543ddaafbec813667a02f4c1824452d08d013e988c5bf852922f41d7da9a78",
+          "arabicGrade": "صحيح",
+          "russianGrade": "[Достоверный хадис]",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/ru/browse/hadith/3470"
+        }
+      ],
+      "display": "«Поистине, когда люди видят притеснителя и не хватают его за руки, наказание Аллаха уже скоро постигнет их всех»"
+    },
+    "Q43-17": {
+      "verse": "35:43",
+      "arabicParagraph": 20,
+      "arabicCodepointRange": [
+        28,
+        70
+      ],
+      "sourceArabic": "فَلَنْ تَجِدَ لِسُنَّتِ اللَّهِ تَبْدِيلًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:43",
+          "rowID": "3703",
+          "text": "Но ты никогда не найдёшь для установленного Аллахом порядка замены",
+          "range": [
+            197,
+            263
+          ],
+          "parentSHA256": "91de6dd64996a6f689f9fb3967968fb70ef6ad7d1089bb04a86749b1be79daf1",
+          "sha256": "057b342eac418790def57d9b73d1415f28bfd684171096a8ecda5fa39e5b280b",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Но ты никогда не найдёшь для установленного Аллахом порядка замены»"
+    },
+    "Q43-18": {
+      "verse": "35:43",
+      "arabicParagraph": 21,
+      "arabicCodepointRange": [
+        113,
+        164
+      ],
+      "sourceArabic": "وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "8:46",
+          "rowID": "1206",
+          "text": "и не спорьте друг с другом, иначе ослабнете [духом], и исчезнет ваша сила",
+          "range": [
+            39,
+            112
+          ],
+          "parentSHA256": "e2c7c086c1f04341f6e6cafb3942f7c2641bd7beff57a49df3af5c41791b576b",
+          "sha256": "622274e02da196cd4a91d4b0571e07035509c66c9a93277662c6990c4ce8d3d8",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/8",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«и не спорьте друг с другом, иначе ослабнете [духом], и исчезнет ваша сила»"
+    },
+    "Q43-19": {
+      "verse": "35:43",
+      "arabicParagraph": 22,
+      "arabicCodepointRange": [
+        219,
+        361
+      ],
+      "sourceArabic": "إِنِّي تَوَكَّلْتُ عَلَى اللَّهِ رَبِّي وَرَبِّكُمْ مَا مِنْ دَابَّةٍ إِلَّا هُوَ آخِذٌ بِنَاصِيَتِهَا إِنَّ رَبِّي عَلَىٰ صِرَاطٍ مُسْتَقِيمٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "11:56",
+          "rowID": "1529",
+          "text": "Воистину, я уповаю на Аллаха, моего Господа и вашего Господа. Нет ни одного живого существа, которого Он не держал бы за чуб. Воистину, мой Господь — на прямом пути.",
+          "range": [
+            0,
+            165
+          ],
+          "parentSHA256": "5a07535f929d2fe42fdb49432c269fb731c6861f466d854fbcbd38ca8ee4d9e1",
+          "sha256": "5a07535f929d2fe42fdb49432c269fb731c6861f466d854fbcbd38ca8ee4d9e1",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/11",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, я уповаю на Аллаха, моего Господа и вашего Господа. Нет ни одного живого существа, которого Он не держал бы за чуб. Воистину, мой Господь — на прямом пути.»"
+    },
+    "Q44-01": {
+      "verse": "35:44",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        134,
+        263
+      ],
+      "sourceArabic": "أَوَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِنْ قَبْلِهِمْ وَكَانُوا أَشَدَّ مِنْهُمْ قُوَّةً",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:44",
+          "rowID": "3704",
+          "text": "Неужели они не странствовали по земле и не видели, каков был итог тех, которые были до них, — тогда как они были сильнее их мощью?",
+          "range": [
+            0,
+            130
+          ],
+          "parentSHA256": "02da96817d35597519cce296fb99d871ccfcaba97d045e0f3b64d930c79cd6cb",
+          "sha256": "32cebb00bc33c642c65d7026cc34075b42e4ee91c0ce32b4b3b48b6fb82df716",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Неужели они не странствовали по земле и не видели, каков был итог тех, которые были до них, — тогда как они были сильнее их мощью?»"
+    },
+    "Q44-02": {
+      "verse": "35:44",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        373,
+        434
+      ],
+      "sourceArabic": "وَأَثَارُوا الْأَرْضَ وَعَمَرُوهَا أَكْثَرَ مِمَّا عَمَرُوهَا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "30:9",
+          "rowID": "3418",
+          "text": "возделывали землю и заселяли её больше, чем они",
+          "range": [
+            119,
+            166
+          ],
+          "parentSHA256": "5b278b3d4078c0189d4f6108db92bbdc23add9b086c7cbe6fd36b22c6c5492b8",
+          "sha256": "990177cae17fdc57774cd5b5df992d119ccc396e4d77addac0e3f79142b193f2",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/30",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«возделывали землю и заселяли её больше, чем они»"
+    },
+    "Q44-03": {
+      "verse": "35:44",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        15,
+        97
+      ],
+      "sourceArabic": "وَمَا كَانَ اللَّهُ لِيُعْجِزَهُ مِنْ شَيْءٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:44",
+          "rowID": "3704",
+          "text": "И Аллах не таков, чтобы что-то могло ослабить Его — ни на небесах, ни на земле",
+          "range": [
+            131,
+            209
+          ],
+          "parentSHA256": "02da96817d35597519cce296fb99d871ccfcaba97d045e0f3b64d930c79cd6cb",
+          "sha256": "0ba922ead48090933fe57480f0b310fe67e110e06fbbc6c55b27e5a174876345",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И Аллах не таков, чтобы что-то могло ослабить Его — ни на небесах, ни на земле»"
+    },
+    "Q44-04": {
+      "verse": "35:44",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        116,
+        128
+      ],
+      "sourceArabic": "لِيُعْجِزَهُ",
+      "selections": [
+        {
+          "edition": "owner_arabic",
+          "kind": "arabic-language-example",
+          "reference": "Fāṭir 35:44",
+          "rowID": "Q44-04",
+          "text": "لِيُعْجِزَهُ",
+          "range": [
+            116,
+            128
+          ],
+          "parentSHA256": "a71bd6657fc4c9cae561fac9dc3548f4a0aa122c4fb8881d4cb1d525394628ec",
+          "sha256": "3f343376bb599dc7101a40f75ad78b6333042b4fb58ade00a8212d1effbb185b",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "«لِيُعْجِزَهُ»"
+    },
+    "Q44-05": {
+      "verse": "35:44",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        44,
+        75
+      ],
+      "sourceArabic": "إِنَّهُ كَانَ عَلِيمًا قَدِيرًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:44",
+          "rowID": "3704",
+          "text": "Воистину, Он всегда был [и пребудет] знающим, могучим",
+          "range": [
+            211,
+            264
+          ],
+          "parentSHA256": "02da96817d35597519cce296fb99d871ccfcaba97d045e0f3b64d930c79cd6cb",
+          "sha256": "cc5c20d0900fcdf17af16548e42aed5f78d27030e918cfda60497201bf7f5488",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Воистину, Он всегда был [и пребудет] знающим, могучим»"
+    },
+    "Q45-01": {
+      "verse": "35:45",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        142,
+        279
+      ],
+      "sourceArabic": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِمَا كَسَبُوا مَا تَرَكَ عَلَىٰ ظَهْرِهَا مِنْ دَابَّةٍ وَلَٰكِنْ يُؤَخِّرُهُمْ إِلَىٰ أَجَلٍ مُسَمًّى",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:45",
+          "rowID": "3705",
+          "text": "Если бы Аллах взыскивал с людей за то, что они приобрели, то не оставил бы на её поверхности ни одного живого существа. Но Он даёт им отсрочку до назначенного срока",
+          "range": [
+            0,
+            164
+          ],
+          "parentSHA256": "3d52317a05b554792e42f2625a55688ef6cbedef53bd35ce1eb156fbfdfb6ec5",
+          "sha256": "7ca148ca7672e027482a2b37837e98d993a6fc8abd4f936c5ea5020c961f67ba",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Если бы Аллах взыскивал с людей за то, что они приобрели, то не оставил бы на её поверхности ни одного живого существа. Но Он даёт им отсрочку до назначенного срока»"
+    },
+    "Q45-02": {
+      "verse": "35:45",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        109,
+        233
+      ],
+      "sourceArabic": "وَلَا تَحْسَبَنَّ اللَّهَ غَافِلًا عَمَّا يَعْمَلُ الظَّالِمُونَ إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍ تَشْخَصُ فِيهِ الْأَبْصَارُ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "14:42",
+          "rowID": "1792",
+          "text": "Ни в коем случае не думай, что Аллах беспечен к тому, что совершают несправедливые. Воистину, Он лишь даёт им отсрочку до Дня, когда застынут взоры.",
+          "range": [
+            0,
+            148
+          ],
+          "parentSHA256": "014433d8ebc411e3ea916f4d53c6698ce0a86b1dce4aa77553f202009755e3c3",
+          "sha256": "014433d8ebc411e3ea916f4d53c6698ce0a86b1dce4aa77553f202009755e3c3",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/14",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Ни в коем случае не думай, что Аллах беспечен к тому, что совершают несправедливые. Воистину, Он лишь даёт им отсрочку до Дня, когда застынут взоры.»"
+    },
+    "Q45-03": {
+      "verse": "35:45",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        431,
+        520
+      ],
+      "sourceArabic": "فَلَا تَحْسَبَنَّ اللَّهَ مُخْلِفَ وَعْدِهِ رُسُلَهُ إِنَّ اللَّهَ عَزِيزٌ ذُو انْتِقَامٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "14:47",
+          "rowID": "1797",
+          "text": "И ни в коем случае не считай Аллаха нарушающим Своё обещание Своим посланникам. Воистину, Аллах — Могущественный, Обладатель мщения.",
+          "range": [
+            0,
+            132
+          ],
+          "parentSHA256": "e48cd311a0ed20d341301c361151738713dfe173f0c301395e0cee25243ba332",
+          "sha256": "e48cd311a0ed20d341301c361151738713dfe173f0c301395e0cee25243ba332",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/14",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И ни в коем случае не считай Аллаха нарушающим Своё обещание Своим посланникам. Воистину, Аллах — Могущественный, Обладатель мщения.»"
+    },
+    "Q45-04": {
+      "verse": "35:45",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        186,
+        292
+      ],
+      "sourceArabic": "غُلِبَتِ الرُّومُ ۝ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ ۝ فِي بِضْعِ سِنِينَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "30:2",
+          "rowID": "3411",
+          "text": "Ромеи[56] были побеждены",
+          "range": [
+            0,
+            24
+          ],
+          "parentSHA256": "c187c2b8d696054e6a50ce897b5ed6bcd26d704d50a3f61ca2ed6b89f171b5d3",
+          "sha256": "c187c2b8d696054e6a50ce897b5ed6bcd26d704d50a3f61ca2ed6b89f171b5d3",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "[56] Словом «ар-рум» арабы называли византийцев — население Восточной Римской империи, именовавшее себя «ромеями» (romaioi). Поэтому перевод «ромеи» в данном контексте точнее, чем «римляне», поскольку речь идёт не о жителях Западной Римской империи.",
+          "scopedNotes": {
+            "56": "[56] Словом «ар-рум» арабы называли византийцев — население Восточной Римской империи, именовавшее себя «ромеями» (romaioi). Поэтому перевод «ромеи» в данном контексте точнее, чем «римляне», поскольку речь идёт не о жителях Западной Римской империи."
+          },
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/30",
+          "publisherFootnotes": {
+            "56": "Словом «ар-рум» арабы называли византийцев — население Восточной Римской империи, именовавшее себя «ромеями» (romaioi). Поэтому перевод «ромеи» в данном контексте точнее, чем «римляне», поскольку речь идёт не о жителях Западной Римской империи."
+          }
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "30:3",
+          "rowID": "3412",
+          "text": "в ближайшей земле, но после своего поражения они одержат победу",
+          "range": [
+            0,
+            63
+          ],
+          "parentSHA256": "a5f5a56e759f94cce318a7ed013ad88b71cc41ef3af5dd9a0ebb235345d9cc63",
+          "sha256": "a5f5a56e759f94cce318a7ed013ad88b71cc41ef3af5dd9a0ebb235345d9cc63",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/30",
+          "publisherFootnotes": {}
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "30:4",
+          "rowID": "3413",
+          "text": "в течение нескольких лет",
+          "range": [
+            0,
+            24
+          ],
+          "parentSHA256": "6b00265cf5b1554872aefef15f7d950ebf99a2c07e6290012b611023c7eb8905",
+          "sha256": "fa6f31c077dac5781c33822ea5bac97767d65c20ff3c93943d12e0bd3112ee76",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/30",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Ромеи[56] были побеждены в ближайшей земле, но после своего поражения они одержат победу в течение нескольких лет»"
+    },
+    "Q45-05": {
+      "verse": "35:45",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        699,
+        717
+      ],
+      "sourceArabic": "فِي بِضْعِ سِنِينَ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "30:4",
+          "rowID": "3413",
+          "text": "в течение нескольких лет",
+          "range": [
+            0,
+            24
+          ],
+          "parentSHA256": "6b00265cf5b1554872aefef15f7d950ebf99a2c07e6290012b611023c7eb8905",
+          "sha256": "fa6f31c077dac5781c33822ea5bac97767d65c20ff3c93943d12e0bd3112ee76",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/30",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«в течение нескольких лет»"
+    },
+    "S45-01": {
+      "verse": "35:45",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        118,
+        150
+      ],
+      "sourceArabic": "وعزتي وجلالي لأنصرنك ولو بعد حين",
+      "selections": [
+        {
+          "edition": "iman_ru_from_cited_arabic",
+          "kind": "project-hadith-rendering",
+          "reference": "Ṭabarānī, al-Muʿjam al-kabīr 3718; Ṣaḥīḥ al-Jāmiʿ 117",
+          "rowID": "S45-01",
+          "text": "Клянусь Моим могуществом и величием, Я непременно помогу тебе, пусть даже спустя время",
+          "range": null,
+          "sha256": "6c83e7712a6e57d06c0dee7074d759f9e6f37eb851896cfcdfed153be2a00a35",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "sourceURL": "https://www.islamweb.net/ar/library/content/84/3703/عمارة-بن-خزيمة-بن-ثابت-عن-أبيه",
+          "parentArchiveSHA256": "0654b974538f61f2a9319b879ab02fd7a6008dfd84f941a2a5e33f4b47b3d628",
+          "arabicParentSHA256": "aac9966cae9b3550e5854c0ab57b85eb8a415c77a0799592d0ce46ab40af73d8",
+          "arabicWitnessText": "وعزتي وجلالي لأنصرنك ولو بعد حين",
+          "arabicWitnessRange": [
+            387,
+            419
+          ],
+          "arabicWitnessSHA256": "1826d5798cd1a30ad351ce2b6489e140502192fac7ee888ef15d6f8beff524b5",
+          "primaryPageSHA256": "722731988093a640d997f4710155a41686af3b44e7a6a261611e36718e88050a",
+          "originalURL": "https://www.islamweb.net/ar/library/content/84/3703/عمارة-بن-خزيمة-بن-ثابت-عن-أبيه"
+        }
+      ],
+      "display": "«Клянусь Моим могуществом и величием, Я непременно помогу тебе, пусть даже спустя время» (передача смысла арабского текста, ат-Табарани, «Аль-Му‘джам аль-кабир», 3718. «Сахих аль-джами‘», 117)"
+    },
+    "Q45-06": {
+      "verse": "35:45",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        336,
+        387
+      ],
+      "sourceArabic": "وَلَا تَمْنُنْ تَسْتَكْثِرُ ۝ وَلِرَبِّكَ فَاصْبِرْ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "74:6",
+          "rowID": "5501",
+          "text": "И не оказывай благодеяния, стремясь получить больше.",
+          "range": [
+            0,
+            52
+          ],
+          "parentSHA256": "119063feeb89d3b208a7a7048840d398ed8c24322054cefe8b91850014bef94d",
+          "sha256": "119063feeb89d3b208a7a7048840d398ed8c24322054cefe8b91850014bef94d",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/74",
+          "publisherFootnotes": {}
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "74:7",
+          "rowID": "5502",
+          "text": "И ради своего Господа проявляй терпение.",
+          "range": [
+            0,
+            40
+          ],
+          "parentSHA256": "b8f7bdf1fbd3cc5c665edbbb20aaf919d4f649276fc8b6fb6a505519d828799a",
+          "sha256": "b8f7bdf1fbd3cc5c665edbbb20aaf919d4f649276fc8b6fb6a505519d828799a",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/74",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«И не оказывай благодеяния, стремясь получить больше. И ради своего Господа проявляй терпение.»"
+    },
+    "Q45-07": {
+      "verse": "35:45",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        218,
+        298
+      ],
+      "sourceArabic": "وَالسَّمَاءِ ذَاتِ الْبُرُوجِ ۝ وَالْيَوْمِ الْمَوْعُودِ ۝ وَشَاهِدٍ وَمَشْهُودٍ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "85:1",
+          "rowID": "5910",
+          "text": "Клянусь небом, украшенным созвездиями[74],",
+          "range": [
+            0,
+            42
+          ],
+          "parentSHA256": "c315d9265814d40876368494e03fe8b89f6dac93f9bb7e944c1cf1241f10b4dd",
+          "sha256": "c315d9265814d40876368494e03fe8b89f6dac93f9bb7e944c1cf1241f10b4dd",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "[74] Эти термины обозначают двенадцать секторов, на которые делится эклиптика, и которые используются для описания положения Солнца, Луны и планет (в астрономии и астрологии).",
+          "scopedNotes": {
+            "74": "[74] Эти термины обозначают двенадцать секторов, на которые делится эклиптика, и которые используются для описания положения Солнца, Луны и планет (в астрономии и астрологии)."
+          },
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/85",
+          "publisherFootnotes": {
+            "74": "Эти термины обозначают двенадцать секторов, на которые делится эклиптика, и которые используются для описания положения Солнца, Луны и планет (в астрономии и астрологии)."
+          }
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "85:2",
+          "rowID": "5911",
+          "text": "и Днём обещанным,",
+          "range": [
+            0,
+            17
+          ],
+          "parentSHA256": "17203c91c806a63551550987b4f569b790ef515f17ac43edbfcfaf697c51724a",
+          "sha256": "17203c91c806a63551550987b4f569b790ef515f17ac43edbfcfaf697c51724a",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/85",
+          "publisherFootnotes": {}
+        },
+        {
+          "edition": "russian_rwwad",
+          "reference": "85:3",
+          "rowID": "5912",
+          "text": "и свидетелем, и засвидетельствованным.",
+          "range": [
+            0,
+            38
+          ],
+          "parentSHA256": "e8b82fd623016beda438a00e64a4a89405cbb15261f196f0e4a5cc6c8f6aa159",
+          "sha256": "e8b82fd623016beda438a00e64a4a89405cbb15261f196f0e4a5cc6c8f6aa159",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/85",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Клянусь небом, украшенным созвездиями[74], и Днём обещанным, и свидетелем, и засвидетельствованным.»"
+    },
+    "Q45-08": {
+      "verse": "35:45",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        347,
+        401
+      ],
+      "sourceArabic": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِالْمُؤْمِنِينَ شُهُودٌ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "85:7",
+          "rowID": "5916",
+          "text": "и они были свидетелями того, что творили с верующими",
+          "range": [
+            0,
+            52
+          ],
+          "parentSHA256": "287beeb64ac9ab24f0e4802288244af540672913e72177d09e7b4fe95e5bd004",
+          "sha256": "9520004be3041c0774d7f39eaa5c8afaf44fd0b333d43c298151685788c2a412",
+          "priorReaderContainsText": false,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/85",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«и они были свидетелями того, что творили с верующими»"
+    },
+    "Q45-09": {
+      "verse": "35:45",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        425,
+        462
+      ],
+      "sourceArabic": "وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ شَهِيدٌ",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "85:9",
+          "rowID": "5918",
+          "text": "Аллах — свидетель над всем сущим",
+          "range": [
+            48,
+            80
+          ],
+          "parentSHA256": "c88b53d67086e7faac85f48f078d57de6ea5f254f6bad361e9e2d8a4cd5fafc2",
+          "sha256": "4ba1f28f570de88c083acef2221ad2a5b1930fa2858c389b4ed98877cdf5108c",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/85",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«Аллах — свидетель над всем сущим»"
+    },
+    "Q45-10": {
+      "verse": "35:45",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        57,
+        124
+      ],
+      "sourceArabic": "فَإِذَا جَاءَ أَجَلُهُمْ فَإِنَّ اللَّهَ كَانَ بِعِبَادِهِ بَصِيرًا",
+      "selections": [
+        {
+          "edition": "russian_rwwad",
+          "reference": "35:45",
+          "rowID": "3705",
+          "text": "и когда их срок придёт, — воистину, Аллах всегда был [и пребудет] видящим Своих рабов",
+          "range": [
+            166,
+            251
+          ],
+          "parentSHA256": "3d52317a05b554792e42f2625a55688ef6cbedef53bd35ce1eb156fbfdfb6ec5",
+          "sha256": "484e73dde467e18798ce04c1dbe97c8227dcca11a357f6951f0ca0c82040cbea",
+          "priorReaderContainsText": true,
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "translator": "Центр перевода «Руввад»",
+          "link": "https://quranenc.com/ru/browse/russian_rwwad/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "«и когда их срок придёт, — воистину, Аллах всегда был [и пребудет] видящим Своих рабов»"
+    }
+  },
+  "indirectHadith": [
+    {
+      "paragraph": 8,
+      "reference": "Muslim 809a",
+      "scope": "The first ten verses of al-Kahf, memorized, protect against the Dajjāl. The alternate last ten in 809b are not the owner’s words.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/muslim:809a",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "f86a358d1b908eb948800d2137c6c555923cb05104d42ca82fdae31d589b6c0e",
+          "archiveRecordNumber": 1883,
+          "arabicNumber": "809.01"
+        }
+      ],
+      "verse": "35:40"
+    },
+    {
+      "paragraph": 5,
+      "reference": "Bukhārī 3",
+      "scope": "Worship at Ḥirāʾ over consecutive nights before revelation. Commentary separately reports an interpretive link with 94:2–3.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:3",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "b20de2142c81ea0ec3984cd0ad768f64ec6e6bc9798127b1ca4d841fc6120c4d",
+          "archiveRecordNumber": 3,
+          "arabicNumber": 3
+        }
+      ],
+      "verse": "35:42"
+    },
+    {
+      "paragraph": 7,
+      "reference": "Tirmidhī 2972; Abū Dāwūd 2512",
+      "scope": "Abū Ayyūb reports a discussion among some Anṣār, restoring their property and neglecting campaigning. Narrative stays indirect and the owner expressly distinguishes legitimate livelihood.",
+      "witnesses": [
+        {
+          "sourceURL": "https://www.islamland.com/uploads/books/ru_blogh_almaram.pdf",
+          "archiveSHA256": "9fe52bfc945bb59a460f8ddc1a928f2b670a726e04917bf31cd02e0b13ca1bab"
+        },
+        {
+          "sourceURL": "https://sunnah.com/tirmidhi:2972"
+        },
+        {
+          "sourceURL": "https://sunnah.com/abudawud:2512"
+        }
+      ],
+      "verse": "35:42"
+    },
+    {
+      "paragraph": 2,
+      "reference": "Bukhārī 7",
+      "scope": "Heraclius questioned Abū Sufyān and told his nobles he was testing their religious loyalty after their recoil; do not add a conversion.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:7",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "aff20c661c3ac2ebbf04db162a54124a29640c6d91bd82e19e5057f7ee78dbb2",
+          "archiveRecordNumber": 7,
+          "arabicNumber": 7
+        }
+      ],
+      "verse": "35:43"
+    },
+    {
+      "paragraph": 8,
+      "reference": "Bukhārī 3404; Muslim 339",
+      "scope": "Moses, accusations against him, a stone moving with his garment, and the public clearing of the accusation; no count of blows is needed.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:3404",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "d6a8e704e2b3a17ac8fdfb0afdc5016c3496994275140cca33e7965b65129962",
+          "archiveRecordNumber": 3404,
+          "arabicNumber": 3404
+        },
+        {
+          "sourceURL": "https://sunnah.com/muslim:339a",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "6c39d8548380b34d4583b25d2d1b4816f5f73699a218617ab68b04c688d86018",
+          "archiveRecordNumber": 770,
+          "arabicNumber": "339"
+        }
+      ],
+      "verse": "35:43"
+    },
+    {
+      "paragraph": 17,
+      "reference": "Bukhārī 1269",
+      "scope": "ʿAbd Allāh ibn Ubayy and his son; Prophet gave the son his shirt for the father’s burial and prayed prior to the subsequent prohibition.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:1269",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "0cf57315580a0189088d08739d7f87ca009dac5bc5e5a060849e18c392704853",
+          "archiveRecordNumber": 1269,
+          "arabicNumber": 1269
+        }
+      ],
+      "verse": "35:43"
+    },
+    {
+      "paragraph": 3,
+      "reference": "Tirmidhī 3194",
+      "scope": "Romans and Persians, terms of six years, the Romans prevail in the seventh; Arabic explains biḍʿ as three to nine years. Wager before prohibition. Do not transfer an earlier Russian three-to-ten variant.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/tirmidhi:3194",
+          "archiveSHA256": "af3b2197fecc26ed7c83bac5a3cf16a2a6f034a440feaa26d0b5b7261994ecfa"
+        }
+      ],
+      "verse": "35:45"
+    },
+    {
+      "paragraph": 6,
+      "reference": "Muslim 2581",
+      "scope": "The bankrupt person’s merits go to victims, then their wrongs are placed on that person if merits run out, then thrown into the Fire. Indirect account separate from Ṭabarānī.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/muslim:2581",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "7a15083f0fbcfa88d8c36ed5646671af0bfd5db2848e756c2e4e2c8438b52bbb",
+          "archiveRecordNumber": 6579,
+          "arabicNumber": "2581"
+        }
+      ],
+      "verse": "35:45"
+    }
+  ]
+}
