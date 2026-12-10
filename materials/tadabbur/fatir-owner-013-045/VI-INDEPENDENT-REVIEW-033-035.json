@@ -1,0 +1,24 @@
+{
+  "decision": "AGREE",
+  "locale": "vi",
+  "scope": "Vietnamese Fāṭir 35:33–35",
+  "reviewer": {
+    "role": "Independent Arabic–Vietnamese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "c3463626d84ad2ee4d5615a2cd935b54790c5a2777c35fd922a4a663f56b84c3",
+  "bindingsSHA256": "3828b16b157ee9542e9ec8bb47d29deda44fdd61b2e7c9ac8c59cb6850d63ea7",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:33": 10,
+    "35:34": 11,
+    "35:35": 8
+  },
+  "boundOccurrences": 33,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified 29 Arabic paragraphs, two distinct garment terms, full dual-clause archived Hisnul Muslim meaning and precise 4:100 hypothetical distinction; checked the three author revisions."
+  }
+}
