@@ -125,3 +125,11 @@ German verses 28–45, Spanish verses 24–45, Japanese verses 14–45 and the o
 - [Final Japanese reader](JA-FINAL-024-027.md)
 - [Exact quotation bindings](JA-QUOTE-BINDINGS-024-027.json)
 - [Independent bilingual and standalone Japanese review](JA-REVIEW-024-027.json)
+
+## Japanese · Fāṭir 35:28–32
+
+- [Final reader](JA-FINAL-028-032.md) · [Quotation bindings](JA-QUOTE-BINDINGS-028-032.json) · [Independent review](JA-INDEPENDENT-REVIEW-028-032.json)
+
+### Japanese Tadabbur editorial convention
+
+For ʿabd (servant), use しもべ in original commentary. If 僕 is retained in original commentary, give its reading at the first occurrence in each standalone passage, for example 僕（しもべ）, わが僕（しもべ）, or 僕（しもべ）たち. Check each use in context, since 僕 can also represent ぼく, the first-person pronoun. For verbatim published Qur’an and hadith quotations, preserve the exact edition, including われら in divine speech. Give the reading outside the quotation at the first applicable occurrence in each standalone passage, or as furigana where the reader supports it.

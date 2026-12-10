@@ -1,0 +1,54 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate.",
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:28–32",
+  "readerSHA256": "de74330d683bca04668154e16d1bfc6abbcf9f1537865afc4750d2ca99467aad",
+  "bindingsSHA256": "0ecf8594a08ac0f96d2b4ad2500723745c27df79464fd43d4cee19c43e416050",
+  "bindingSHA256": "0ecf8594a08ac0f96d2b4ad2500723745c27df79464fd43d4cee19c43e416050",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "e6b647ec2a6fd97d8db5afaa72463751417300f28f6cb512d1ada381d92551b2",
+  "hadithSourceWitnessesSHA256": "8a2fc1acb9a05aea7d533c4d3b125f0f4f0e2a86b38eb607646997d3b8c143b7",
+  "paragraphsReviewed": 40,
+  "paragraphsByAyah": {
+    "28": 9,
+    "29": 11,
+    "30": 7,
+    "31": 3,
+    "32": 10
+  },
+  "protectedOccurrences": 57,
+  "publishedQuranOccurrences": 45,
+  "publishedQuranSelections": 51,
+  "hadithOccurrences": 10,
+  "arabicLanguageExamples": 2,
+  "printedFootnotes": {
+    "distinctQuran": 12,
+    "QuranAnchoredOccurrences": 15,
+    "hadithPublisherNotes": 1
+  },
+  "sourceAndReadingPasses": [
+    "Compared the complete forty paragraphs and all 57 owner index entries against the Arabic and the independently checked Japanese sources.",
+    "Read the Japanese independently of the Arabic, then verified the changes in context and replayed every bound excerpt on the final reader."
+  ],
+  "checks": [
+    "Both possible pauses in 35:28 explicitly follow Arabic word order, with the stop sign and the comparison that follows each possible reading identified. The subject/object distinction and Ibn Abbas attribution remain intact.",
+    "All eight occurrences of divine われら in the selected spans retain their published form. Four published occurrences of 僕 meaning servant are explained outside the quotations. Project prose uses しもべ.",
+    "The three discontinuous excerpts visibly mark their omissions. 7:169 preserves the inner direct speech; 96:6–7 reproduces the two independently checked Tokyo Camii verses. All other printed Qur’an excerpts use Sato.",
+    "Five published Japanese hadith excerpts retain printed wording. The Arabic data for the first-person Qur’an speech and for all four Muslim 189b dialogue turns support the five clearly identified project renderings. The two identical replies are preserved, the single king is distinguished from several kings, and the desires and the eye remain in the final promise.",
+    "The charity narration, Ibn Abbas attribution, hypothetical unnamed report and question before Tirmidhi 3375 retain their indirect scope. The JMA Muslim 817 publisher footnote is separately identified.",
+    "35:32 preserves both explanations of the groups, the different possible referents of the one plural subject pronoun and the distinction between receiving the revelation and carrying the Book."
+  ],
+  "acceptedRevisions": [
+    "Explained Arabic pause order and clarified the four reading notes and attribution.",
+    "Clarified sustained recitation and the trade image, with a consistent work title and a clear speaker and recipient on the Resurrection Day.",
+    "Clarified the emphasis pronoun, the community’s role, the three groups and the subject of 35:33; corrected the outer framing of the earlier speech.",
+    "Filled all four indirect/source-context records in the final bindings."
+  ]
+}
