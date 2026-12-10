@@ -1,0 +1,144 @@
+{
+  "scope": "German Fāṭir 35:24–27",
+  "model": "gpt-6.2-astra",
+  "reasoningEffort": "xhigh",
+  "reviewerRole": "Independent German and Arabic text reviewer, separate from author",
+  "decision": "AGREE",
+  "readerSHA256": "b93c81f4a70f2e441b93de858532654bd8f18dec5f03c9823f880c46b56637c0",
+  "quotationBindingSHA256": "b3bb141dbd3c3d9afd49013499add92cc5ddadaa9abf9bde01c73491e886214d",
+  "controllingArabicSectionsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "sourceParagraphs": 16,
+  "reviewedRevisions": [
+    {
+      "passage": "35:24.1",
+      "before": "Er warnt sie vor dem, was Allah denen angedroht hat, die nicht glauben und Ihm ungehorsam sind.",
+      "after": "Er warnt sie vor dem, was Allah für Unglauben und Ungehorsam angedroht hat.",
+      "decision": "AGREE",
+      "reason": "Do not restrict the warning to people meeting both conditions."
+    },
+    {
+      "passage": "35:25.4",
+      "before": "ein Gebot Allahs",
+      "after": "eine Bestimmung Allahs",
+      "decision": "AGREE",
+      "reason": "A ruling may go beyond the sense of a command."
+    },
+    {
+      "passage": "35:26.1",
+      "before": "Opferbereitschaft",
+      "after": "das Bringen von Opfern",
+      "decision": "AGREE",
+      "reason": "Actual sacrifice, rather than readiness for sacrifice."
+    },
+    {
+      "passage": "35:26.3",
+      "before": "Die Worte „Wie war da Meine Missbilligung!“ bedeuten hier sinngemäß: Wie war da Meine Missbilligung? Im Arabischen ist die Bedeutung „Meine“ im Wort *nakīr* mitgedacht.",
+      "after": "In den Worten „Wie war da Meine Missbilligung!“ steht im Arabischen *nakīr*. Gemeint ist *nakīrī*, also „Meine Missbilligung“.",
+      "decision": "AGREE",
+      "reason": "The two Arabic forms show the expressed and understood possessive; avoid repeating the German sentence verbatim as a gloss."
+    },
+    {
+      "passage": "35:27.5",
+      "before": "die es besser verstehen und mehr daraus ableiten können",
+      "after": "die eher als sie selbst in der Lage sind, es zu verstehen und daraus Schlüsse zu ziehen",
+      "decision": "AGREE",
+      "reason": "Contrast the recipient’s ability with that of the transmitter rather than the amount deduced."
+    },
+    {
+      "passage": "35:27.2",
+      "before": "Auch bei den Menschen sehen wir diese Vielfalt ihrer Farben und Sprachen, obwohl sie denselben Ursprung haben.",
+      "after": "Auch die Menschen unterscheiden sich in ihren Hautfarben und Sprachen, obwohl sie alle denselben Ursprung haben.",
+      "decision": "AGREE",
+      "reason": "Clarify the referent and read naturally while preserving the common origin."
+    }
+  ],
+  "priorReaderSHA256": "6ce104b954f6be314c5b001cdd14b098d546adbefa8810ecf4d28b1b2b7ac36d",
+  "exactRevisionReplay": "Reversing only these six accepted prose changes reproduces the previous complete reader SHA-256.",
+  "resultingReaderReview": {
+    "24.1": {
+      "decision": "AGREE",
+      "reason": "Glad tidings, warning, the reach of the warning and repentance all follow the source."
+    },
+    "24.2": {
+      "decision": "AGREE",
+      "reason": "Reason for sending warners, proof before punishment, guidance and its dangers preserved."
+    },
+    "25.1": {
+      "decision": "AGREE",
+      "reason": "Different forms of proof and their explanations are intact."
+    },
+    "25.2": {
+      "decision": "AGREE",
+      "reason": "Repetition of bi- is explicitly tied to Arabic, keeping the distinction from 3:184 and its qualified interpretation."
+    },
+    "25.3": {
+      "decision": "AGREE",
+      "reason": "Different sources of doubt and their appropriate responses retain the tentative language."
+    },
+    "25.4": {
+      "decision": "AGREE",
+      "reason": "A ruling is distinguished from its proofs and from the difficulty of practising it."
+    },
+    "25.5": {
+      "decision": "AGREE",
+      "reason": "The hoped-for sign, earlier rejection, and conditional consequences remain in sequence."
+    },
+    "26.1": {
+      "decision": "AGREE",
+      "reason": "The interval after rejection is preserved, including acts of worship exemplified by sacrifice."
+    },
+    "26.2": {
+      "decision": "AGREE",
+      "reason": "Khabbāb’s request and the Prophet’s response retain their speakers, report scope and conclusion."
+    },
+    "26.3": {
+      "decision": "AGREE",
+      "reason": "The nakīr/nakīrī distinction, disapproval, and the qualified exegetical gloss are distinguishable."
+    },
+    "26.4": {
+      "decision": "AGREE",
+      "reason": "Ḥijr, the warning, the covered head, and the contrast between reflection and entertainment remain, with both citations."
+    },
+    "27.1": {
+      "decision": "AGREE",
+      "reason": "One water, various fruits, and the cross-reference to crop yield are distinct."
+    },
+    "27.2": {
+      "decision": "AGREE",
+      "reason": "Mountain bands, the depth of black, and human languages and skin colors are described in their own context."
+    },
+    "27.3": {
+      "decision": "AGREE",
+      "reason": "Both attributed interpretations and the comparison of responses to revelation are retained."
+    },
+    "27.4": {
+      "decision": "AGREE",
+      "reason": "The full selected German report is Bukhārī 79; Muslim 2282 is identified as a parallel."
+    },
+    "27.5": {
+      "decision": "AGREE",
+      "reason": "Three kinds of response are distinct, including the relative capacity of those to whom knowledge is passed."
+    }
+  },
+  "separateGermanOnlyReread": {
+    "decision": "AGREE",
+    "scope": "All four complete revised German passages read as standalone German, including lexical explanations, quoted text, referents, changes in modality and the transitions between the three kinds of ground and the three responses to revelation."
+  },
+  "quoteVerification": {
+    "decision": "AGREE",
+    "quran": 19,
+    "hadith": 2,
+    "publisherSHA256": "e8df900e5c38b21e71bf204027f5d8b28f340fceacd072a8b2b4e6d9c3b0235f",
+    "hadithEditionSource": "https://islamicbulletin.org/de/ebooks/hadithe/bukhari_de.pdf",
+    "hadithPDFSHA256": "cd7ffe3195108cc141a668745c384887a1b90f5dcc75628f644be3062d6ebb13",
+    "hadithCredit": "Ibn Rassoul, Auszüge aus Ṣaḥīḥ Al-Buḫāryy, 17th edition (2007), pp. 43 and 290. Reproduction with source acknowledgement is permitted in the printed source.",
+    "scope": "Independent extraction from each frozen published parent and comparison with the result and the corresponding owner Arabic paragraph. Printed German line wraps within the two Ibn Rassoul selections are rendered with normal spaces. The German wording of rewards, ground types and the final idiom is preserved inside the cited report."
+  },
+  "effectiveArabicSourceCheck": {
+    "packBodySHA256": "f7d20226e025f682e308930ca7e1047b09caccbfa7531f4ce14a8c2d1e4d4afc",
+    "packJSONDigest": "cc8f52636d2d5a029ed3b3153e528d0bc656643a920de01a44e3981ac9c5a105",
+    "preInstallationManifestSHA256": "0dc276edd83de0d1ce13e8de4fbadfbe19df2902233eaf1b88a411797c134c55",
+    "verdict": "All 16 installed Arabic paragraph strings match the controlling submission."
+  },
+  "remainingLanguageReviewHoldsInThisBatch": []
+}
