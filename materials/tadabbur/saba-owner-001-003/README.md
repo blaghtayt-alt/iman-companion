@@ -130,3 +130,9 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 
 - [34:2 final reader](MS-FINAL-002.md) · [quotation bindings](MS-QUOTE-BINDINGS-002.json) · [independent review](MS-REVIEW-002.json)
 - [34:3 final reader](MS-FINAL-003.md) · [quotation bindings](MS-QUOTE-BINDINGS-003.json) · [independent review](MS-REVIEW-003.json)
+
+## Malay · Sabaʾ 34:1
+
+- [Final Malay reader](MS-FINAL-001.md)
+- [Exact quotation bindings](MS-QUOTE-BINDINGS-001.json)
+- [Independent bilingual and standalone Malay review](MS-REVIEW-001.json)
