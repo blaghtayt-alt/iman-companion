@@ -73,3 +73,7 @@ German verses 28–45, Spanish verses 24–45, Japanese verses 14–45 and the o
 ### German verses 33–37
 
 [German reader](DE-FINAL-033-037.md) · [Quotation bindings](DE-QUOTE-BINDINGS-033-037.json) · [Independent review](DE-REVIEW-033-037.json)
+
+### German verses 38–42
+
+[German reader](DE-FINAL-038-042.md) · [Quotation bindings](DE-QUOTE-BINDINGS-038-042.json) · [Independent review](DE-REVIEW-038-042.json)
