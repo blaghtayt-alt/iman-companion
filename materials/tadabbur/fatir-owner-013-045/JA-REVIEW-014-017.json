@@ -1,0 +1,48 @@
+{
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:14–17, final reader and its quotation bindings",
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "readerSHA256": "43e4862167e6c51101399492b1e48992e7be8d49bec34f4814bdd0979383a67e",
+  "bindingsSHA256": "99fb82ea99a45880a2b11255f6062c2f3b80e233643a3d8e625219b0031b4ef7",
+  "bindingSHA256": "99fb82ea99a45880a2b11255f6062c2f3b80e233643a3d8e625219b0031b4ef7",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "quranSourceSelectionsSHA256": "febb72fedbcf5dc06157750cb78ad21dcd0e2f58311061bd7890013f3cb80edd",
+  "hadithSourceWitnessesSHA256": "f79d9fad2defeef50c1ebd93c15407bc875216454f74040dc833c137097736b3",
+  "paragraphsReviewed": 19,
+  "paragraphsByAyah": {
+    "14": 4,
+    "15": 9,
+    "16": 4,
+    "17": 2
+  },
+  "protectedOccurrences": 33,
+  "publishedQuranOccurrences": 21,
+  "hadithOccurrences": 11,
+  "grammaticalExamples": 1,
+  "printedFootnotes": 5,
+  "sourceAndReadingPasses": [
+    "Compared each Arabic paragraph and its references with the Japanese, covering four, nine, four and two paragraphs in order. Replayed every protected source span in the corresponding paragraph.",
+    "Read the Japanese as standalone prose for grammar, ambiguity of subjects, clarity of reported versus direct speech, transitions and proper names. Reread the six revised passages and replayed all quotation checks on the final bytes."
+  ],
+  "checks": [
+    "Sato and Tokyo Camii quotations match their exact frozen editions. The two Tokyo verses are on printed page 1083. All five selected numbered Sato notes including their printed punctuation are reproduced with correct reference. Glossary asterisks are escaped only in Markdown.",
+    "The grammatical counterexample S15-01 is attributed to the commentary. The indefinite and definite Arabic forms are distinct. The Jesus question and answer, Zaynab’s question and the Prophet’s answer, and the visitor’s unfounded inference about Ayyub retain their speakers.",
+    "The four invocations match the cited Hisn edition. The two HadeethEnc calls remain separately quoted and the reply matches the same Japanese source. All five project report renderings are identified in context. The separate indirect accounts, including al-Albani’s grading of Ibn Majah 4019, are retained.",
+    "Original commentary uses しもべ. No selected published passage requires a gloss for 僕, and no divine plural was altered."
+  ],
+  "acceptedRevisions": [
+    "One of the scenes of greatest regret in 35:14.",
+    "Acceptance of the two units of prayer and multiplication of reward are themselves divine favor.",
+    "The plague and illnesses clause, attributed to its report with grading attributed to al-Albani.",
+    "Ayyub’s prophethood and the visitor’s inference have unambiguous subjects.",
+    "General categories of people in the account of individual intentions.",
+    "35:17 explicitly affirms divine power."
+  ],
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate."
+}

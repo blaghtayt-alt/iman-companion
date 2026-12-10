@@ -1,0 +1,1383 @@
+{
+  "scope": "Japanese Fāṭir 35:14–17",
+  "readerSHA256": "43e4862167e6c51101399492b1e48992e7be8d49bec34f4814bdd0979383a67e",
+  "ownerSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "editions": {
+    "Sato": {
+      "name": "サイード佐藤",
+      "version": "v1.0.13-csv.1",
+      "archiveSHA256": "84dff07649273d3316ea802f7da83f4e29be749267f91e2c0c909e16261804e2",
+      "url": "https://quranenc.com/downloads/csv/japanese_saeedsato_v1.0.13-csv.1.csv",
+      "key": "japanese_saeedsato",
+      "termsURL": "https://quranenc.com/en/home/terms",
+      "releaseHeader": "Translation Info:\r\n#---------------------------\r\n# Translation of the meanings of the Noble Qur'an\r\n# Language: Japanese\r\n# Translation ID: japanese_saeedsato\r\n# Source: https://quranenc.com\r\n# URL: https://quranenc.com/en/browse/japanese_saeedsato\r\n# Last update: 2026-06-24 16:33:37 (v1.0.13-csv.1)\r\n# Check for updates: https://quranenc.com/check/japanese_saeedsato/v1.0.13-csv.1\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------"
+    },
+    "Tokyo": {
+      "key": "tokyo_camii",
+      "editionTitle": "クルアーン 日本語読解",
+      "publisher": "東京ジャーミイ出版会",
+      "edition": "First edition, 2022-02-01, ISBN 978-4-910474-00-7",
+      "sourceUrl": "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf",
+      "pdfSHA256": "1dd1a214e9be856f1e1650701bad6455fd8bac82586d82d45c488c39391d7c08",
+      "printedPage": "1083",
+      "pdfPageOneBased": 549,
+      "rightsScope": "Bounded exact citation, same edition as the independently verified Japanese Sabaʾ 34:3 excerpts. The owner stated permission for use of Tokyo Camii Japanese text and notes in the free noncommercial app. No wider licensing assertion."
+    }
+  },
+  "occurrences": {
+    "Q14-01": {
+      "verse": "35:14",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        109,
+        192
+      ],
+      "sourceArabic": "إِنْ تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:14",
+          "rowId": "3674",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/14",
+          "text": "（人々よ、）もし、あなた方が（アッラー*をよそに）彼らに祈っても、彼らにはあなた方の祈願が聞こえない。また、たとえ聞こえたとしても、彼らがあなた方に応じることはない。",
+          "range": [
+            0,
+            83
+          ],
+          "parentSHA256": "8cd45cb8470e13478c6e36466c6030d6c880baa6d59161e14e27a42d944dac8e",
+          "selectedSHA256": "613155aa3bd4704248fcddd9a4fec2c70f9f806c387afdf3737cf0dbb7910b47",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/0/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「（人々よ、）もし、あなた方が（アッラー*をよそに）彼らに祈っても、彼らにはあなた方の祈願が聞こえない。また、たとえ聞こえたとしても、彼らがあなた方に応じることはない。」"
+    },
+    "Q14-02": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        123,
+        169
+      ],
+      "sourceArabic": "وَيَوْمَ الْقِيَامَةِ يَكْفُرُونَ بِشِرْكِكُمْ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:14",
+          "rowId": "3674",
+          "publisherFootnotes": {
+            "1": "この具体的な情景の描写として、雌牛章1６６－1６７、ユーヌス*章2８－2９、マルヤム*章８2、物語章６３、蜘蛛章2５、砂丘章６なども参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/14",
+          "text": "そして復活の日*、彼らはあなた方のシルク*を否定するのである[1]。",
+          "range": [
+            83,
+            117
+          ],
+          "parentSHA256": "8cd45cb8470e13478c6e36466c6030d6c880baa6d59161e14e27a42d944dac8e",
+          "selectedSHA256": "f7220a5553267f66cab42285b4272853c425cecee6b613ff2712341a6bba4d9b",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/1/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そして復活の日*、彼らはあなた方のシルク*を否定するのである[1]。」"
+    },
+    "Q14-03": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        358,
+        437
+      ],
+      "sourceArabic": "أَأَنْتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ إِلَٰهَيْنِ مِنْ دُونِ اللَّهِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "5:116",
+          "rowId": "785",
+          "publisherFootnotes": {
+            "1": "「神」については、、雌牛章133の訳注を参照。",
+            "2": "復活の日*の使徒*への質問については、アーヤ*109の訳注を参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/5/116",
+          "text": "一体あなたは人々に『アッラー*とは別に、私と私の母親も二つの神[1]とせよ』などと言ったのか？[2]",
+          "range": [
+            52,
+            102
+          ],
+          "parentSHA256": "d8a9ded7f76645311089c15181471771ef1b558e6ce336caba61ed0ee5843db5",
+          "selectedSHA256": "00fd68998812b884c58d55c708726c112646d0b972eae2d236af54404d2e7509",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/2/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「一体あなたは人々に『アッラー*とは別に、私と私の母親も二つの神[1]とせよ』などと言ったのか？[2]」"
+    },
+    "Q14-04": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        465,
+        528
+      ],
+      "sourceArabic": "سُبْحَانَكَ مَا يَكُونُ لِي أَنْ أَقُولَ مَا لَيْسَ لِي بِحَقٍّ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "5:116",
+          "rowId": "785",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/5/116",
+          "text": "あなたに称え*あれ。私は、自分に権利がないようなことを言うはずがありません。",
+          "range": [
+            112,
+            150
+          ],
+          "parentSHA256": "d8a9ded7f76645311089c15181471771ef1b558e6ce336caba61ed0ee5843db5",
+          "selectedSHA256": "5bdc4de863959f81e7f326d469cc7c9d1270da9cce42bb34c6e5a3d9f92f4181",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/3/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「あなたに称え*あれ。私は、自分に権利がないようなことを言うはずがありません。」"
+    },
+    "Q14-05": {
+      "verse": "35:14",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        36,
+        88
+      ],
+      "sourceArabic": "أَفَمَنْ زُيِّنَ لَهُ سُوءُ عَمَلِهِ فَرَآهُ حَسَنًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:8",
+          "rowId": "3668",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/8",
+          "text": "一体、自分の行いの悪が目映く見え、それを美しく思う者は（、正しく導かれ、それを美しく思う者と同様だろうか）？",
+          "range": [
+            0,
+            54
+          ],
+          "parentSHA256": "38463cb323c82127964d8015f5b407fa8411eec787bd893476f1e1348b52e3d0",
+          "selectedSHA256": "6325b739274fdbceccdfafd53f2f890ee7a037b88f8ae3bdb3b5510b9ef2cf4f",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「一体、自分の行いの悪が目映く見え、それを美しく思う者は（、正しく導かれ、それを美しく思う者と同様だろうか）？」"
+    },
+    "Q14-06": {
+      "verse": "35:14",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        198,
+        245
+      ],
+      "sourceArabic": "عَامِلَةٌ نَاصِبَةٌ ۝ تَصْلَىٰ نَارًا حَامِيَةً",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "88:3",
+          "rowId": "5970",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/88/3",
+          "text": "（それらの顔は、過酷な）労役に就き、消耗している。",
+          "range": [
+            0,
+            25
+          ],
+          "parentSHA256": "c38e0ec484ec212e5505e089857cedd39199de7b71dca8cea758074bc6330643",
+          "selectedSHA256": "c38e0ec484ec212e5505e089857cedd39199de7b71dca8cea758074bc6330643",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/4/text",
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        },
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "88:4",
+          "rowId": "5971",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/88/4",
+          "text": "（それらは、）酷熱の業火に入って炙られる。",
+          "range": [
+            0,
+            21
+          ],
+          "parentSHA256": "0459b02eab1b59c98e11d0fafd9230fa9b56303ee500975e5a60d8a2c19dc6a1",
+          "selectedSHA256": "0459b02eab1b59c98e11d0fafd9230fa9b56303ee500975e5a60d8a2c19dc6a1",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/4/text",
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「（それらの顔は、過酷な）労役に就き、消耗している。（それらは、）酷熱の業火に入って炙られる。」"
+    },
+    "Q14-07": {
+      "verse": "35:14",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        140,
+        172
+      ],
+      "sourceArabic": "وَلَا يُنَبِّئُكَ مِثْلُ خَبِيرٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:14",
+          "rowId": "3674",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/14",
+          "text": "（使徒*よ、誰も、全てに）通暁されるお方（アッラー*）のようには、あなたに（正しいことを）伝えることはないのだ。",
+          "range": [
+            117,
+            173
+          ],
+          "parentSHA256": "8cd45cb8470e13478c6e36466c6030d6c880baa6d59161e14e27a42d944dac8e",
+          "selectedSHA256": "37e7c702a745555832ae90318aa7e42928c3e31e9001da4eeff14d108863fbf6",
+          "priorMatches": [
+            {
+              "source": "section-14-quote-selections.json",
+              "sourceSHA256": "2f92837fb5c6bd885ac31781bd747fdfc8091c583988858090f8eb8bfe732cbc",
+              "selector": "/Quran/5/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「（使徒*よ、誰も、全てに）通暁されるお方（アッラー*）のようには、あなたに（正しいことを）伝えることはないのだ。」"
+    },
+    "Q15-01": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        140,
+        197
+      ],
+      "sourceArabic": "يَا أَيُّهَا النَّاسُ أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:15",
+          "rowId": "3675",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/15",
+          "text": "人々よ、あなた方はアッラー*なしではいられない貧者であり",
+          "range": [
+            0,
+            28
+          ],
+          "parentSHA256": "401d64c9fd313ebbeda690dbc6f077f7faf74b930d2b4aacbe33b834cce6a5bc",
+          "selectedSHA256": "34c67e607ba654d82fa8bd924358fa63db60db7e6e76df1ccad843a6ea9db36d",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「人々よ、あなた方はアッラー*なしではいられない貧者であり」"
+    },
+    "S15-01": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        209,
+        228
+      ],
+      "sourceArabic": "أنتم فقراء إلى الله",
+      "selections": [
+        {
+          "kind": "arabic-language-example",
+          "reference": "Arabic grammatical contrast",
+          "text": "أنتم فقراء إلى الله",
+          "paragraph": 1,
+          "sourceArabic": "أنتم فقراء إلى الله",
+          "arabicRange": [
+            209,
+            228
+          ],
+          "note": "The author posits an indefinite noun as a counterexample. Display this Arabic phrasing as an illustrative grammatical contrast. Do not attach a Qur’an or hadith reference. Q15-02 and Q15-03 use the Arabic definite article.",
+          "arabicSources": []
+        }
+      ],
+      "display": "أنتم فقراء إلى الله、「あなた方はアッラーを必要とする貧しい者たちである」"
+    },
+    "Q15-02": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        239,
+        274
+      ],
+      "sourceArabic": "أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:15",
+          "rowId": "3675",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/15",
+          "text": "あなた方はアッラー*なしではいられない貧者であり",
+          "range": [
+            4,
+            28
+          ],
+          "parentSHA256": "401d64c9fd313ebbeda690dbc6f077f7faf74b930d2b4aacbe33b834cce6a5bc",
+          "selectedSHA256": "b1ebecdc3c13dbefcbc6f1599bc233b4cdb4f31d9be48ce88ec4c86cec43b9c6",
+          "priorMatches": [
+            {
+              "source": "section-15-quote-selections.json",
+              "sourceSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78",
+              "selector": "/Quran/0/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「あなた方はアッラー*なしではいられない貧者であり」"
+    },
+    "Q15-03": {
+      "verse": "35:15",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        295,
+        307
+      ],
+      "sourceArabic": "الْفُقَرَاءُ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:15",
+          "rowId": "3675",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/15",
+          "text": "貧者",
+          "range": [
+            23,
+            25
+          ],
+          "parentSHA256": "401d64c9fd313ebbeda690dbc6f077f7faf74b930d2b4aacbe33b834cce6a5bc",
+          "selectedSHA256": "9ea71d3573cd764e8d1ceada757e1777ee4597864897b6e6b744ea174b7ca256",
+          "priorMatches": [
+            {
+              "source": "section-15-quote-selections.json",
+              "sourceSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78",
+              "selector": "/Quran/0/text",
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「貧者」"
+    },
+    "S15-02": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        93,
+        122
+      ],
+      "sourceArabic": "باسمك ربي وضعت جنبي وبك أرفعه",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "アル＝ブハーリー 6320、ムスリム 2714",
+          "text": "私の主であるあなたの御名において、私は体を横たえました。そしてあなたによって起き上がります。",
+          "paragraph": 3,
+          "sourceArabic": "باسمك ربي وضعت جنبي وبك أرفعه",
+          "arabicRange": [
+            93,
+            122
+          ],
+          "note": "Bukhārī wording, Muslim parallel begins differently. The source prayer continues, but only the two opening clauses are quoted.",
+          "credit": "『ムスリムの砦　クルアーンとスンナに則ったズィクル』、サイード ブン アリー ブン ワハフ アル＝カハターニー著、サイード佐藤・ファーティマ佐藤訳、ムハンマド アリー アルモフセン監修、第二版（1435年／2014年）、94頁。",
+          "originalURL": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf",
+          "archiveSHA256": "392e9d70cd7e25f2ffb8b18abf7a2e4a661c8599d8ba4bd643cf066a475f04de",
+          "pdfPageOneBased": 92,
+          "printedPage": 94,
+          "pageLayoutProjection": "PyMuPDF page text with physical spaces and line breaks removed. No change to words or punctuation within the selected Japanese text.",
+          "range": [
+            17,
+            63
+          ],
+          "parentSHA256": "99c929eab748792603900bc447d6cbbcd0b73ccae3d4cac68b348c6050cf9794",
+          "selectedSHA256": "065e9abcec65b8bae1f96359247e5cfee6429047f63dfa1cfb27a311580dab4f",
+          "publisherFootnotes": {},
+          "sourceScope": "Translators and second edition verified independently on both printed covers. Only the cited bounded excerpts; no broader licensing claim.",
+          "arabicSources": [
+            {
+              "reference": "bukhari 6320",
+              "url": "https://sunnah.com/bukhari:6320",
+              "arabicMatnSHA256": [
+                "2c3b8f5c86b3a4a6919400b2a70e56540e4bf0c3c12a9d8b39207ec2593b0541"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/26"
+            },
+            {
+              "reference": "muslim 2714",
+              "url": "https://sunnah.com/muslim:2714",
+              "arabicMatnSHA256": [
+                "3bafadb1038c77319c7c0487cfbba21e3f4cc82b31ebc9e21ff11ecdbd5db9e0"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/27"
+            }
+          ],
+          "previousSelector": "section-15-quote-selections.json#/reports/0/text",
+          "previousSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78"
+        }
+      ],
+      "display": "「私の主であるあなたの御名において、私は体を横たえました。そしてあなたによって起き上がります。」"
+    },
+    "S15-03": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        171,
+        215
+      ],
+      "sourceArabic": "اللهم بك أصبحنا وبك أمسينا وبك نحيا وبك نموت",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "アッ＝ティルミズィー 3391",
+          "text": "アッラーよ、あなた（のご意志）により朝を迎えました。あなたにより夜を迎えました。あなたにより私たちは生き、あなたにより私たちは死にます。",
+          "paragraph": 3,
+          "sourceArabic": "اللهم بك أصبحنا وبك أمسينا وبك نحيا وبك نموت",
+          "arabicRange": [
+            171,
+            215
+          ],
+          "note": "Morning formula. The subsequent rising/return words in different transmissions are outside the excerpt.",
+          "credit": "『ムスリムの砦　クルアーンとスンナに則ったズィクル』、サイード ブン アリー ブン ワハフ アル＝カハターニー著、サイード佐藤・ファーティマ佐藤訳、ムハンマド アリー アルモフセン監修、第二版（1435年／2014年）、76頁。",
+          "originalURL": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf",
+          "archiveSHA256": "392e9d70cd7e25f2ffb8b18abf7a2e4a661c8599d8ba4bd643cf066a475f04de",
+          "pdfPageOneBased": 74,
+          "printedPage": 76,
+          "pageLayoutProjection": "PyMuPDF page text with physical spaces and line breaks removed. No change to words or punctuation within the selected Japanese text.",
+          "range": [
+            323,
+            391
+          ],
+          "parentSHA256": "11d6d7c2283df4f03e726c699350de84e85a5878e46770475784caa06e9cfdac",
+          "selectedSHA256": "366564e94affe15e888579c66dcf11f6c8cf12a0d5bf89d21992d41fac212779",
+          "publisherFootnotes": {},
+          "sourceScope": "Translators and second edition verified independently on both printed covers. Only the cited bounded excerpts; no broader licensing claim.",
+          "arabicSources": [
+            {
+              "reference": "tirmidhi 3391",
+              "url": "https://sunnah.com/tirmidhi:3391",
+              "arabicMatnSHA256": [
+                "2d5909973844d12f5bea3b935fff4b260c3c00852ef488e166d16d72f7cfa5e3"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/28"
+            }
+          ],
+          "previousSelector": "section-15-quote-selections.json#/reports/1/text",
+          "previousSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78"
+        }
+      ],
+      "display": "「アッラーよ、あなた（のご意志）により朝を迎えました。あなたにより夜を迎えました。あなたにより私たちは生き、あなたにより私たちは死にます。」"
+    },
+    "S15-04": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        272,
+        284
+      ],
+      "sourceArabic": "أنا بك وإليك",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "ムスリム 771",
+          "text": "私はあなたによって存在するもので、あなたの御許へと帰ります。",
+          "paragraph": 3,
+          "sourceArabic": "أنا بك وإليك",
+          "arabicRange": [
+            272,
+            284
+          ],
+          "note": "Matches アナ　ビカ　ワ　イライク on preceding printed page. The following owner explanation of seeking help and turning to Allah remains outside the quotation.",
+          "credit": "『ムスリムの砦　クルアーンとスンナに則ったズィクル』、サイード ブン アリー ブン ワハフ アル＝カハターニー著、サイード佐藤・ファーティマ佐藤訳、ムハンマド アリー アルモフセン監修、第二版（1435年／2014年）、37頁。",
+          "originalURL": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf",
+          "archiveSHA256": "392e9d70cd7e25f2ffb8b18abf7a2e4a661c8599d8ba4bd643cf066a475f04de",
+          "pdfPageOneBased": 35,
+          "printedPage": 37,
+          "pageLayoutProjection": "PyMuPDF page text with physical spaces and line breaks removed. No change to words or punctuation within the selected Japanese text.",
+          "range": [
+            358,
+            388
+          ],
+          "parentSHA256": "fb019e3b410cd0e0ce59a91a643c093c16f10fdbe21cf5090eb52e6e447f625b",
+          "selectedSHA256": "cb224f8c14ab9d274655b3f1bcd3dccbd486d37f19296472141aedfeb3d339b9",
+          "publisherFootnotes": {},
+          "sourceScope": "Translators and second edition verified independently on both printed covers. Only the cited bounded excerpts; no broader licensing claim.",
+          "arabicSources": [
+            {
+              "reference": "muslim 771",
+              "url": "https://sunnah.com/muslim:771",
+              "arabicMatnSHA256": [
+                "45c458ce4b0da25618787fc123983191efed1eb838846f12cc92f569b9b514a9"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/0"
+            }
+          ]
+        }
+      ],
+      "display": "「私はあなたによって存在するもので、あなたの御許へと帰ります。」"
+    },
+    "S15-05": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        360,
+        388
+      ],
+      "sourceArabic": "حي على الصلاة، حي على الفلاح",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "ムスリム 385",
+          "paragraph": 3,
+          "sourceArabic": "حي على الصلاة، حي على الفلاح",
+          "arabicRange": [
+            360,
+            388
+          ],
+          "note": "The two calls occur separately in the same report. Delimit them as two independent exact meaning selections; the corresponding response appears after each. The Japanese edition condenses the response into one phrase.",
+          "edition": "HadeethEnc 日本語 v1.8.0",
+          "credit": "預言者のハディースの翻訳百科事典（HadeethEnc）日本語版 v1.8.0、第65086項。",
+          "releaseHeader": "#---------------------------\r\n# Translated Prophetic Hadiths\r\n# Language: 日本語\r\n# Source: https://hadeethenc.com/ja\r\n# Last update: 2026-04-11 06:00:27 (v1.8.0)\r\n# Check for updates: https://hadeethenc.com/en/check/ja/v1.8.0\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+          "originalURL": "https://hadeethenc.com/ja/browse/hadith/65086",
+          "termsURL": "https://hadeethenc.com/en/home/terms",
+          "rowId": "65086",
+          "archiveSHA256": "1a9f59d3a6ceb00c2aac283b39818e49adbe40c3f89ae7d91657c31e8112e872",
+          "arabicParentSHA256": "c1820fd2bb57d83de29ab70ab5368c358ff692a35e64f37d69589408d4ef453b",
+          "publisherFootnotes": {},
+          "arabicSources": [
+            {
+              "reference": "muslim 385",
+              "url": "https://sunnah.com/muslim:385",
+              "arabicMatnSHA256": [
+                "2046d814995021a98c4c62a87947e1aa48c3ccdb8263cf2895ded0119a2f2963"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/29"
+            }
+          ],
+          "layoutJoin": "Separate quoted fragments; the closing and opening Japanese marks between the parts are editorial framing.",
+          "text": "礼拝に来たれ",
+          "range": [
+            353,
+            359
+          ],
+          "parentSHA256": "bd117693bd61b8f02884961b44ca50bc6beb282f0ca72d6469116f0e590453dc",
+          "selectedSHA256": "557d69c22829042f621b551396837b6732ebac21a69c0de0c40ce553691d4008"
+        },
+        {
+          "kind": "published-hadith",
+          "reference": "ムスリム 385",
+          "paragraph": 3,
+          "sourceArabic": "حي على الصلاة، حي على الفلاح",
+          "arabicRange": [
+            360,
+            388
+          ],
+          "note": "The two calls occur separately in the same report. Delimit them as two independent exact meaning selections; the corresponding response appears after each. The Japanese edition condenses the response into one phrase.",
+          "edition": "HadeethEnc 日本語 v1.8.0",
+          "credit": "預言者のハディースの翻訳百科事典（HadeethEnc）日本語版 v1.8.0、第65086項。",
+          "releaseHeader": "#---------------------------\r\n# Translated Prophetic Hadiths\r\n# Language: 日本語\r\n# Source: https://hadeethenc.com/ja\r\n# Last update: 2026-04-11 06:00:27 (v1.8.0)\r\n# Check for updates: https://hadeethenc.com/en/check/ja/v1.8.0\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+          "originalURL": "https://hadeethenc.com/ja/browse/hadith/65086",
+          "termsURL": "https://hadeethenc.com/en/home/terms",
+          "rowId": "65086",
+          "archiveSHA256": "1a9f59d3a6ceb00c2aac283b39818e49adbe40c3f89ae7d91657c31e8112e872",
+          "arabicParentSHA256": "c1820fd2bb57d83de29ab70ab5368c358ff692a35e64f37d69589408d4ef453b",
+          "publisherFootnotes": {},
+          "arabicSources": [
+            {
+              "reference": "muslim 385",
+              "url": "https://sunnah.com/muslim:385",
+              "arabicMatnSHA256": [
+                "2046d814995021a98c4c62a87947e1aa48c3ccdb8263cf2895ded0119a2f2963"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/29"
+            }
+          ],
+          "layoutJoin": "Separate quoted fragments; the closing and opening Japanese marks between the parts are editorial framing.",
+          "text": "成功に来たれ",
+          "range": [
+            431,
+            437
+          ],
+          "parentSHA256": "bd117693bd61b8f02884961b44ca50bc6beb282f0ca72d6469116f0e590453dc",
+          "selectedSHA256": "da367a1e164f3261cf766ee01047b12bcc1378a626e565e0d0671d06c0f893fd"
+        }
+      ],
+      "display": "「礼拝に来たれ」と「成功に来たれ」"
+    },
+    "S15-06": {
+      "verse": "35:15",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        398,
+        422
+      ],
+      "sourceArabic": "لا حول ولا قوة إلا بالله",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "ムスリム 385",
+          "text": "アッラー以外にいかなる偉力もなし",
+          "paragraph": 3,
+          "sourceArabic": "لا حول ولا قوة إلا بالله",
+          "arabicRange": [
+            398,
+            422
+          ],
+          "note": "The two calls occur separately in the same report. Delimit them as two independent exact meaning selections; the corresponding response appears after each. The Japanese edition condenses the response into one phrase.",
+          "edition": "HadeethEnc 日本語 v1.8.0",
+          "credit": "預言者のハディースの翻訳百科事典（HadeethEnc）日本語版 v1.8.0、第65086項。",
+          "releaseHeader": "#---------------------------\r\n# Translated Prophetic Hadiths\r\n# Language: 日本語\r\n# Source: https://hadeethenc.com/ja\r\n# Last update: 2026-04-11 06:00:27 (v1.8.0)\r\n# Check for updates: https://hadeethenc.com/en/check/ja/v1.8.0\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+          "originalURL": "https://hadeethenc.com/ja/browse/hadith/65086",
+          "termsURL": "https://hadeethenc.com/en/home/terms",
+          "rowId": "65086",
+          "archiveSHA256": "1a9f59d3a6ceb00c2aac283b39818e49adbe40c3f89ae7d91657c31e8112e872",
+          "arabicParentSHA256": "c1820fd2bb57d83de29ab70ab5368c358ff692a35e64f37d69589408d4ef453b",
+          "parts": [
+            {
+              "text": "アッラー以外にいかなる偉力もなし",
+              "range": [
+                394,
+                410
+              ],
+              "parentSHA256": "bd117693bd61b8f02884961b44ca50bc6beb282f0ca72d6469116f0e590453dc",
+              "selectedSHA256": "2e31bf0906f3186c6c20926ff20730e5d0e76fb52bf8ae72b49d787d64f13c0b"
+            }
+          ],
+          "publisherFootnotes": {},
+          "arabicSources": [
+            {
+              "reference": "muslim 385",
+              "url": "https://sunnah.com/muslim:385",
+              "arabicMatnSHA256": [
+                "2046d814995021a98c4c62a87947e1aa48c3ccdb8263cf2895ded0119a2f2963"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/29"
+            }
+          ]
+        }
+      ],
+      "display": "「アッラー以外にいかなる偉力もなし」"
+    },
+    "S15-07": {
+      "verse": "35:15",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        85,
+        141
+      ],
+      "sourceArabic": "الحمد لله الذي أطعمني هذا ورزقنيه من غير حول مني ولا قوة",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "アッ＝ティルミズィー 3458",
+          "text": "私の力が少しも介在することのないところにおいて、これを私に食べさせ、お恵みになったアッラーに称えあれ。",
+          "paragraph": 4,
+          "sourceArabic": "الحمد لله الذي أطعمني هذا ورزقنيه من غير حول مني ولا قوة",
+          "arabicRange": [
+            85,
+            141
+          ],
+          "note": "Exact Japanese meal prayer, including being fed, being provided for and the final negated power. The author goes on to explain that Allah gives human beings their capacity to work; preserve this distinction. The accompanying Arabic in the book and the Tirmidhī matn contain the exact clause. No clothing formula.",
+          "credit": "『ムスリムの砦　クルアーンとスンナに則ったズィクル』、サイード ブン アリー ブン ワハフ アル＝カハターニー著、サイード佐藤・ファーティマ佐藤訳、ムハンマド アリー アルモフセン監修、第二版（1435年／2014年）、136頁。",
+          "originalURL": "https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf",
+          "archiveSHA256": "392e9d70cd7e25f2ffb8b18abf7a2e4a661c8599d8ba4bd643cf066a475f04de",
+          "pdfPageOneBased": 134,
+          "printedPage": 136,
+          "pageLayoutProjection": "PyMuPDF page text with physical spaces and line breaks removed. No change to words or punctuation within the selected Japanese text.",
+          "range": [
+            349,
+            400
+          ],
+          "parentSHA256": "0fafe14b12730bda2fd8aadfb86913bac10b47577628f41cf4bfed05be033519",
+          "selectedSHA256": "8656442d20e441c766d6f88b850f7ab3a69e4a17e945fc1df1f67ac23d69afc3",
+          "publisherFootnotes": {},
+          "sourceScope": "Translators and second edition verified independently on both printed covers. Only the cited bounded excerpts; no broader licensing claim.",
+          "arabicSources": [
+            {
+              "reference": "tirmidhi 3458",
+              "url": "https://sunnah.com/tirmidhi:3458",
+              "arabicMatnSHA256": [
+                "420e2eee4b4a253b6c2dce5a3f85ef88ec7cf235afe3f60e8029d22ad34f36d7"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/30"
+            }
+          ]
+        }
+      ],
+      "display": "「私の力が少しも介在することのないところにおいて、これを私に食べさせ、お恵みになったアッラーに称えあれ。」"
+    },
+    "Q15-04": {
+      "verse": "35:15",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        150,
+        211
+      ],
+      "sourceArabic": "كَلَّا إِنَّ الْإِنْسَانَ لَيَطْغَىٰ ۝ أَنْ رَآهُ اسْتَغْنَىٰ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "tokyo_camii",
+          "reference": "96:6",
+          "rowId": "96:6",
+          "publisherFootnotes": {},
+          "link": "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf",
+          "sourceLocator": "PDF ordinal 549, printed p.1083, verse 96:6",
+          "text": "いや、本当に人間は逸脱する。",
+          "range": [
+            0,
+            14
+          ],
+          "parentSHA256": "47019a8da377638c1bf360c5484c6a50d45e4b3e674ced9024e94412b2a6a527",
+          "selectedSHA256": "47019a8da377638c1bf360c5484c6a50d45e4b3e674ced9024e94412b2a6a527",
+          "priorMatches": [],
+          "translator": "東京ジャーミイ訳"
+        },
+        {
+          "kind": "published-quran",
+          "edition": "tokyo_camii",
+          "reference": "96:7",
+          "rowId": "96:7",
+          "publisherFootnotes": {},
+          "link": "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf",
+          "sourceLocator": "PDF ordinal 549, printed p.1083, verse 96:7",
+          "text": "自分に足りないところはない、と思いあがる。",
+          "range": [
+            0,
+            21
+          ],
+          "parentSHA256": "625215e7924b9387bc80e6fb58c736d320cc5299bb11b76d3905df21e1357929",
+          "selectedSHA256": "625215e7924b9387bc80e6fb58c736d320cc5299bb11b76d3905df21e1357929",
+          "priorMatches": [],
+          "translator": "東京ジャーミイ訳"
+        }
+      ],
+      "display": "「いや、本当に人間は逸脱する。自分に足りないところはない、と思いあがる。」"
+    },
+    "Q15-05": {
+      "verse": "35:15",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        258,
+        280
+      ],
+      "sourceArabic": "أَنْ رَآهُ اسْتَغْنَىٰ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "tokyo_camii",
+          "reference": "96:7",
+          "rowId": "96:7",
+          "publisherFootnotes": {},
+          "link": "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf",
+          "sourceLocator": "PDF ordinal 549, printed p.1083, verse 96:7",
+          "text": "自分に足りないところはない、と思いあがる。",
+          "range": [
+            0,
+            21
+          ],
+          "parentSHA256": "625215e7924b9387bc80e6fb58c736d320cc5299bb11b76d3905df21e1357929",
+          "selectedSHA256": "625215e7924b9387bc80e6fb58c736d320cc5299bb11b76d3905df21e1357929",
+          "priorMatches": [],
+          "translator": "東京ジャーミイ訳"
+        }
+      ],
+      "display": "「自分に足りないところはない、と思いあがる。」"
+    },
+    "Q15-06": {
+      "verse": "35:15",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        38,
+        74
+      ],
+      "sourceArabic": "وَاللَّهُ هُوَ الْغَنِيُّ الْحَمِيدُ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:15",
+          "rowId": "3675",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/15",
+          "text": "アッラー*は満ち足りておられる*お方、称賛されるべき*お方なのである。",
+          "range": [
+            29,
+            64
+          ],
+          "parentSHA256": "401d64c9fd313ebbeda690dbc6f077f7faf74b930d2b4aacbe33b834cce6a5bc",
+          "selectedSHA256": "e2000bb55ad0c52e5a989382c9e5c16ce77b17dda019a39f5b3c6994de921091",
+          "priorMatches": [
+            {
+              "source": "section-15-quote-selections.json",
+              "sourceSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78",
+              "selector": "/Quran/2/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「アッラー*は満ち足りておられる*お方、称賛されるべき*お方なのである。」"
+    },
+    "S15-08": {
+      "verse": "35:15",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        425,
+        479
+      ],
+      "sourceArabic": "ما فيها موضع أربع أصابع إلا وملك واضع جبهته ساجدًا لله",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "reference": "アッ＝ティルミズィー 2312",
+          "text": "そこには、四本の指ほどの幅の場所であっても、天使が額を置いてアッラーに平伏していない所はありません。",
+          "paragraph": 6,
+          "sourceArabic": "ما فيها موضع أربع أصابع إلا وملك واضع جبهته ساجدًا لله",
+          "arabicRange": [
+            425,
+            479
+          ],
+          "note": "Reuses the earlier project rendering of the Arabic. A related published Japanese paraphrase omits the forehead detail, and is unsuitable as a verbatim source for this clause. Qualify the displayed wording as a rendering of the meaning.",
+          "previousSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78",
+          "previousSelector": "/reports/5/text",
+          "url": "https://sunnah.com/tirmidhi:2312",
+          "arabicSources": [
+            {
+              "reference": "tirmidhi 2312",
+              "url": "https://sunnah.com/tirmidhi:2312",
+              "arabicMatnSHA256": [
+                "d4c05f79835026fafa9a6d46a7dac9de277999ad60fc83994a7c4fde231f7f67"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/33"
+            }
+          ]
+        }
+      ],
+      "display": "「そこには、四本の指ほどの幅の場所であっても、天使が額を置いてアッラーに平伏していない所はありません。」"
+    },
+    "Q15-07": {
+      "verse": "35:15",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        15,
+        25
+      ],
+      "sourceArabic": "الْحَمِيدُ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:15",
+          "rowId": "3675",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/15",
+          "text": "称賛されるべき*お方",
+          "range": [
+            48,
+            58
+          ],
+          "parentSHA256": "401d64c9fd313ebbeda690dbc6f077f7faf74b930d2b4aacbe33b834cce6a5bc",
+          "selectedSHA256": "e28059e394f140c77dcac45984e927506a8933fd6e12e9a29239c1c41da8d027",
+          "priorMatches": [
+            {
+              "source": "section-15-quote-selections.json",
+              "sourceSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78",
+              "selector": "/Quran/2/text",
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「称賛されるべき*お方」"
+    },
+    "Q15-08": {
+      "verse": "35:15",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        37,
+        47
+      ],
+      "sourceArabic": "الْغَنِيُّ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:15",
+          "rowId": "3675",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/15",
+          "text": "満ち足りておられる*お方",
+          "range": [
+            35,
+            47
+          ],
+          "parentSHA256": "401d64c9fd313ebbeda690dbc6f077f7faf74b930d2b4aacbe33b834cce6a5bc",
+          "selectedSHA256": "c5f1d4a7759a87a1c01113b5ed0bac4b5e7fd53ad8958eaf4c362d741f044dfb",
+          "priorMatches": [
+            {
+              "source": "section-15-quote-selections.json",
+              "sourceSHA256": "c3b5c7ce6965bbf525975d9bcb37fda48b85eb5a36e367d2643893064b7aca78",
+              "selector": "/Quran/2/text",
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「満ち足りておられる*お方」"
+    },
+    "Q16-01": {
+      "verse": "35:16",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        88,
+        138
+      ],
+      "sourceArabic": "إِنْ يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:16",
+          "rowId": "3676",
+          "publisherFootnotes": {
+            "1": "この「新たな創造物」については、イブラーヒーム*章1９の訳注を参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/16",
+          "text": "かれがお望みなら、あなた方を滅ぼされ、新たな創造物[1]をもたらされるのだ。",
+          "range": [
+            0,
+            38
+          ],
+          "parentSHA256": "999206862d5989525c3e101447100cace8912c288f1666b449fd6186b1c8997d",
+          "selectedSHA256": "999206862d5989525c3e101447100cace8912c288f1666b449fd6186b1c8997d",
+          "priorMatches": [
+            {
+              "source": "section-16-quote-selections.json",
+              "sourceSHA256": "9510df5ae2b81affe200b306b04d26bc7a8e9da8adee8907d8dc612f60bca553",
+              "selector": "/Quran/0/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「かれがお望みなら、あなた方を滅ぼされ、新たな創造物[1]をもたらされるのだ。」"
+    },
+    "Q16-02": {
+      "verse": "35:16",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        418,
+        552
+      ],
+      "sourceArabic": "قُلْ فَمَنْ يَمْلِكُ مِنَ اللَّهِ شَيْئًا إِنْ أَرَادَ أَنْ يُهْلِكَ الْمَسِيحَ ابْنَ مَرْيَمَ وَأُمَّهُ وَمَنْ فِي الْأَرْضِ جَمِيعًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "5:17",
+          "rowId": "686",
+          "publisherFootnotes": {
+            "1": "もし彼らが主張するように、イーサー*がアッラー*であったとしたら、彼は自らとその母親、またその他、全てのものの運命を変えることが出来たであろう、ということ（アッ＝タバリー4：2793‐2794参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/5/17",
+          "text": "（使徒*よ、）言ってやるがいい。「ならば、誰がアッラー*に対して、僅かばかりでも（力を）有するというのか？もしアッラー*が、マルヤム*の子マスィーフ*とその母、そして地上にあるもの全てを滅ぼすことを欲されたならば[1]（、誰もどうすることも出来ない）。",
+          "range": [
+            61,
+            187
+          ],
+          "parentSHA256": "c49d8b315d4beb4a7227f8aee3349704dee8f417cc1892bb074fbef2c225e01f",
+          "selectedSHA256": "0366fd16ba64cda5d40f76ca85aa16db649ee522db19014f6c4cef2e9a204b88",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "『（使徒*よ、）言ってやるがいい。「ならば、誰がアッラー*に対して、僅かばかりでも（力を）有するというのか？もしアッラー*が、マルヤム*の子マスィーフ*とその母、そして地上にあるもの全てを滅ぼすことを欲されたならば[1]（、誰もどうすることも出来ない）。」』"
+    },
+    "S16-01": {
+      "verse": "35:16",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        144,
+        165
+      ],
+      "sourceArabic": "أنهلك وفينا الصالحون؟",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "reference": "アル＝ブハーリー 3346、ムスリム 2880",
+          "text": "私たちの中に正しい人がいても、私たちは滅びてしまうのですか。",
+          "paragraph": 2,
+          "sourceArabic": "أنهلك وفينا الصالحون؟",
+          "arabicRange": [
+            144,
+            165
+          ],
+          "note": "Zaynab bint Jahsh asks. Earlier Japanese Muslim Association text independently identifies the correct report. Specific permission for reproducing that edition’s Japanese text is unresolved in the existing project record; use the original project rendering directly from the Arabic. HadeethEnc Japanese v1.8.0 does not carry Arabic entry 3145. Clearly label the project rendering as meaning in Japanese.",
+          "url": "https://sunnah.com/bukhari:3346",
+          "comparatorURL": "https://www.muslim.or.jp/hadith/vol3-727.html",
+          "arabicSources": [
+            {
+              "reference": "bukhari 3346",
+              "url": "https://sunnah.com/bukhari:3346",
+              "arabicMatnSHA256": [
+                "845a5e856f869e964f46e62aba7329926a05db57876c81e88ff37a9143835645"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/34"
+            },
+            {
+              "reference": "muslim 2880",
+              "url": "https://sunnah.com/muslim:2880",
+              "arabicMatnSHA256": [
+                "47954004a0268076901689cd7c9e30f8a5cd07aa14601b495fb5765ce863c99a"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/35"
+            }
+          ]
+        }
+      ],
+      "display": "「私たちの中に正しい人がいても、私たちは滅びてしまうのですか。」"
+    },
+    "S16-02": {
+      "verse": "35:16",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        174,
+        192
+      ],
+      "sourceArabic": "نعم، إذا كثر الخبث",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "reference": "アル＝ブハーリー 3346、ムスリム 2880",
+          "text": "そうです。悪が広まれば。",
+          "paragraph": 2,
+          "sourceArabic": "نعم، إذا كثر الخبث",
+          "arabicRange": [
+            174,
+            192
+          ],
+          "note": "The Prophet answers. Earlier Japanese Muslim Association text independently identifies the correct report. Specific permission for reproducing that edition’s Japanese text is unresolved in the existing project record; use the original project rendering directly from the Arabic. HadeethEnc Japanese v1.8.0 does not carry Arabic entry 3145. Clearly label the project rendering as meaning in Japanese.",
+          "url": "https://sunnah.com/bukhari:3346",
+          "comparatorURL": "https://www.muslim.or.jp/hadith/vol3-727.html",
+          "arabicSources": [
+            {
+              "reference": "bukhari 3346",
+              "url": "https://sunnah.com/bukhari:3346",
+              "arabicMatnSHA256": [
+                "845a5e856f869e964f46e62aba7329926a05db57876c81e88ff37a9143835645"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/34"
+            },
+            {
+              "reference": "muslim 2880",
+              "url": "https://sunnah.com/muslim:2880",
+              "arabicMatnSHA256": [
+                "47954004a0268076901689cd7c9e30f8a5cd07aa14601b495fb5765ce863c99a"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/35"
+            }
+          ]
+        }
+      ],
+      "display": "「そうです。悪が広まれば。」"
+    },
+    "S16-03": {
+      "verse": "35:16",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        219,
+        263
+      ],
+      "sourceArabic": "لقد أذنب أيوب ذنبًا ما أذنبه أحد من العالمين",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "reference": "イブン・ヒッバーン 2898",
+          "text": "アイユーブは、きっとこの世の誰も犯したことのない罪を犯したのだ。",
+          "paragraph": 3,
+          "sourceArabic": "لقد أذنب أيوب ذنبًا ما أذنبه أحد من العالمين",
+          "arabicRange": [
+            219,
+            263
+          ],
+          "note": "Speech of one visitor to the other, within the account narrated from Anas. It is his erroneous inference from Ayyūb’s long ordeal. Present the attribution and his certainty without endorsing his judgment. Independently read exact Arabic wording in report 2898.",
+          "url": "https://sunnah.com/urn/6629740",
+          "checkedArabic": "لَقَدْ أَذْنَبَ أَيُّوبُ ذَنْبًا مَا أَذْنَبَهُ أَحَدٌ مِنَ الْعَالَمِينَ",
+          "arabicSources": []
+        }
+      ],
+      "display": "「アイユーブは、きっとこの世の誰も犯したことのない罪を犯したのだ。」"
+    },
+    "S16-04": {
+      "verse": "35:16",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        165,
+        207
+      ],
+      "sourceArabic": "يُخسف بأولهم وآخرهم، ثم يُبعثون على نياتهم",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "reference": "アル＝ブハーリー 2118",
+          "text": "先頭から最後尾まで皆が大地にのみ込まれ、それから、それぞれの意図に応じてよみがえらされる。",
+          "paragraph": 4,
+          "sourceArabic": "يُخسف بأولهم وآخرهم، ثم يُبعثون على نياتهم",
+          "arabicRange": [
+            165,
+            207
+          ],
+          "note": "ʿĀʾishah’s report of Bukhārī 2118, about the party and those accompanying them. Preserve first to last and their individual intentions. A different transmission with similar subject is insufficient for attributing these exact Japanese words to a publisher.",
+          "url": "https://sunnah.com/bukhari:2118",
+          "arabicSources": [
+            {
+              "reference": "bukhari 2118",
+              "url": "https://sunnah.com/bukhari:2118",
+              "arabicMatnSHA256": [
+                "5b7b3aba62b6a861043dfd8bf05e34b2174d1429dd1cb9bd755ca5082fd1d111"
+              ],
+              "sourceIndexSHA256": "8e693433500eb6b3b4fc7eb411599aec365bdda47256064d68a3fec5c6a2c7bb",
+              "jsonPointer": "/numberedReportParents/37"
+            }
+          ]
+        }
+      ],
+      "display": "「先頭から最後尾まで皆が大地にのみ込まれ、それから、それぞれの意図に応じてよみがえらされる。」"
+    },
+    "Q16-03": {
+      "verse": "35:16",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        318,
+        356
+      ],
+      "sourceArabic": "وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:18",
+          "rowId": "3678",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/18",
+          "text": "また、（罪の）重荷を背負う者は、他の（者が犯した罪の）重荷まで背負うことはない。",
+          "range": [
+            0,
+            40
+          ],
+          "parentSHA256": "7bcf182c91f87aab76e8af272363c324194ef65759d65efa1fe703c48c0c501b",
+          "selectedSHA256": "9d3256375b8c543753553eb33b332b1a098234ad1db85f43089efb6958c37302",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「また、（罪の）重荷を背負う者は、他の（者が犯した罪の）重荷まで背負うことはない。」"
+    },
+    "Q17-01": {
+      "verse": "35:17",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        43,
+        80
+      ],
+      "sourceArabic": "وَمَا ذَٰلِكَ عَلَى اللَّهِ بِعَزِيزٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:17",
+          "rowId": "3677",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/17",
+          "text": "そしてそれは、アッラー*にとって難しいことなどではない。",
+          "range": [
+            0,
+            28
+          ],
+          "parentSHA256": "e5b20541832f343c331a9427686cfa970999d5a792cbe3eaf3901494a9e6bc47",
+          "selectedSHA256": "e5b20541832f343c331a9427686cfa970999d5a792cbe3eaf3901494a9e6bc47",
+          "priorMatches": [
+            {
+              "source": "section-17-quote-selections.json",
+              "sourceSHA256": "f77c819add0ddad3b1e3068cd058979840a29700db6d91ee1b82c1dcf2d1616d",
+              "selector": "/Quran/0/text",
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そしてそれは、アッラー*にとって難しいことなどではない。」"
+    },
+    "Q17-02": {
+      "verse": "35:17",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        140,
+        202
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ يُمْسِكُ السَّمَاوَاتِ وَالْأَرْضَ أَنْ تَزُولَا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:41",
+          "rowId": "3701",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/41",
+          "text": "実にアッラー*は諸天と大地を、それらが崩れ落ちないよう、お支えになる。",
+          "range": [
+            0,
+            35
+          ],
+          "parentSHA256": "8f4f4457cc2badccfe49837c27d44950de21bfb3f8f686b8253b690f52f13bae",
+          "selectedSHA256": "0af03b1ce200ca451f002f3d443df73723fe03979ec97c0b29f7e39c94202cf0",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「実にアッラー*は諸天と大地を、それらが崩れ落ちないよう、お支えになる。」"
+    },
+    "Q17-03": {
+      "verse": "35:17",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        226,
+        257
+      ],
+      "sourceArabic": "إِنَّهُ كَانَ حَلِيمًا غَفُورًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:41",
+          "rowId": "3701",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/41",
+          "text": "本当に彼はもとより、寛大な*お方、赦し深いお方である。",
+          "range": [
+            77,
+            104
+          ],
+          "parentSHA256": "8f4f4457cc2badccfe49837c27d44950de21bfb3f8f686b8253b690f52f13bae",
+          "selectedSHA256": "b3d96a72c56d17ac8474beacf8482512fe555337caea34b971c75bc1b035cd36",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「本当に彼はもとより、寛大な*お方、赦し深いお方である。」"
+    }
+  },
+  "sourceNotes": [
+    "クルアーンの引用は、[サイード佐藤訳](https://quranenc.com/ja/browse/japanese_saeedsato/35)（QuranEnc、v1.0.13-csv.1）によります。96:6–7は[東京ジャーミイ出版会『クルアーン 日本語読解』](https://institute.tokyocamii.org/ja/2024/09/quran-japanese-comprehension/)（2022年初版、1083頁）によります。",
+    "就寝時、朝、礼拝の初め、食後の祈りは、サイード ブン アリー ブン ワハフ アル＝カハターニー著、サイード佐藤・ファーティマ佐藤訳、ムハンマド アリー アルモフセン監修[『ムスリムの砦』](https://d1.islamhouse.com/data/ja/ih_books/single/ja_Hisn_Almuslim.pdf)（2014年）から引用しました。",
+    "礼拝への呼びかけとその応答は[預言者のハディース百科事典](https://hadeethenc.com/ja/browse/hadith/65086)から引用しました。",
+    "ウマルと修道士の話は、イブン・カスィール編『ムスナド・アル＝ファールーク』2巻620頁の伝承です。天上の礼拝所の話とイブン・マージャ4019は、本文で内容を間接的に伝えています。",
+    "35:14 [1]　この具体的な情景の描写として、雌牛章1６６－1６７、ユーヌス*章2８－2９、マルヤム*章８2、物語章６３、蜘蛛章2５、砂丘章６なども参照。",
+    "5:116 [1]　「神」については、、雌牛章133の訳注を参照。",
+    "5:116 [2]　復活の日*の使徒*への質問については、アーヤ*109の訳注を参照。",
+    "35:16 [1]　この「新たな創造物」については、イブラーヒーム*章1９の訳注を参照。",
+    "5:17 [1]　もし彼らが主張するように、イーサー*がアッラー*であったとしたら、彼は自らとその母親、またその他、全てのものの運命を変えることが出来たであろう、ということ（アッ＝タバリー4：2793‐2794参照）。"
+  ],
+  "indirectHadith": [
+    {
+      "verse": "35:14",
+      "paragraph": 3,
+      "reference": "イブン・カスィール『ムスナド・アル＝ファールーク』2巻620頁"
+    },
+    {
+      "verse": "35:15",
+      "paragraph": 6,
+      "reference": "アル＝ブハーリー 3207、ムスリム 162"
+    },
+    {
+      "verse": "35:16",
+      "paragraph": 2,
+      "reference": "イブン・マージャ 4019"
+    }
+  ]
+}
