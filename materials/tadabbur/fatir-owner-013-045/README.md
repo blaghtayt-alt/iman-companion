@@ -21,6 +21,13 @@ The [Qur’an edition notes](EN-QURAN-SOURCE-NOTES.md) use the archived Rowwad p
 
 [French verse 13](FR-FINAL-013.md) passed two independent reviews covering the exact revised text. See the [review receipts](FR-REVIEW-013.json), [second review](FR-SECOND-REVIEW-013.json) and [quotation bindings](FR-QUOTE-BINDINGS-013.json).
 
-French verses 14–45 and the other 17 target languages are pending. The [quotation index](QUOTE-INDEX.json) and [translation references](TRANSLATION-REFERENCES.json) cover the full submitted Arabic and the 19 target languages.
+French verses 14–27 passed independent Arabic-to-French and French-only review.
+
+| Passage | Sources | Independent review |
+| --- | --- | --- |
+| [Verses 14–23](FR-FINAL-014-023.md) | [Quotations](FR-QUOTE-BINDINGS-014-023.json) | [Review](FR-REVIEW-014-023.json) |
+| [Verses 24–27](FR-FINAL-024-027.md) | [Quotations](FR-QUOTE-BINDINGS-024-027.json) | [Review](FR-REVIEW-024-027.json) |
+
+French verses 28–45 and the other 17 target languages are pending. The [quotation index](QUOTE-INDEX.json) and [translation references](TRANSLATION-REFERENCES.json) cover the full submitted Arabic and the 19 target languages.
 
 This material is staged on GitHub for later app integration.
