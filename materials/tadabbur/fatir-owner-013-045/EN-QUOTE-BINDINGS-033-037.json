@@ -4,8 +4,7 @@
   "priorReaderPath": "materials/tadabbur/en/extended/035.json",
   "priorReaderSHA256": "c3d89e40ec57da65776336ebbbbfe2333df46bff244d2629686edb799ffd83f0",
   "quranComparatorSHA256": "96a394ed81121ad62b43cfb96d4d06198b41986fd3b57795a2ac4bcb05ef12e5",
-  "draftSHA256": "57605b2d23b5622799017420e9192d79cc73c6a44f8ee76f7681071bc586f6ec",
-  "independentReview": "pending",
+  "independentReview": "see the closing review receipts for this exact target and scope",
   "selections": {
     "Q33-01": {
       "kind": "exact published verse wording",
@@ -449,7 +448,18 @@
           "exactPriorReaderParent": true,
           "text": "no weariness"
         }
-      ]
+      ],
+      "displayGrammarNote": "Displayed Arabic first clause and exact published English covering both coordinated clauses as context.",
+      "displayContextRange": {
+        "ayah": "35:35",
+        "offsets": [
+          77,
+          123
+        ],
+        "text": "wherein no weariness or fatigue will touch us.",
+        "selectionSHA256": "bb0babd9f1408a1f018072c124bc1c8c4f7fd95b20b60d1b03bb24cd8b88e4e7",
+        "parentSHA256": "f3122c71699c1c36e149f81775aaacac50f8e4b624cb4be1d22df62d3073ef43"
+      }
     },
     "Q35-08": {
       "kind": "exact published verse wording",
@@ -827,7 +837,7 @@
       "text": "the rich have taken away (all the) reward."
     },
     "S34-01": {
-      "kind": "exact prior English reader excerpt, underlying source variant verification pending",
+      "kind": "exact wording from the earlier project reader; rendering in meaning, not a verbatim external publisher match",
       "citation": "Ibn Hibban 974",
       "sourceAyah": 34,
       "parentSHA256": "591f86498505f572ed1008ac9ed3b751190716a134899fc51a9e9f0694caaf2e",
@@ -836,7 +846,11 @@
         2023,
         2137
       ],
-      "text": "O Allah, there is no ease except in that which You have made easy, and You make the difficulty, if You will, easy."
+      "text": "O Allah, there is no ease except in that which You have made easy, and You make the difficulty, if You will, easy.",
+      "translationVariantNote": {
+        "comparison": "The English wording comes from the earlier project reader and renders the supplication in meaning. In the cited Ibn Ḥibbān witness the word for “easy” precedes “if You will”; the submitted Arabic places it afterwards.",
+        "parallel": "https://sunnah.com/ibnhibban:974"
+      }
     },
     "S35-02": {
       "kind": "exact prior English reader excerpt, underlying source variant verification pending",
@@ -860,7 +874,11 @@
         656,
         743
       ],
-      "text": "The molar tooth of an unbeliever or the canine teeth of an unbeliever will be like Uhud"
+      "text": "The molar tooth of an unbeliever or the canine teeth of an unbeliever will be like Uhud",
+      "translationVariantNote": {
+        "comparison": "The published English says “canine teeth”. The Arabic ناب is singular (“canine tooth”). The published quotation is retained as printed.",
+        "parallel": "https://sunnah.com/muslim:2851"
+      }
     },
     "S37-02": {
       "kind": "exact prior English reader excerpt, underlying source variant verification pending",
@@ -901,26 +919,115 @@
     "S35-01": {
       "kind": "hypothetical wording contrasted in the commentary",
       "text": "“whoever emigrates for the cause of Allah and His Messenger” (the shorter hypothetical wording)"
-    }
-  },
-  "held": {
+    },
     "S33-01": {
-      "kind": "Exact English wording pending",
-      "arabic": "الأنصار شعار والناس دثار",
-      "citation": "[البخاري: ٤٣٣٠]",
-      "paragraph": 8
+      "candidate": "The Ansar are Shiar … and the people are Dithar",
+      "kind": "published excerpt with editorial ellipsis for the first parenthetical gloss; the second falls outside the ending selection",
+      "sourceOccurrence": "bukhari:4330",
+      "englishRange": [
+        1324,
+        1569
+      ],
+      "englishOriginal": "The Ansar are Shiar (i.e. those clothes which are in direct contact with the body and worn inside the other garments), and the people are Dithar (i.e. those clothes which are not in direct contact with the body and are worn over other garments).",
+      "englishSHA256": "0bc6969319f6df520a5fe8cbf1599cd6bef3ea8b4af3140da53ffd70ae09cf03",
+      "arabicSHA256": "0a90e318ba8f715954e0104ad5018de003458594dc21ce777be97351a82ad01e",
+      "arabicOwner": "الأنصار شعار والناس دثار",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/4345/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/4345/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Parenthetical glosses belong to the published English. Propose exact first part and continuation without explanatory gloss text to match owner’s shorter quoted scope and avoid repeating existing paragraph explanation.",
+      "before": "«الأنصار شعار والناس دثار» [S33-01, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "The Ansar are Shiar (i.e. those clothes which are in direct contact with the body and worn inside the other garments), and the people are Dithar (i.e. those clothes which are not in direct contact with the body and are worn over other garments)."
     },
     "S34-02": {
-      "kind": "Exact English wording pending",
-      "arabic": "إني حرمت الجنة على الكافرين",
-      "citation": null,
-      "paragraph": 9
+      "candidate": "I have forbidden Paradise for the disbelievers.",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "bukhari:3350",
+      "englishRange": [
+        492,
+        539
+      ],
+      "englishOriginal": "I have forbidden Paradise for the disbelievers.",
+      "englishSHA256": "bab873ee244761f49a0c830bb3ac57f645f7b50166c7a6167850587754dcbcd8",
+      "arabicSHA256": "bfb7ab06c8c95c0fd9648de2edfa5bae5e02c3ba1d2e5843e30f296d939bdaf8",
+      "arabicOwner": "إني حرمت الجنة على الكافرين",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/3361/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/3361/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Allah speaking in the prophetic report, as in owner text.",
+      "before": "«إني حرمت الجنة على الكافرين» [S34-02, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "I have forbidden Paradise for the disbelievers."
     },
     "S34-03": {
-      "kind": "Exact English wording pending",
-      "arabic": "لا والله يا رب، ما مر بي بؤس قط، ولا رأيت شدة قط",
-      "citation": "[مسلم: ٢٨٠٧]",
-      "paragraph": 10
+      "candidate": "By Allah, no, O my Lord, never did I face any hardship or experience any distress.",
+      "kind": "publication excerpt with logged translation typo correction from 0 to O and added sentence stop",
+      "sourceOccurrence": "muslim:7088",
+      "englishRange": [
+        721,
+        801
+      ],
+      "englishOriginal": "By Allah, no,0 my Lord, never did I face any hardship or experience any distress",
+      "englishSHA256": "4630d5506c36aa2dd786f4d471dc4897853a049c72b7f76f6479fd45ef94b3c3",
+      "arabicSHA256": "ca34314d16679d160c17786dd8aaa95b7e5390ecad49a8b2b5c86c0c0bbe2b6b",
+      "arabicOwner": "لا والله يا رب، ما مر بي بؤس قط، ولا رأيت شدة قط",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-muslim-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488.json.gz",
+        "rawSHA256": "2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488",
+        "edition": "eng-muslim",
+        "jsonPointer": "/hadiths/7087/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-muslim.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-muslim-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0.json.gz",
+        "rawSHA256": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+        "edition": "ara-muslim",
+        "jsonPointer": "/hadiths/7087/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim.json"
+      },
+      "note": "Provider 7088 equals canonical Muslim 2807 by exact Arabic. English archived text has a mistyped zero where the vocative O belongs. Propose explicitly logged typography-only normalization.",
+      "before": "«لا والله يا رب، ما مر بي بؤس قط، ولا رأيت شدة قط» [S34-03, English wording pending]",
+      "displayKind": "publication excerpt with logged translation typo correction from 0 to O and added sentence stop",
+      "displayText": "By Allah, no, [O] my Lord, never did I face any hardship or experience any distress."
     }
-  }
+  },
+  "held": {},
+  "previousSHA256": "57605b2d23b5622799017420e9192d79cc73c6a44f8ee76f7681071bc586f6ec",
+  "postCorrectionReviewInputSHA256": "221be1f0af63daa98cc3e8c488a2a01c4c8c3ad1a359c2a93a36d5461cd4ba87",
+  "finalTargetSHA256": "ba36d539dafd863b2894dde0901e44287a376fd879a183bb5d812cb4ac558cee"
 }

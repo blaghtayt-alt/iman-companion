@@ -4,8 +4,7 @@
   "priorReaderPath": "materials/tadabbur/en/extended/035.json",
   "priorReaderSHA256": "c3d89e40ec57da65776336ebbbbfe2333df46bff244d2629686edb799ffd83f0",
   "quranComparatorSHA256": "96a394ed81121ad62b43cfb96d4d06198b41986fd3b57795a2ac4bcb05ef12e5",
-  "draftSHA256": "e6e5413e864b11c76cad25eaf539eb0de130182953864f2e633a6f507784c46d",
-  "independentReview": "pending",
+  "independentReview": "see the closing review receipts for this exact target and scope",
   "selections": {
     "Q28-01": {
       "kind": "exact published verse wording",
@@ -39,7 +38,8 @@
           "exactPriorReaderParent": true,
           "text": "just as"
         }
-      ]
+      ],
+      "displayGrammarNote": "The Arabic word and pausing order are shown explicitly; the English is the corresponding publisher wording."
     },
     "Q28-03": {
       "kind": "exact published verse wording",
@@ -56,7 +56,8 @@
           "exactPriorReaderParent": true,
           "text": "just as"
         }
-      ]
+      ],
+      "displayGrammarNote": "The Arabic word and pausing order are shown explicitly; the English is the corresponding publisher wording."
     },
     "Q28-04": {
       "kind": "exact published verse wording",
@@ -90,7 +91,8 @@
           "exactPriorReaderParent": true,
           "text": "are of various colors"
         }
-      ]
+      ],
+      "displayGrammarNote": "The Arabic word and pausing order are shown explicitly; the English is the corresponding publisher wording."
     },
     "Q28-06": {
       "kind": "exact published verse wording",
@@ -107,7 +109,8 @@
           "exactPriorReaderParent": true,
           "text": "just as"
         }
-      ]
+      ],
+      "displayGrammarNote": "The Arabic word and pausing order are shown explicitly; the English is the corresponding publisher wording."
     },
     "Q28-07": {
       "kind": "exact published verse wording",
@@ -875,38 +878,161 @@
     "Q31-02": {
       "kind": "Arabic grammatical term, with the published English parent at Q31-01",
       "text": "huwa (هُوَ)"
-    }
-  },
-  "held": {
+    },
     "S29-02": {
-      "kind": "Exact English wording pending",
-      "arabic": "أنا صاحبك القرآن الذي أظمأتك في الهواجر، وأسهرت ليلك، إن كل تاجر من وراء تجارته، وإني اليوم من وراء كل تجارة",
-      "citation": "[أبو عبيد، فضائل القرآن، ص ٨٤–٨٥]",
-      "paragraph": 8
+      "candidate": "I am your companion, the Qur’an, who made you thirsty in the midday heat and kept you awake at night. Every trader stands behind his trade, and today I stand behind every trade.",
+      "kind": "source-matched rendering in meaning, based on prior reader",
+      "sourceOccurrence": "Abu Ubayd, Faḍāʾil al-Qurʾān, pp. 84–85",
+      "arabicOwner": "أنا صاحبك القرآن الذي أظمأتك في الهواجر، وأسهرت ليلك، إن كل تاجر من وراء تجارته، وإني اليوم من وراء كل تجارة",
+      "arabicComparatorUrl": "https://khzanah.com/books/12524/text/ar/2",
+      "note": "Reuses the earlier reader’s construal of the last clause. Abu Ubayd’s wording has the Qur’an speaking in the first person (وإني), while some parallels have the addressee (وإنك). Do not substitute the latter wording or add a grading to the author’s paragraph.",
+      "before": "«أنا صاحبك القرآن الذي أظمأتك في الهواجر، وأسهرت ليلك، إن كل تاجر من وراء تجارته، وإني اليوم من وراء كل تجارة» [S29-02, English wording pending]",
+      "displayKind": "source-matched rendering in meaning, based on prior reader",
+      "displayText": "I am your companion, the Qur’an, who made you thirsty in the midday heat and kept you awake at night. Every trader stands behind his trade, and today I stand behind every trade."
     },
     "S30-01": {
-      "kind": "Exact English wording pending",
-      "arabic": "أترضى أن يكون لك مثل مُلك مَلِك من ملوك الدنيا؟",
-      "citation": null,
-      "paragraph": 3
+      "candidate": "Would you be pleased if there be for you like the kingdom of a king amongst the kings of the world?",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "muslim:466",
+      "englishRange": [
+        506,
+        605
+      ],
+      "englishOriginal": "Would you be pleased if there be for you like the kingdom of a king amongst the kings of the world?",
+      "englishSHA256": "227eb7f51f8cd1ac86a5a157fcab05d92fe0f48f8af687a5b621831b89cce74c",
+      "arabicSHA256": "8be9a0297643742f90005304da36c653abff198f43dba5804e609ea29217189f",
+      "arabicOwner": "أترضى أن يكون لك مثل مُلك مَلِك من ملوك الدنيا؟",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-muslim-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488.json.gz",
+        "rawSHA256": "2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488",
+        "edition": "eng-muslim",
+        "jsonPointer": "/hadiths/465/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-muslim.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-muslim-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0.json.gz",
+        "rawSHA256": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+        "edition": "ara-muslim",
+        "jsonPointer": "/hadiths/465/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim.json"
+      },
+      "note": "Provider 466 is the continuous report cited as Muslim 189b in canonical numbering.",
+      "before": "«أترضى أن يكون لك مثل مُلك مَلِك من ملوك الدنيا؟» [S30-01, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "Would you be pleased if there be for you like the kingdom of a king amongst the kings of the world?"
     },
     "S30-02": {
-      "kind": "Exact English wording pending",
-      "arabic": "رضيت ربِّ",
-      "citation": null,
-      "paragraph": 3
+      "candidate": "I am pleased, my Lord.",
+      "kind": "publication excerpt with punctuation standardized",
+      "sourceOccurrence": "muslim:466",
+      "englishRange": [
+        620,
+        640
+      ],
+      "englishOriginal": "I am pleased my Lord",
+      "englishSHA256": "227eb7f51f8cd1ac86a5a157fcab05d92fe0f48f8af687a5b621831b89cce74c",
+      "arabicSHA256": "8be9a0297643742f90005304da36c653abff198f43dba5804e609ea29217189f",
+      "arabicOwner": "رضيت ربِّ",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-muslim-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488.json.gz",
+        "rawSHA256": "2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488",
+        "edition": "eng-muslim",
+        "jsonPointer": "/hadiths/465/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-muslim.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-muslim-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0.json.gz",
+        "rawSHA256": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+        "edition": "ara-muslim",
+        "jsonPointer": "/hadiths/465/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim.json"
+      },
+      "note": "First response only.",
+      "before": "«رضيت ربِّ» [S30-02, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "I am pleased my Lord"
     },
     "S30-03": {
-      "kind": "Exact English wording pending",
-      "arabic": "رضيت ربِّ",
-      "citation": null,
-      "paragraph": 3
+      "candidate": "I am well pleased, my Lord.",
+      "kind": "publication excerpt with punctuation standardized",
+      "sourceOccurrence": "muslim:466",
+      "englishRange": [
+        771,
+        798
+      ],
+      "englishOriginal": "I am well pleased. My Lord.",
+      "englishSHA256": "227eb7f51f8cd1ac86a5a157fcab05d92fe0f48f8af687a5b621831b89cce74c",
+      "arabicSHA256": "8be9a0297643742f90005304da36c653abff198f43dba5804e609ea29217189f",
+      "arabicOwner": "رضيت ربِّ",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-muslim-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488.json.gz",
+        "rawSHA256": "2ef51a2a1980fb91e395fbf1580cc9c9413297f54bb8cad271e1499417299488",
+        "edition": "eng-muslim",
+        "jsonPointer": "/hadiths/465/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-muslim.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-muslim-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0.json.gz",
+        "rawSHA256": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+        "edition": "ara-muslim",
+        "jsonPointer": "/hadiths/465/text",
+        "metadataName": "Sahih Muslim",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim.json"
+      },
+      "note": "Fifth response only. The awkward punctuation is in the archived translation; propose a disclosed punctuation-only regularization.",
+      "before": "«رضيت ربِّ» [S30-03, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "I am well pleased. My Lord."
     },
     "S30-05": {
-      "kind": "Exact English wording pending",
-      "arabic": "مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا",
-      "citation": "[الترمذي: ٢٩١٠]",
-      "paragraph": 4
+      "candidate": "[Whoever recites a letter] from Allah's Book, then he receives the reward from it, and the reward of ten the like of it",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "tirmidhi:2910",
+      "englishRange": [
+        110,
+        229
+      ],
+      "englishOriginal": "[Whoever recites a letter] from Allah's Book, then he receives the reward from it, and the reward of ten the like of it",
+      "englishSHA256": "340f89a7cec3d82eea63236baa5169f334ad3916617cf6f1bf06fafc5f9dfade",
+      "arabicSHA256": "cc76f01e3c0fc7d47abd51a910a8e84e137a5ca9d2fc84af69de5159ea6df363",
+      "arabicOwner": "مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-tirmidhi-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/f64f1a5e6f2614e164e3b10138412af322d3959011bf84d67f428f79b3858afb.json.gz",
+        "rawSHA256": "f64f1a5e6f2614e164e3b10138412af322d3959011bf84d67f428f79b3858afb",
+        "edition": "eng-tirmidhi",
+        "jsonPointer": "/hadiths/2939/text",
+        "metadataName": "Jami At Tirmidhi",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-tirmidhi.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-tirmidhi-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/408028cd56329ed78edbe3ad443beb96b58e16c3e5bd49f9bc7b0eac77c8820f.json.gz",
+        "rawSHA256": "408028cd56329ed78edbe3ad443beb96b58e16c3e5bd49f9bc7b0eac77c8820f",
+        "edition": "ara-tirmidhi",
+        "jsonPointer": "/hadiths/2939/text",
+        "metadataName": "Jami At Tirmidhi",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-tirmidhi.json"
+      },
+      "note": "Scope stops before Alif, Lām and Mīm example.",
+      "before": "«مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا» [S30-05, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "[Whoever recites a letter] from Allah's Book, then he receives the reward from it, and the reward of ten the like of it"
     }
-  }
+  },
+  "held": {},
+  "previousSHA256": "e6e5413e864b11c76cad25eaf539eb0de130182953864f2e633a6f507784c46d",
+  "postCorrectionReviewInputSHA256": "ac9c885637bfaea561f5fb94c29e174c716cdcc1cb8c522174104ad0cb734d99",
+  "finalTargetSHA256": "878963e3685d79b1481cebe3801a4e542ce47b43a9c962ff1eaa28a7e6996f81"
 }

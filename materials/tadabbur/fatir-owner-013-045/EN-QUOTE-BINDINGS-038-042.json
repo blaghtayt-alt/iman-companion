@@ -4,8 +4,7 @@
   "priorReaderPath": "materials/tadabbur/en/extended/035.json",
   "priorReaderSHA256": "c3d89e40ec57da65776336ebbbbfe2333df46bff244d2629686edb799ffd83f0",
   "quranComparatorSHA256": "96a394ed81121ad62b43cfb96d4d06198b41986fd3b57795a2ac4bcb05ef12e5",
-  "draftSHA256": "0742a6c8012b9238cd7eb52ac359b58f74d08b08953cf2f3d388fcc244f0ff91",
-  "independentReview": "pending",
+  "independentReview": "see the closing review receipts for this exact target and scope",
   "selections": {
     "Q38-01": {
       "kind": "exact published verse wording",
@@ -818,7 +817,11 @@
         1907,
         1970
       ],
-      "text": "if he comes one span nearer to Me, I go one cubit nearer to him"
+      "text": "if he comes one span nearer to Me, I go one cubit nearer to him",
+      "translationVariantNote": {
+        "comparison": "Al-Bukhārī’s cited version gives “if he draws near to Me by a span”. The submitted Arabic gives “whoever draws near to Me by a span”. The published conditional wording is retained.",
+        "parallel": "https://sunnah.com/bukhari:7405"
+      }
     },
     "S42-03": {
       "kind": "exact prior English reader excerpt, underlying source variant verification pending",
@@ -830,15 +833,50 @@
         558,
         669
       ],
-      "text": "to contend with the scholars, or to use it to argue with the fools, and to have people's faces turn towards him"
+      "text": "to contend with the scholars, or to use it to argue with the fools, and to have people's faces turn towards him",
+      "translationVariantNote": {
+        "comparison": "The published English uses “and” to introduce the last item. The Arabic uses أو (“or”). The published quotation is retained as printed.",
+        "parallel": "https://sunnah.com/tirmidhi:2654"
+      }
+    },
+    "S42-01": {
+      "candidate": "Allah has created the sheep and He has sent the water for it from the sky, and He has grown the grass for it from the earth; yet you slaughter it in other than the Name of Allah.",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "bukhari:3826",
+      "englishRange": [
+        553,
+        731
+      ],
+      "englishOriginal": "Allah has created the sheep and He has sent the water for it from the sky, and He has grown the grass for it from the earth; yet you slaughter it in other than the Name of Allah.",
+      "englishSHA256": "971a48bcbcf0f34e951c11f3eb5ad636b71aa7511c68a2f2647066041c88092c",
+      "arabicSHA256": "b0e27aa49603be217ebc8a6fb5107d9fbed42e21607d48b7f85118a84a40ee09",
+      "arabicOwner": "الشاة خلقها الله، وأنزل لها من السماء الماء، وأنبت لها من الأرض، ثم تذبحونها على غير اسم الله",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/3840/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/3840/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Zayd speaking, not the Prophet.",
+      "before": "«الشاة خلقها الله، وأنزل لها من السماء الماء، وأنبت لها من الأرض، ثم تذبحونها على غير اسم الله» [S42-01, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "Allah has created the sheep and He has sent the water for it from the sky, and He has grown the grass for it from the earth; yet you slaughter it in other than the Name of Allah."
     }
   },
-  "held": {
-    "S42-01": {
-      "kind": "Exact English wording pending",
-      "arabic": "الشاة خلقها الله، وأنزل لها من السماء الماء، وأنبت لها من الأرض، ثم تذبحونها على غير اسم الله",
-      "citation": "[البخاري: ٣٨٢٦]",
-      "paragraph": 2
-    }
-  }
+  "held": {},
+  "previousSHA256": "0742a6c8012b9238cd7eb52ac359b58f74d08b08953cf2f3d388fcc244f0ff91",
+  "postCorrectionReviewInputSHA256": "50ade85f44dc9b6dca55556db7739e40550a6daea28030062c36bca1669fc3de",
+  "finalTargetSHA256": "9dcf1f1c58a8b245ed33b43eb4663c666beab35ae28438212981455cb2c12148"
 }

@@ -4,8 +4,7 @@
   "priorReaderPath": "materials/tadabbur/en/extended/035.json",
   "priorReaderSHA256": "c3d89e40ec57da65776336ebbbbfe2333df46bff244d2629686edb799ffd83f0",
   "quranComparatorSHA256": "96a394ed81121ad62b43cfb96d4d06198b41986fd3b57795a2ac4bcb05ef12e5",
-  "draftSHA256": "ca787c7a39dd6b47c3ec2b79fa8d44b6716a2be4317cfe9f1a74a03872599830",
-  "independentReview": "pending",
+  "independentReview": "see the closing review receipts for this exact target and scope",
   "selections": {
     "Q43-01": {
       "kind": "exact published verse wording",
@@ -714,31 +713,132 @@
         1709,
         1762
       ],
-      "text": "By My might and majesty, I will help you in due time."
+      "text": "By My might and majesty, I will help you in due time.",
+      "displayText": "By My might and majesty, I will surely help you, even if some time passes.",
+      "displayKind": "project translation in meaning of owner’s exact version",
+      "sourceUrl": "https://dorar.net/h/xGs2QoEh/osoul"
     },
     "S43-02": {
       "kind": "transliteration of an Arabic verb explained in the commentary",
       "text": "yaḥīqu (يحيق)"
-    }
-  },
-  "held": {
+    },
     "S43-01": {
-      "kind": "Exact English wording pending",
-      "arabic": "لم يأت رجل قط بمثل ما جئت به إلا عودي",
-      "citation": "[البخاري: ٣]",
-      "paragraph": 2
+      "candidate": "Anyone (man) who came with something similar to what you have brought was treated with hostility",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "bukhari:3",
+      "englishRange": [
+        2688,
+        2784
+      ],
+      "englishOriginal": "Anyone (man) who came with something similar to what you have brought was treated with hostility",
+      "englishSHA256": "a11d1645b7838c4b6a14030f7ca0005101ddb2d61e0f567e0a1848f11d44779e",
+      "arabicSHA256": "b20de2142c81ea0ec3984cd0ad768f64ec6e6bc9798127b1ca4d841fc6120c4d",
+      "arabicOwner": "لم يأت رجل قط بمثل ما جئت به إلا عودي",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/2/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/2/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Waraqah speaking; stops before his promise of support.",
+      "before": "«لم يأت رجل قط بمثل ما جئت به إلا عودي» [S43-01, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "Anyone (man) who came with something similar to what you have brought was treated with hostility"
     },
     "S43-03": {
-      "kind": "Exact English wording pending",
-      "arabic": "إنك مأمورة وأنا مأمور، اللهم احبسها علينا",
-      "citation": null,
-      "paragraph": 7
+      "candidate": "You are under Allah's Order and I am under Allah's Order. O Allah! Stop it (i.e. the sun) from setting.",
+      "kind": "publication excerpt with added stop for speaker’s transition from addressing the sun to supplication",
+      "sourceOccurrence": "bukhari:3124",
+      "englishRange": [
+        578,
+        680
+      ],
+      "englishOriginal": "You are under Allah's Order and I am under Allah's Order O Allah! Stop it (i.e. the sun) from setting.",
+      "englishSHA256": "731dfa4cd248517b41c7993446d1d54a1bc3f1bed572c7eefe0348679887b025",
+      "arabicSHA256": "73bc0c3885a971cb8b7b6c3e6b6148d20e3ac2b93128307f11e62d15773d1bc6",
+      "arabicOwner": "إنك مأمورة وأنا مأمور، اللهم احبسها علينا",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/3135/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/3135/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Missing stop after the first speech in the English archive; separate clauses for speech to the sun and supplication to Allah.",
+      "before": "«إنك مأمورة وأنا مأمور، اللهم احبسها علينا» [S43-03, English wording pending]",
+      "displayKind": "two exact archive quotations, with speaker transition supplied by commentary",
+      "displayText": [
+        "You are under Allah's Order and I am under Allah's Order",
+        "O Allah! Stop it (i.e. the sun) from setting."
+      ]
     },
     "S43-10": {
-      "kind": "Exact English wording pending",
-      "arabic": "إن الناس إذا رأوا الظالم فلم يأخذوا على يديه أوشك أن يعمهم الله بعقاب منه",
-      "citation": "[أبو داود: ٤٣٣٨]",
-      "paragraph": 19
+      "candidate": "When the people see a wrongdoer and do not prevent him, Allah will soon punish them all.",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "abudawud:4338",
+      "englishRange": [
+        238,
+        326
+      ],
+      "englishOriginal": "When the people see a wrongdoer and do not prevent him, Allah will soon punish them all.",
+      "englishSHA256": "07d42a0e4bfff1362270c7978a08afbb083021e98e213a7b02a07fa2b4c3c55b",
+      "arabicSHA256": "fe8f5422df2a2e248610eba1b3326046a0b8d2240fa5cbf508ee394388927b8d",
+      "arabicOwner": "إن الناس إذا رأوا الظالم فلم يأخذوا على يديه أوشك أن يعمهم الله بعقاب منه",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-abudawud-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/f6bcf73ad96d2f28296232e201e12963e7b3dd5325572fb88365edbbfb0ecd40.json.gz",
+        "rawSHA256": "f6bcf73ad96d2f28296232e201e12963e7b3dd5325572fb88365edbbfb0ecd40",
+        "edition": "eng-abudawud",
+        "jsonPointer": "/hadiths/4337/text",
+        "metadataName": "Sunan Abu Dawud",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-abudawud.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-abudawud-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/216139c5f40a8147e700d62ffa3b5b2fe45d0e034f86941a193c598c10056189.json.gz",
+        "rawSHA256": "216139c5f40a8147e700d62ffa3b5b2fe45d0e034f86941a193c598c10056189",
+        "edition": "ara-abudawud",
+        "jsonPointer": "/hadiths/4337/text",
+        "metadataName": "Sunan Abu Dawud",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-abudawud.json"
+      },
+      "note": "Khalid’s version only, separate from ʿAmr ibn ʿAwn’s related version.",
+      "before": "«إن الناس إذا رأوا الظالم فلم يأخذوا على يديه أوشك أن يعمهم الله بعقاب منه» [S43-10, English wording pending]",
+      "variantNote": "The owner’s ending منه is absent from the archived Abu Dawud 4338 Khalid version, but present together with the rest of the owner’s wording in the Tirmidhi 2168 parallel. Translation follows the supplied wording.",
+      "exactParallelUrl": "https://sunnah.com/tirmidhi:2168",
+      "displayKind": "source-matched rendering in meaning",
+      "displayText": "When people see a wrongdoer and do nothing to restrain him, Allah may soon send a punishment from Him that encompasses them all."
     }
+  },
+  "held": {},
+  "previousSHA256": "ca787c7a39dd6b47c3ec2b79fa8d44b6716a2be4317cfe9f1a74a03872599830",
+  "postCorrectionReviewInputSHA256": "4d5deaef7eef2a7ec7073f66269acf54fc7ea623378bfd5d6694e8e0a07e86ee",
+  "finalTargetSHA256": "747c608bf2dedc33e29e1d74ac6381d44b11a4861d7cba83698ff666f49b17a3",
+  "displayEscaping": {
+    "S43-06": "Markdown represents the two literal grave accents by &#96; so the displayed quotation matches the older translation, without an inline code span.",
+    "S43-08": "Markdown represents the literal grave accent with &#96;; displayed quotation and source selection retain the original mark."
   }
 }

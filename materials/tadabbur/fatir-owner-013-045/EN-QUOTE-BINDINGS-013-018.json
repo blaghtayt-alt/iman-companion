@@ -4,8 +4,7 @@
   "priorReaderPath": "materials/tadabbur/en/extended/035.json",
   "priorReaderSHA256": "c3d89e40ec57da65776336ebbbbfe2333df46bff244d2629686edb799ffd83f0",
   "quranComparatorSHA256": "96a394ed81121ad62b43cfb96d4d06198b41986fd3b57795a2ac4bcb05ef12e5",
-  "draftSHA256": "a491d36b6fae02a1e82aa3fb66420645fcd6a080a25ca3af96a699937c5ebc2f",
-  "independentReview": "pending",
+  "independentReview": "see the closing review receipts for this exact target and scope",
   "selections": {
     "Q13-01": {
       "kind": "exact published verse wording",
@@ -287,21 +286,8 @@
       ]
     },
     "Q15-03": {
-      "kind": "exact published verse wording",
-      "selections": [
-        {
-          "ayah": "35:15",
-          "edition": "english_rwwad",
-          "offsets": [
-            16,
-            35
-          ],
-          "parentSHA256": "8fac81360b8a957a45ead7409c62d7859ad98f369c7fd60072bc62072e35b223",
-          "selectionSHA256": "1aed26bc1df50a9038a7f79ba8560f6777aa126cfab3348bcb96703ee77176d9",
-          "exactPriorReaderParent": true,
-          "text": "you who are in need"
-        }
-      ]
+      "kind": "Arabic grammatical term and explanatory gloss, adjacent to exact published Q15-02",
+      "text": "الْفُقَرَاءُ (al-fuqarāʾ, “those in need”)"
     },
     "Q15-04": {
       "kind": "exact published verse wording",
@@ -786,34 +772,132 @@
       "text": "“you are in need of Allah” (the hypothetical wording without the Arabic definite article)"
     },
     "S15-05": {
-      "kind": "explanatory gloss of authorial contrast or reference to the call to prayer",
-      "text": "the summons to prayer and to success"
-    }
-  },
-  "held": {
+      "kind": "two source-matched calls to prayer, English wording checked against Muslim 385",
+      "text": [
+        "Come to prayer",
+        "Come to salvation"
+      ],
+      "sourceUrl": "https://sunnah.com/muslim:385"
+    },
     "S13-01": {
-      "kind": "Exact English wording pending",
-      "arabic": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
-      "citation": "[البخاري: ٢٨٠٤]",
-      "paragraph": 2
+      "candidate": "So the Apostles are tested in this way but the ultimate victory is always theirs",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "bukhari:2804",
+      "englishRange": [
+        230,
+        310
+      ],
+      "englishOriginal": "So the Apostles are tested in this way but the ultimate victory is always theirs",
+      "englishSHA256": "2d65ad9f966b6b707f593e980640681f299f29c20da84836cc97b15aba8f0b07",
+      "arabicSHA256": "76490f46a7f1ea6c98979a6efbec998bdac65ebdba5bc31a729a4610565e4c7c",
+      "arabicOwner": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/2815/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/2815/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Heraclius speaking in Abu Sufyan’s report. Not attributed to the Prophet.",
+      "before": "«فكذلك الرسل تُبتلى ثم تكون لهم العاقبة» [S13-01, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "So the Apostles are tested in this way but the ultimate victory is always theirs"
     },
     "S13-02": {
-      "kind": "Exact English wording pending",
-      "arabic": "فأنا اللبنة، وأنا خاتم النبيين",
-      "citation": "[البخاري: ٣٥٣٥، مسلم: ٢٢٨٦]",
-      "paragraph": 4
+      "candidate": "So I am that brick, and I am the last of the Prophets",
+      "kind": "exact archive excerpt",
+      "sourceOccurrence": "bukhari:3535",
+      "englishRange": [
+        324,
+        377
+      ],
+      "englishOriginal": "So I am that brick, and I am the last of the Prophets",
+      "englishSHA256": "48afed2014d200e64b9e1eb1e9a9a47c6cb1aba6473f1ac07a5f1a0e6fc11bb9",
+      "arabicSHA256": "a96732037e2f1730c8d516e8f8dbf88dd131065a461bce16c18da2a8d97978ab",
+      "arabicOwner": "فأنا اللبنة، وأنا خاتم النبيين",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/3546/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/3546/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "Use the Bukhari wording; Muslim stays a parallel reference in the surrounding citation.",
+      "before": "«فأنا اللبنة، وأنا خاتم النبيين» [S13-02, English wording pending]",
+      "displayKind": "exact archive excerpt",
+      "displayText": "So I am that brick, and I am the last of the Prophets"
     },
     "S16-03": {
-      "kind": "Exact English wording pending",
-      "arabic": "لقد أذنب أيوب ذنبًا ما أذنبه أحد من العالمين",
-      "citation": "[ابن حبان: ٢٨٩٨]",
-      "paragraph": 3
+      "candidate": "Job has committed a sin that no one else in the world has committed.",
+      "kind": "source-matched rendering in meaning, based on prior reader",
+      "sourceOccurrence": "Ibn Hibban 2898",
+      "arabicOwner": "لقد أذنب أيوب ذنبًا ما أذنبه أحد من العالمين",
+      "arabicComparatorUrl": "https://sunnah.com/urn/6629740",
+      "note": "Words of one of Job’s visitors, not the voice of Job or a divine judgment. The earlier English reader already paraphrases this exact claim.",
+      "before": "«لقد أذنب أيوب ذنبًا ما أذنبه أحد من العالمين» [S16-03, English wording pending]",
+      "displayKind": "source-matched rendering in meaning, based on prior reader",
+      "displayText": "Job has committed a sin that no one else in the world has committed."
     },
     "S16-04": {
-      "kind": "Exact English wording pending",
-      "arabic": "يُخسف بأولهم وآخرهم، ثم يُبعثون على نياتهم",
-      "citation": "[البخاري: ٢١١٨]",
-      "paragraph": 4
+      "candidate": "They will be swallowed up, from the first to the last, then resurrected according to their intentions.",
+      "kind": "source-matched rendering in meaning",
+      "sourceOccurrence": "bukhari:2118",
+      "englishRange": [
+        396,
+        495
+      ],
+      "englishOriginal": "all of those people will sink but they will be resurrected and judged according to their intentions",
+      "englishSHA256": "fd75495cba330304c9e7de616a194f7d19d26f5ae944690baa538df9fc118cad",
+      "arabicSHA256": "fee1be68335fe10d6a8ef039ccfb1c24e166eb23e8810c5624331c30dd5189d1",
+      "arabicOwner": "يُخسف بأولهم وآخرهم، ثم يُبعثون على نياتهم",
+      "archiveEnglish": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-en/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988.json.gz",
+        "rawSHA256": "b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988",
+        "edition": "eng-bukhari",
+        "jsonPointer": "/hadiths/2125/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.json"
+      },
+      "archiveArabic": {
+        "manifest": "materials/fawaz-bukhari-df57907be352-ar/manifest.json",
+        "rawPath": "imports/web-fawaz-20261112/raw/e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562.json.gz",
+        "rawSHA256": "e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562",
+        "edition": "ara-bukhari",
+        "jsonPointer": "/hadiths/2125/text",
+        "metadataName": "Sahih al Bukhari",
+        "publishedEditionUrl": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.json"
+      },
+      "note": "The published English renders “first to last” as “all of those people” and makes the judgment implied by resurrection according to intention explicit. Propose a source-matched rendering in meaning to retain just the author’s cited Arabic scope.",
+      "before": "«يُخسف بأولهم وآخرهم، ثم يُبعثون على نياتهم» [S16-04, English wording pending]",
+      "displayKind": "source-matched rendering in meaning",
+      "displayText": "They will be swallowed up, from the first to the last, then resurrected according to their intentions."
     }
-  }
+  },
+  "held": {},
+  "previousSHA256": "a491d36b6fae02a1e82aa3fb66420645fcd6a080a25ca3af96a699937c5ebc2f",
+  "postCorrectionReviewInputSHA256": "3538e48f69c16f833cb496066b4847b48643313256519ee16cf2537f408e5122",
+  "finalTargetSHA256": "6cec0ef851291d2bf9db9c223c57e1fc4df6e6358a236407e7c345944e0afd73"
 }
