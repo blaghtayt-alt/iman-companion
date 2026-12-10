@@ -165,3 +165,8 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Uzbek · Sabaʾ 34:1
 
 - [34:1 final reader](UZ-FINAL-001.md) · [quotation bindings](UZ-QUOTE-BINDINGS-001.json) · [independent review](UZ-REVIEW-001.json)
+
+## Urdu · Sabaʾ 34:2–3
+
+- [34:2 final reader](UR-FINAL-002.md) · [quotation bindings](UR-QUOTE-BINDINGS-002.json) · [independent review](UR-REVIEW-002.json)
+- [34:3 final reader](UR-FINAL-003.md) · [quotation bindings](UR-QUOTE-BINDINGS-003.json) · [independent review](UR-REVIEW-003.json)
