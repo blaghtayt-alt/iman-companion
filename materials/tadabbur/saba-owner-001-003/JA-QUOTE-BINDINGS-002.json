@@ -1,0 +1,485 @@
+{
+  "scope": "Japanese Sabaʾ 34:2",
+  "readerSHA256": "c4134cd4a421bbfe28630dba3be8edfed9eee83ed97d841f47b294fc1a03aade",
+  "ownerSHA256": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+  "editions": {
+    "japanese_saeedsato": {
+      "edition": "japanese_saeedsato",
+      "translator": "Japanese Translation - Saeed Sato",
+      "archiveURL": "https://quranenc.com/downloads/csv/japanese_saeedsato_v1.0.13-csv.1.csv",
+      "archiveSHA256": "84dff07649273d3316ea802f7da83f4e29be749267f91e2c0c909e16261804e2",
+      "version": "1.0.13",
+      "publisher": "QuranEnc",
+      "sourceHeader": "Translation Info:\r\n#---------------------------\r\n# Translation of the meanings of the Noble Qur'an\r\n# Language: Japanese\r\n# Translation ID: japanese_saeedsato\r\n# Source: https://quranenc.com\r\n# URL: https://quranenc.com/en/browse/japanese_saeedsato\r\n# Last update: 2026-06-24 16:33:37 (v1.0.13-csv.1)\r\n# Check for updates: https://quranenc.com/check/japanese_saeedsato/v1.0.13-csv.1\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------"
+    },
+    "tokyo_camii": {
+      "edition": "Tokyo Camii Japanese translation",
+      "publisher": "東京ジャーミイ",
+      "sourcePDFSHA256": "1dd1a214e9be856f1e1650701bad6455fd8bac82586d82d45c488c39391d7c08",
+      "projectPermissionWitnessSHA256": "968b0dd5b3b20b1c2c9ab99e3ce844674a0a571d8ded4dfd74cc4cf85d5c5d72",
+      "scope": "Tokyo olderUNKNOWNreuseflag superseded byhumanconfirmedprojecttextandnotespermissionviaRoot,notblanketpermissionforotherbooks."
+    }
+  },
+  "occurrences": {
+    "Q2.1": {
+      "verse": "34:2",
+      "arabicParagraph": 1,
+      "sourceArabic": "يَعْلَمُ مَا يَلِجُ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا",
+      "arabicCodepointRange": [
+        111,
+        220
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "34:2",
+          "rowID": "3608",
+          "text": "かれは大地の中に入り込むものも、そこから出てくるものも、天から落ちてくるものも、そこへ昇っていくもの[1]も、（全て）ご存知である。",
+          "range": [
+            0,
+            66
+          ],
+          "parentSHA256": "33e458382cafd431ae6e19be514d7a160c1966c1ce109595ea7d501b12608d0e",
+          "sha256": "985cd0cf0be9d660d3bf2d647eb6ab95c474f65038c17ad9051a67bd1c4b26de",
+          "priorReaderVerbatimOffsets": [
+            3789
+          ],
+          "quoteScopedPublisherNote": "[1]　「大地の中に入り込むもの」とは、水などを、「そこから出てくるもの」とは、植物、鉱物、水などを、「天から落ちてくるもの」とは雨、天使*、啓示などを、「そこへ昇っていくもの」とは、天使*、人間の行いなどを指す、とされる（ムヤッサル４2８頁参照） 。",
+          "sourceWitness": {},
+          "scopedNotes": {
+            "1": "[1]　「大地の中に入り込むもの」とは、水などを、「そこから出てくるもの」とは、植物、鉱物、水などを、「天から落ちてくるもの」とは雨、天使*、啓示などを、「そこへ昇っていくもの」とは、天使*、人間の行いなどを指す、とされる（ムヤッサル４2８頁参照） 。"
+          },
+          "kind": "published-quran",
+          "publisherFootnotes": {
+            "1": "[1]　「大地の中に入り込むもの」とは、水などを、「そこから出てくるもの」とは、植物、鉱物、水などを、「天から落ちてくるもの」とは雨、天使*、啓示などを、「そこへ昇っていくもの」とは、天使*、人間の行いなどを指す、とされる（ムヤッサル４2８頁参照） 。"
+          },
+          "translator": "サイード佐藤"
+        }
+      ]
+    },
+    "Q2.2": {
+      "verse": "34:2",
+      "arabicParagraph": 1,
+      "sourceArabic": "مَا",
+      "arabicCodepointRange": [
+        278,
+        281
+      ],
+      "selections": [
+        {
+          "kind": "arabic-language-example",
+          "text": "مَا",
+          "reference": "34:2"
+        }
+      ]
+    },
+    "Q2.3": {
+      "verse": "34:2",
+      "arabicParagraph": 3,
+      "sourceArabic": "لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ",
+      "arabicCodepointRange": [
+        225,
+        300
+      ],
+      "selections": [
+        {
+          "edition": "tokyo_camii",
+          "reference": "34:3",
+          "rowID": "34:3",
+          "text": "諸天にあるもの、大地にあるもの、塵ひと粒の重さであってさえ、かの御方から逃れられるものはない。",
+          "range": [
+            82,
+            129
+          ],
+          "parentSHA256": "1d73291bfd337d491e0076217b60ced559f8f569ec33d80862a8a09e041625ee",
+          "sha256": "b9a7e0e8870ac0fe7570c0a543a151ad89ae0dba8abbd00440fa8a316a4bbd57",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "sourceWitness": {
+            "physicalPDFPage": 372,
+            "printedPages": [
+              729,
+              730
+            ],
+            "pageStreamExactRangesInLogicalOrder": [
+              [
+                1187,
+                1235
+              ],
+              [
+                280,
+                397
+              ]
+            ],
+            "endnoteNumber": 1,
+            "notePhysicalPage": 375,
+            "printedNotePage": 736,
+            "noteRange": [
+              804,
+              1097
+            ]
+          },
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "publisherFootnotes": {},
+          "translator": "東京ジャーミイ"
+        }
+      ]
+    },
+    "Q2.4": {
+      "verse": "34:2",
+      "arabicParagraph": 4,
+      "sourceArabic": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي",
+      "arabicCodepointRange": [
+        224,
+        308
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "20:25",
+          "rowID": "2373",
+          "text": "我が主*よ、私の胸を広げ[1]、",
+          "range": [
+            9,
+            25
+          ],
+          "parentSHA256": "fcf7a6591f11873bb72094272de1a447ebc1be2b9100ead1e39b6311f24d77f9",
+          "sha256": "552cbd3828add6f809bc2fd78b2cf50bd59e62d3f8b6c2a2164cb30203b8a552",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "[1]　「胸を広げる」という訳をあてた原語は、字義的には「胸の柔らかい表面を切り開く」といった意味。それが転じて実際には、「何かを実行するにあたって、無邪気さや迷いの気持ちを取り除くこと」のたとえに用いられる（イブン・アーシュール1６：21０参照）。ムーサー*は、強大な権力と軍勢を有するフィルアウン*に立ち向かうことになり、非常な恐怖を感じていた（アル＝バガウィー３：2６０参照）し、預言者*となる前に誤って人を殺してしまったことの心配もあった（物語章３３参照）。",
+          "sourceWitness": {},
+          "scopedNotes": {
+            "1": "[1]　「胸を広げる」という訳をあてた原語は、字義的には「胸の柔らかい表面を切り開く」といった意味。それが転じて実際には、「何かを実行するにあたって、無邪気さや迷いの気持ちを取り除くこと」のたとえに用いられる（イブン・アーシュール1６：21０参照）。ムーサー*は、強大な権力と軍勢を有するフィルアウン*に立ち向かうことになり、非常な恐怖を感じていた（アル＝バガウィー３：2６０参照）し、預言者*となる前に誤って人を殺してしまったことの心配もあった（物語章３３参照）。"
+          },
+          "kind": "published-quran",
+          "publisherFootnotes": {
+            "1": "[1]　「胸を広げる」という訳をあてた原語は、字義的には「胸の柔らかい表面を切り開く」といった意味。それが転じて実際には、「何かを実行するにあたって、無邪気さや迷いの気持ちを取り除くこと」のたとえに用いられる（イブン・アーシュール1６：21０参照）。ムーサー*は、強大な権力と軍勢を有するフィルアウン*に立ち向かうことになり、非常な恐怖を感じていた（アル＝バガウィー３：2６０参照）し、預言者*となる前に誤って人を殺してしまったことの心配もあった（物語章３３参照）。"
+          },
+          "translator": "サイード佐藤"
+        },
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "20:26",
+          "rowID": "2374",
+          "text": "我が任務を、私のために容易にし、",
+          "range": [
+            0,
+            16
+          ],
+          "parentSHA256": "6cd5aa08b3ad4bc18bc33704830e00aa4461e3bc06316d7f8fed32da0355b959",
+          "sha256": "6cd5aa08b3ad4bc18bc33704830e00aa4461e3bc06316d7f8fed32da0355b959",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "sourceWitness": {},
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "publisherFootnotes": {},
+          "translator": "サイード佐藤"
+        },
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "20:27",
+          "rowID": "2375",
+          "text": "私の舌のもつれ[1]を解いて下さい。",
+          "range": [
+            0,
+            18
+          ],
+          "parentSHA256": "82ef2b36e283328637f1be32a13eefe01756b20b17805e98c46584bb775eae76",
+          "sha256": "82ef2b36e283328637f1be32a13eefe01756b20b17805e98c46584bb775eae76",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "[1]　ムーサー*には、舌足らずな所、あるいは口下手（くちべた）な所があったとされる（イブン・カスィール５：2８2参照）。詩人たち章1３、物語章３４も参照。",
+          "sourceWitness": {},
+          "scopedNotes": {
+            "1": "[1]　ムーサー*には、舌足らずな所、あるいは口下手（くちべた）な所があったとされる（イブン・カスィール５：2８2参照）。詩人たち章1３、物語章３４も参照。"
+          },
+          "kind": "published-quran",
+          "publisherFootnotes": {
+            "1": "[1]　ムーサー*には、舌足らずな所、あるいは口下手（くちべた）な所があったとされる（イブン・カスィール５：2８2参照）。詩人たち章1３、物語章３４も参照。"
+          },
+          "translator": "サイード佐藤"
+        }
+      ]
+    },
+    "Q2.5": {
+      "verse": "34:2",
+      "arabicParagraph": 4,
+      "sourceArabic": "رَبَّنَا إِنَّنَا نَخَافُ أَنْ يَفْرُطَ عَلَيْنَا أَوْ أَنْ يَطْغَىٰ",
+      "arabicCodepointRange": [
+        390,
+        458
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "20:45",
+          "rowID": "2393",
+          "text": "我らが主*よ、本当に私たちは、彼が私たちに対して早まったこと[1]をしたり、あるいは（真理に対して）高慢になったりすることを怖れます",
+          "range": [
+            13,
+            79
+          ],
+          "parentSHA256": "ec9adfe06b8c4ebfcf2f49324e06141f51ec9152075cfa176328ce11693389d8",
+          "sha256": "093ccbd4afd8973893ee3bd6144c6a4410e1663c6669b792ceb82b9aa365ede7",
+          "priorReaderVerbatimOffsets": [
+            4653
+          ],
+          "quoteScopedPublisherNote": "[1]　つまり、彼らを罰すること（ムヤッサル３1４頁参照）。",
+          "sourceWitness": {},
+          "scopedNotes": {
+            "1": "[1]　つまり、彼らを罰すること（ムヤッサル３1４頁参照）。"
+          },
+          "kind": "published-quran",
+          "publisherFootnotes": {
+            "1": "[1]　つまり、彼らを罰すること（ムヤッサル３1４頁参照）。"
+          },
+          "translator": "サイード佐藤"
+        }
+      ]
+    },
+    "Q2.6": {
+      "verse": "34:2",
+      "arabicParagraph": 4,
+      "sourceArabic": "لَا تَخَافَا إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَىٰ",
+      "arabicCodepointRange": [
+        492,
+        541
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "20:46",
+          "rowID": "2394",
+          "text": "怖れるのではない。実にわれは、あなた方二人と共にあり、（あなた方のことを）聞き、見ているのだから",
+          "range": [
+            10,
+            58
+          ],
+          "parentSHA256": "61a8c070f9c53cfd2d21b28021ed4a4f2fb17e8978b44fb3394d795c77c1c9c9",
+          "sha256": "ad46d40ea3c3ab183d37e6f71c67320242397ca45d964f27eceb5e74a68b07b7",
+          "priorReaderVerbatimOffsets": [
+            4754
+          ],
+          "quoteScopedPublisherNote": "",
+          "sourceWitness": {},
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "publisherFootnotes": {},
+          "translator": "サイード佐藤"
+        }
+      ]
+    },
+    "Q2.7": {
+      "verse": "34:2",
+      "arabicParagraph": 7,
+      "sourceArabic": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِمَا كَسَبُوا مَا تَرَكَ عَلَىٰ ظَهْرِهَا مِنْ دَابَّةٍ",
+      "arabicCodepointRange": [
+        247,
+        337
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "35:45",
+          "rowID": "3705",
+          "text": "もしアッラー*が人々を彼らが稼いだもの[1]ゆえにお咎めになれば、かれは（大地の）その表面に、いかなる生物も残してはおかなかっただろう[2]。",
+          "range": [
+            0,
+            71
+          ],
+          "parentSHA256": "6f5d97ef06c57cd73a8d99f1bb20322e9acd77b415eef0fa7e8830de743af282",
+          "sha256": "530930088d06db9876dcd19298ab90b9d67530da96619285751e70f9c5c77b3e",
+          "priorReaderVerbatimOffsets": [
+            5047
+          ],
+          "quoteScopedPublisherNote": "[1]　「稼いだもの」とは、罪のこと（前掲書４４０頁参照）。\n[2]　同様のアーヤ*として、蜜蜂章６1とその訳注を参照。",
+          "sourceWitness": {},
+          "scopedNotes": {
+            "1": "[1]　「稼いだもの」とは、罪のこと（前掲書４４０頁参照）。",
+            "2": "[2]　同様のアーヤ*として、蜜蜂章６1とその訳注を参照。"
+          },
+          "kind": "published-quran",
+          "publisherFootnotes": {
+            "1": "[1]　「稼いだもの」とは、罪のこと（前掲書４４０頁参照）。",
+            "2": "[2]　同様のアーヤ*として、蜜蜂章６1とその訳注を参照。"
+          },
+          "translator": "サイード佐藤"
+        }
+      ]
+    },
+    "Q2.8": {
+      "verse": "34:2",
+      "arabicParagraph": 8,
+      "sourceArabic": "إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ",
+      "arabicCodepointRange": [
+        363,
+        435
+      ],
+      "selections": [
+        {
+          "edition": "tokyo_camii",
+          "reference": "35:10",
+          "rowID": "35:10",
+          "text": "良い言葉はかの御方へと昇る。正しい行いは高く掲げられる。",
+          "range": [
+            36,
+            64
+          ],
+          "parentSHA256": "a7736ce2b9b7afd1364221e9bb89382450eaab849d1ae33ef147b9a75533c700",
+          "sha256": "9dfba9d5c6411c4197f0e1d37f647c0d9b56cf15d9773b3eb8d94f76f02d1de9",
+          "priorReaderVerbatimOffsets": [
+            4206
+          ],
+          "quoteScopedPublisherNote": "",
+          "sourceWitness": {
+            "priorParentID": "TOKYO-35:10",
+            "priorParentIndexSHA256": "968b0dd5b3b20b1c2c9ab99e3ce844674a0a571d8ded4dfd74cc4cf85d5c5d72",
+            "physicalPDFPage": 378
+          },
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "publisherFootnotes": {},
+          "translator": "東京ジャーミイ"
+        }
+      ]
+    },
+    "Q2.9": {
+      "verse": "34:2",
+      "arabicParagraph": 9,
+      "sourceArabic": "وَهُوَ الرَّحِيمُ الْغَفُورُ",
+      "arabicCodepointRange": [
+        43,
+        71
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "34:2",
+          "rowID": "3608",
+          "text": "かれは慈愛深い*お方、赦し深いお方。",
+          "range": [
+            66,
+            84
+          ],
+          "parentSHA256": "33e458382cafd431ae6e19be514d7a160c1966c1ce109595ea7d501b12608d0e",
+          "sha256": "9f87348b8a4f5d08c908cb87e75f18a58ca6105a07f4b407bf2b2adb7b8b9a33",
+          "priorReaderVerbatimOffsets": [
+            3855,
+            5288
+          ],
+          "quoteScopedPublisherNote": "",
+          "sourceWitness": {},
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "publisherFootnotes": {},
+          "translator": "サイード佐藤"
+        }
+      ]
+    },
+    "Q2.10": {
+      "verse": "34:2",
+      "arabicParagraph": 10,
+      "sourceArabic": "اعْمَلُوا آلَ دَاوُودَ شُكْرًا وَقَلِيلٌ مِنْ عِبَادِيَ الشَّكُورُ",
+      "arabicCodepointRange": [
+        250,
+        316
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "34:13",
+          "rowID": "3619",
+          "text": "ダーウード*の一族よ、（アッラー*に）感謝すべく、行え[3]。わが僕の内、僅かな者だけが、感謝する者なのだから",
+          "range": [
+            84,
+            139
+          ],
+          "parentSHA256": "25682879637b80d0b0c4c0ceaf5e5e1d0b772cf152af72a92b5b1ad52ca4696e",
+          "sha256": "8375f195adaae2222c57b78c6be16927e3a33f34918f475cfa328e10f859fa52",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "[3]　この「行い」とは、アッラー*に服従し、かれのご命令を実行すること（ムヤッサル４2９頁参照）。",
+          "sourceWitness": {},
+          "scopedNotes": {
+            "3": "[3]　この「行い」とは、アッラー*に服従し、かれのご命令を実行すること（ムヤッサル４2９頁参照）。"
+          },
+          "kind": "published-quran",
+          "publisherFootnotes": {
+            "3": "[3]　この「行い」とは、アッラー*に服従し、かれのご命令を実行すること（ムヤッサル４2９頁参照）。"
+          },
+          "translator": "サイード佐藤"
+        }
+      ],
+      "externalReadingNote": "引用中の「僕」は「しもべ」と読みます。"
+    },
+    "Q2.11": {
+      "verse": "34:2",
+      "arabicParagraph": 10,
+      "sourceArabic": "كُلُوا مِنْ رِزْقِ رَبِّكُمْ وَاشْكُرُوا لَهُ",
+      "arabicCodepointRange": [
+        366,
+        411
+      ],
+      "selections": [
+        {
+          "edition": "japanese_saeedsato",
+          "reference": "34:15",
+          "rowID": "3621",
+          "text": "あなた方の主*の糧から食べ、かれに感謝せよ。",
+          "range": [
+            73,
+            95
+          ],
+          "parentSHA256": "39de07223748a9e6b6772c3c18e2797cfdfff6b0b5c93979f133f771066ad284",
+          "sha256": "6343ae2b3ff9902be149f885941211947c549250fbe8c2c9ff10081cff700847",
+          "priorReaderVerbatimOffsets": [
+            22603,
+            28286
+          ],
+          "quoteScopedPublisherNote": "",
+          "sourceWitness": {},
+          "scopedNotes": {},
+          "kind": "published-quran",
+          "publisherFootnotes": {},
+          "translator": "サイード佐藤"
+        }
+      ]
+    }
+  },
+  "publisherNotes": {
+    "japanese_saeedsato/34:2[1]": "[1]　「大地の中に入り込むもの」とは、水などを、「そこから出てくるもの」とは、植物、鉱物、水などを、「天から落ちてくるもの」とは雨、天使*、啓示などを、「そこへ昇っていくもの」とは、天使*、人間の行いなどを指す、とされる（ムヤッサル４2８頁参照） 。",
+    "japanese_saeedsato/20:25[1]": "[1]　「胸を広げる」という訳をあてた原語は、字義的には「胸の柔らかい表面を切り開く」といった意味。それが転じて実際には、「何かを実行するにあたって、無邪気さや迷いの気持ちを取り除くこと」のたとえに用いられる（イブン・アーシュール1６：21０参照）。ムーサー*は、強大な権力と軍勢を有するフィルアウン*に立ち向かうことになり、非常な恐怖を感じていた（アル＝バガウィー３：2６０参照）し、預言者*となる前に誤って人を殺してしまったことの心配もあった（物語章３３参照）。",
+    "japanese_saeedsato/20:27[1]": "[1]　ムーサー*には、舌足らずな所、あるいは口下手（くちべた）な所があったとされる（イブン・カスィール５：2８2参照）。詩人たち章1３、物語章３４も参照。",
+    "japanese_saeedsato/20:45[1]": "[1]　つまり、彼らを罰すること（ムヤッサル３1４頁参照）。",
+    "japanese_saeedsato/35:45[1]": "[1]　「稼いだもの」とは、罪のこと（前掲書４４０頁参照）。",
+    "japanese_saeedsato/35:45[2]": "[2]　同様のアーヤ*として、蜜蜂章６1とその訳注を参照。",
+    "japanese_saeedsato/34:13[3]": "[3]　この「行い」とは、アッラー*に服従し、かれのご命令を実行すること（ムヤッサル４2９頁参照）。"
+  },
+  "sourceNotes": [
+    "クルアーンの訳はサイード佐藤訳（QuranEnc）、34章3節と35章10節の引用は東京ジャーミイ訳。",
+    "ブハーリー6099は伝承の意味を間接話法で述べたものです。",
+    "34:2[1]（サイード佐藤訳の訳注） [1]　「大地の中に入り込むもの」とは、水などを、「そこから出てくるもの」とは、植物、鉱物、水などを、「天から落ちてくるもの」とは雨、天使\\*、啓示などを、「そこへ昇っていくもの」とは、天使\\*、人間の行いなどを指す、とされる（ムヤッサル４2８頁参照） 。",
+    "20:25[1]（サイード佐藤訳の訳注） [1]　「胸を広げる」という訳をあてた原語は、字義的には「胸の柔らかい表面を切り開く」といった意味。それが転じて実際には、「何かを実行するにあたって、無邪気さや迷いの気持ちを取り除くこと」のたとえに用いられる（イブン・アーシュール1６：21０参照）。ムーサー\\*は、強大な権力と軍勢を有するフィルアウン\\*に立ち向かうことになり、非常な恐怖を感じていた（アル＝バガウィー３：2６０参照）し、預言者\\*となる前に誤って人を殺してしまったことの心配もあった（物語章３３参照）。",
+    "20:27[1]（サイード佐藤訳の訳注） [1]　ムーサー\\*には、舌足らずな所、あるいは口下手（くちべた）な所があったとされる（イブン・カスィール５：2８2参照）。詩人たち章1３、物語章３４も参照。",
+    "20:45[1]（サイード佐藤訳の訳注） [1]　つまり、彼らを罰すること（ムヤッサル３1４頁参照）。",
+    "35:45[1]（サイード佐藤訳の訳注） [1]　「稼いだもの」とは、罪のこと（前掲書４４０頁参照）。",
+    "35:45[2]（サイード佐藤訳の訳注） [2]　同様のアーヤ\\*として、蜜蜂章６1とその訳注を参照。",
+    "34:13[3]（サイード佐藤訳の訳注） [3]　この「行い」とは、アッラー\\*に服従し、かれのご命令を実行すること（ムヤッサル４2９頁参照）。"
+  ],
+  "indirectHadith": [
+    {
+      "reference": "Ṣaḥīḥ al-Bukhārī 6099",
+      "narrator": "Abū Mūsā",
+      "arabic": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ، قَالَ حَدَّثَنِي الأَعْمَشُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ أَبِي مُوسَى ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لَيْسَ أَحَدٌ ـ أَوْ لَيْسَ شَىْءٌ ـ أَصْبَرَ عَلَى أَذًى سَمِعَهُ مِنَ اللَّهِ، إِنَّهُمْ لَيَدْعُونَ لَهُ وَلَدًا، وَإِنَّهُ لَيُعَافِيهِمْ وَيَرْزُقُهُمْ ‏\"‏‏.‏",
+      "arabicSHA256": "33f633bf815a7182a001e816c1bfeea356ad2a103df2fbf8d08470f34daaf243",
+      "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+      "sourceURL": "https://sunnah.com/bukhari:6099",
+      "priorApprovedJapaneseIndirect": "アッラーほど、聞こえてくる不当な言葉に忍耐されるお方はいない。人々はアッラーに子があると主張するが、それでもかれは、彼らに糧を与え、健やかにしてくださる、と伝えられる（ブハーリー6099、伝承の意味）。",
+      "priorReaderVerbatimOffsets": [
+        5178
+      ],
+      "status": "No exact Japanese publisher wording identified in the project-authorized HadeethEnc witness. Retain indirect speech and label 伝承の意味; the child attribution and ongoing health and sustenance are present in the Arabic.",
+      "verse": "34:2"
+    }
+  ]
+}
