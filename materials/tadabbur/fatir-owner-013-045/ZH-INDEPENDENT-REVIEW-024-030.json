@@ -6,7 +6,7 @@
     "role": "Independent Arabic–Simplified Chinese and standalone target-language AI reviewer"
   },
   "readerSHA256": "834b24623e19ff96cd6126476859128a035009dc9699b65f2b55cd820d40305f",
-  "bindingsSHA256": "da0f9058b23ea2bb24302df2cb3da6e5fb333aab521b5f2d280c4901674081cb",
+  "bindingsSHA256": "73743cb7d5254de011501789b4825541b740912077857000a88f123592140adc",
   "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
   "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
   "paragraphsReviewed": {
@@ -24,5 +24,7 @@
     "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
     "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
     "specific": "Reviewed modern Chinese Qur’an excerpts, grammatical meaning and stop signs. Kept project hadith renderings distinct from published translations and linked prior sources."
-  }
+  },
+  "originalReviewSHA256": "46fdd16d9585853adabfcb12649e3afa7f7643a1af32d23b1f546aa07399b793",
+  "sourceLinkCorrection": "The added citation ends in 189b and opens the exact wording. The paired Arabic had already been bound to HadeethEnc 10405, first narration. Reader and quotation bytes are identical."
 }

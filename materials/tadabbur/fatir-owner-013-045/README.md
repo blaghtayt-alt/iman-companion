@@ -310,3 +310,47 @@ The Russian 35:31–37 quotation binding and review reflect a corrected publishe
 ## Hindi · Fāṭir 35:24–27
 
 - [Final reader](HI-FINAL-024-027.md) · [Quotation bindings](HI-QUOTE-BINDINGS-024-027.json) · [Independent review](HI-INDEPENDENT-REVIEW-024-027.json)
+
+## Simplified Chinese · Fāṭir 35:38–41
+
+- [Final reader](ZH-FINAL-038-041.md) · [Quotation bindings](ZH-QUOTE-BINDINGS-038-041.json) · [Independent review](ZH-INDEPENDENT-REVIEW-038-041.json)
+
+## Simplified Chinese · Fāṭir 35:42–45
+
+- [Final reader](ZH-FINAL-042-045.md) · [Quotation bindings](ZH-QUOTE-BINDINGS-042-045.json) · [Independent review](ZH-INDEPENDENT-REVIEW-042-045.json)
+
+## Malay · Fāṭir 35:31–32
+
+- [Final reader](MS-FINAL-031-032.md) · [Quotation bindings](MS-QUOTE-BINDINGS-031-032.json) · [Independent review](MS-INDEPENDENT-REVIEW-031-032.json)
+
+## Malay · Fāṭir 35:33–35
+
+- [Final reader](MS-FINAL-033-035.md) · [Quotation bindings](MS-QUOTE-BINDINGS-033-035.json) · [Independent review](MS-INDEPENDENT-REVIEW-033-035.json)
+
+## Malay · Fāṭir 35:36–37
+
+- [Final reader](MS-FINAL-036-037.md) · [Quotation bindings](MS-QUOTE-BINDINGS-036-037.json) · [Independent review](MS-INDEPENDENT-REVIEW-036-037.json)
+
+## Malay · Fāṭir 35:38–41
+
+- [Final reader](MS-FINAL-038-041.md) · [Quotation bindings](MS-QUOTE-BINDINGS-038-041.json) · [Independent review](MS-INDEPENDENT-REVIEW-038-041.json)
+
+## Bengali · Fāṭir 35:13–13
+
+- [Final reader](BN-FINAL-013-013.md) · [Quotation bindings](BN-QUOTE-BINDINGS-013-013.json) · [Independent review](BN-INDEPENDENT-REVIEW-013-013.json)
+
+## Bengali · Fāṭir 35:14–18
+
+- [Final reader](BN-FINAL-014-018.md) · [Quotation bindings](BN-QUOTE-BINDINGS-014-018.json) · [Independent review](BN-INDEPENDENT-REVIEW-014-018.json)
+
+## Hindi · Fāṭir 35:28–30
+
+- [Final reader](HI-FINAL-028-030.md) · [Quotation bindings](HI-QUOTE-BINDINGS-028-030.json) · [Independent review](HI-INDEPENDENT-REVIEW-028-030.json)
+
+## Urdu · Fāṭir 35:13–14
+
+- [Final reader](UR-FINAL-013-014.md) · [Quotation bindings](UR-QUOTE-BINDINGS-013-014.json) · [Independent review](UR-INDEPENDENT-REVIEW-013-014.json)
+
+### Source link correction
+
+The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](https://sunnah.com/muslim:189b) in its quotation bindings.

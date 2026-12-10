@@ -1,0 +1,29 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Urdu AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "decision": "AGREE",
+  "scope": "Urdu Fāṭir 35:13–14",
+  "readerSHA256": "eb5bd0f0dbeb140a4483304ebcfc727771338507dea34d85e0601e0e4c469be8",
+  "bindingsSHA256": "e5475771a44295602729d399d4f8c722d586661815d7cfc5fbd6a76e32f57d52",
+  "bindingSHA256": "e5475771a44295602729d399d4f8c722d586661815d7cfc5fbd6a76e32f57d52",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": 11,
+  "paragraphsByAyah": {
+    "13": 7,
+    "14": 4
+  },
+  "protectedOccurrences": 16,
+  "publishedQuranOccurrences": 13,
+  "publishedQuranSelections": 14,
+  "hadithOccurrences": 3,
+  "checks": [
+    "Compared every paragraph with the Arabic and separately reread the Urdu as a standalone passage. Rechecked the revised exposition of divine power, day length, exclusive divine attributes and response to the communicated proof.",
+    "Replayed all 14 Junagarhi selections against the frozen source rows and their source notes, and the Urdu sun-address quotation against HadeethEnc 3288. Exterior punctuation belongs to the editorial framing.",
+    "The Heraclius statement and the final brick and Seal words are marked as project renderings of their meaning. Preserved distinct direct speech, reported sun movement and the indirect account attributed to Umar."
+  ],
+  "scopeLimits": "Independent AI review of the exact reader and bindings."
+}

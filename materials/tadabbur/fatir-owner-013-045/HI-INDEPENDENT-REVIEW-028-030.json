@@ -1,0 +1,26 @@
+{
+  "decision": "AGREE",
+  "locale": "hi",
+  "scope": "Fāṭir 35:28–30",
+  "readerSHA256": "8c277ee18c5920f606a8b02c89dd4663a21bfd8b74ba69555f54151b4257d197",
+  "bindingsSHA256": "c0bd24517813968d98385e7e3ae5444d64ed71b8792f04f7289e2aa73163378d",
+  "ownerSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": 27,
+  "boundOccurrences": 39,
+  "reviewer": "Independent AI bilingual and standalone Hindi review",
+  "checks": [
+    "Read the 27 owner paragraphs and corresponding Hindi, then read the Hindi separately. Checked the 35:28 stop marker, relative Hindi placement, Allah as object, and scholars as subject.",
+    "All 39 anchors correspond to the owner passages and exact Hindi reader. Verified the printed Quran quotations and their associated printed notes against the Omari archive; checked Hindi HadeethEnc 10405 and 65020 using the full source records.",
+    "S29-02 is explicitly a project rendering for the exact two first-person clauses of Abu Ubayd; S29-01 and S30-05 also marked as project renderings. S30-03 independently verified against the fifth response in Muslim 189b, while first reply and final promise appear in the Hindi published parallel.",
+    "Rechecked final editorial changes to the recitation stop and inflected Arabic verb; the provision metaphor, giving and reward, service in Paradise and reward for the righteous are clear in Hindi."
+  ],
+  "sourceCrosschecks": {
+    "QuranEnc Hindi Omari archive": "937dcb141be5df1003ea471ef65c17f1f8f2ff3e708402b444637511efc3814e",
+    "HadeethEnc Hindi selected record IDs": [
+      "10405",
+      "65020"
+    ],
+    "Muslim original fifth response": "https://sunnah.com/muslim:189b"
+  }
+}
