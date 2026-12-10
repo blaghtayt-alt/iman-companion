@@ -1,0 +1,558 @@
+{
+  "scope": "German Sabaʾ 34:1–4 Tadabbur, 45 paragraphs",
+  "reviewDate": "2026-12-10",
+  "reviewer": "Independent AI reviewer, separate from the German commentary author",
+  "verdict": "AGREE",
+  "disposition": "Accepted as the final German translation for the exact reader and binding bytes below.",
+  "readerSHA256": "0248589e1be86986329e0f2db3ccd211475d949b023555388b2b7d072a12e78a",
+  "quoteBindingSHA256": "4e30a267160692c6c351851a0d4165d56d298476f0b11053a25a7577100febc6",
+  "arabicInputSHA256": {
+    "OWNER-ARABIC.md": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+    "OWNER-ARABIC-004.md": "2aec2196141f77305b2d88852542acecd2280ca4f56b3579575d318bfb674cd8"
+  },
+  "reviewProcess": [
+    "Compared the complete reader with the supplied Arabic by paragraph, including examples, conditional and indirect language, changes of speaker, and the approved five-verse count.",
+    "Read the German independently of the Arabic for meaning, syntax, devotional register and clarity of quotations and attribution.",
+    "Requested revisions to the original translation, reread the revised reader, then verified the two follow-up corrections and replayed the complete source-range checks against the final bytes."
+  ],
+  "quoteAudit": {
+    "arabicMarkedOccurrences": 48,
+    "constituentSelections": {
+      "published-quran": 45,
+      "arabic-language-example": 4,
+      "published-hadith": 2,
+      "indirect-hadith": 1
+    },
+    "method": "Every recorded Arabic codepoint range was sliced from its named source paragraph and compared with its Arabic text. Each German display occurs in its intended paragraph. All 45 German Qurʾan selections were independently read from the publisher table and verified by reference, row ID, complete source text digest, selected codepoint range, selection digest and publisher footnote field.",
+    "germanQuranWorkbookSHA256": "e8df900e5c38b21e71bf204027f5d8b28f340fceacd072a8b2b4e6d9c3b0235f",
+    "germanHadithPrint": {
+      "work": "Saʿīd ibn ʿAlī ibn Wahf al-Qaḥṭānī, Hisnul Muslim, translated by Mohamed Benhsain, no. 218, printed p. 123",
+      "publisherPDF": "https://d1.islamhouse.com/data/de/ih_books/single/de_Hisnul_ElMuslim.pdf",
+      "PDFSHA256": "219e567119d67cddee64bde1d1f62d10c8268f40206de1a35a25207c3d508b8a",
+      "scope": "Both praise formulas were checked on the printed page. This parallel witness does not identify Ibn Mājah as its own cited collection."
+    },
+    "muslim131b": "The ending belongs to 131b. The approved German wording reports its meaning and keeps the person who perishes as the grammatical subject. It is not presented as a verbatim German translation.",
+    "otherIndirectReports": [
+      "Bukhārī 4712",
+      "Bukhārī 3207",
+      "Bukhārī 6099"
+    ]
+  },
+  "priorReview": [
+    {
+      "readerSHA256": "409667dda1afe9c5fa06acb5f9453342e9738e96220f20906d2f390d4f959e8a",
+      "bindingSHA256": "6f18f37e2e07b9e8815a665a6de7dcd1d56a81519a218231be62725b35310c6a",
+      "verdict": "REVISE",
+      "issuesByParagraph": {
+        "34:1.03": "Retain both named groups.",
+        "34:1.04": "Moderate the intensity of discouragement and despair.",
+        "34:1.07": "Repair the German coordination of error and folly.",
+        "34:1.17": "Give the exact tenfold to seven-hundredfold credit.",
+        "34:1.22": "Use an idiomatic past counterfactual.",
+        "34:2.02": "Use idiomatic wording for concealed suspicion.",
+        "34:2.06": "Use the wider sense of a person who commits injustice.",
+        "34:3.02": "Make clear that each of the five consecutive verses begins with the imperative.",
+        "34:3.05": "Describe emphatic particles without calling them accent signs.",
+        "34:3.07": "Repair the framing sentence for the two explanations.",
+        "34:3.09": "Distinguish bringing a thing from producing it."
+      }
+    },
+    {
+      "readerSHA256": "2e5b45d201627e1d5a883992baa36395b2050b887d761dc1731dd18d4fbb78b2",
+      "bindingSHA256": "1b17eb166c365aa4b13313a318ef44713be7684c0d979d87c699274348f18a77",
+      "verdict": "REVISE",
+      "issuesByParagraph": {
+        "34:1.04": "Preserve the scope of considering either retreat or compromise.",
+        "34:2.06": "Close the German relative clause with a comma."
+      }
+    }
+  ],
+  "paragraphVerdicts": [
+    {
+      "passage": "34:1.01",
+      "arabicParagraphSHA256": "20e8b0ef3cda9d964b8a685dd3ac6ad5382503dea00fc0fba5af972e45c19204",
+      "germanParagraphSHA256": "ea515a3359125ff5fedb49b14f3d22ae8bb489ed91ae778ef6531e89aa657e4f",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The successive revelation strengthened the Companions in personal, family and public trials. The Prophet's example gives the comparison its force.",
+      "quoteIds": [
+        "Q1.1"
+      ]
+    },
+    {
+      "passage": "34:1.02",
+      "arabicParagraphSHA256": "0879b1c10822b703034b9d26ab28580601dae8febdb0c3e2a68cb0970eb0b18c",
+      "germanParagraphSHA256": "c39f573914f52df0a9164fad8b54a76461c1c6502a9c90029e369375ce83b947",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Growth in faith, certainty and perspective goes beyond learning unfamiliar words. Spirit, light, guidance and insight remain distinct.",
+      "quoteIds": [
+        "Q1.2"
+      ]
+    },
+    {
+      "passage": "34:1.03",
+      "arabicParagraphSHA256": "156db237202e554a042abe4f159a6e4c7ec29dafb2c905f8576bbd0b7c737d23",
+      "germanParagraphSHA256": "2dcdf2ba6c0b7b706146235ee7f5324072eb882720e2de6de44321e2d94eb430",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Both the affluent and the arrogant are named. Their resources and the future speech of the oppressed remain in view.",
+      "quoteIds": [
+        "Q1.3",
+        "Q1.4"
+      ]
+    },
+    {
+      "passage": "34:1.04",
+      "arabicParagraphSHA256": "fa578ba08be77e5a6eb4d8cb0810c961f1621c0f922a83ca8cd3e081a483faa9",
+      "germanParagraphSHA256": "52f561d3c141587401b63b414be012f4d66e637f6dce1c70e9ef5c65d6e4b74d",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Both retreat and compromise are contemplated possibilities. The address to the believer, the oppressed and the arrogant remains distinct.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:1.05",
+      "arabicParagraphSHA256": "26f088e164f1efaf59ecdce23fdd67873bda6c8363f1172394a77d73cd350e07",
+      "germanParagraphSHA256": "2eee6b13f38759c609e26b8f7a982bf15c7db28bba0fea3799a0c1d2bdb4d22b",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "All five surahs that open with praise are named. The ensuing divine description is related to their respective themes.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:1.06",
+      "arabicParagraphSHA256": "6042d4c738288602d7572aecc931ab3018bf8d1b23ef271b07ebbd509b59e9b1",
+      "germanParagraphSHA256": "01d40ae29b481744bec3970816375546b7b5dadabb5479488cde011bc6e40717",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The servant seeks guidance. Salvation from wrath and straying is connected to grace and praise.",
+      "quoteIds": [
+        "Q1.5",
+        "Q1.6"
+      ]
+    },
+    {
+      "passage": "34:1.07",
+      "arabicParagraphSHA256": "a0d25f43e2c1fda767f7641bc0d351ee52bdf2caa89cfc4c0733ce88368b3367",
+      "germanParagraphSHA256": "22f2a28729c03def6cf2d7b81fdbbbbf7204c046d4f25461f0a7dab93bb1701e",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The example of killing their children illustrates both error and folly. Distinguishing the two paths explains the opening praise.",
+      "quoteIds": [
+        "Q1.7"
+      ]
+    },
+    {
+      "passage": "34:1.08",
+      "arabicParagraphSHA256": "4ac2b5315fba29b863daed9cafe64409097945f5b449a070c4261858f99a2df1",
+      "germanParagraphSHA256": "27cf1916318d5b7398ae21287c522829ef75ea28b5faade206623267ef4079d3",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Trials through an unjust ruler, wealth and knowledge motivate praise for the guidance of the Book.",
+      "quoteIds": [
+        "Q1.8"
+      ]
+    },
+    {
+      "passage": "34:1.09",
+      "arabicParagraphSHA256": "8d6d6eb6a292628da70569faf37bc8384330d448604f07e4b73ebe9adec2b0bc",
+      "germanParagraphSHA256": "790ed808d8014c44321d8ce4c19efb2083a81c5b4d5f0a9995ab77de46272229",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The grammatical example lahu supports creation, ownership and disposal even when human opponents appear powerful.",
+      "quoteIds": [
+        "Q1.9",
+        "Q1.10"
+      ]
+    },
+    {
+      "passage": "34:1.10",
+      "arabicParagraphSHA256": "0d261a916e89ecbc7be2cd9a809d930833d8bb1b85c91c30d482be58824546eb",
+      "germanParagraphSHA256": "2086fae4fb28958ff23b2480f7bd083d86fd056367a455095a6325b6c5b9c631",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Praise for perfection and thanks for a benefit remain distinct through the financial and social examples.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:1.11",
+      "arabicParagraphSHA256": "e88adf192f204db67cc4647e8ae476a7bd9500056bbf2f9aedc5f70f69b20a0b",
+      "germanParagraphSHA256": "e8a3b065819e91b5e5c771b37ab0302823c80520ac391051c39fdc90cf9adee3",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The two verbal formulas attach respectively to what pleased and displeased the Prophet. The paragraph distinguishes hidden wisdom from the obligation to praise.",
+      "quoteIds": [
+        "H1.1",
+        "H1.2"
+      ]
+    },
+    {
+      "passage": "34:1.12",
+      "arabicParagraphSHA256": "18b3df40f563f9a6bb658a4e6a848bb56389a3571ec9bb7d2547dcd887e8027f",
+      "germanParagraphSHA256": "d1de5919b92d9b374f24fc44eacc699dc0b55350731f0e65afa10a84f8bbedac",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The priority given to the heavens is illustrated with earthly power, heavenly bodies, angels and the unseen Hereafter.",
+      "quoteIds": [
+        "Q1.11"
+      ]
+    },
+    {
+      "passage": "34:1.13",
+      "arabicParagraphSHA256": "7d331dcd72ca684b0011adb3697c497fd11e9071f9b26925dbae57b4dab67886",
+      "germanParagraphSHA256": "651e46507361ee0e9ff61be35b32442ed7fc71a687c8df70a0aed8ed4b71511c",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Allah's sovereignty over all days remains explicit. On the Day of Judgment no one can contest it.",
+      "quoteIds": [
+        "Q1.12",
+        "Q1.13"
+      ]
+    },
+    {
+      "passage": "34:1.14",
+      "arabicParagraphSHA256": "442ba6c5da4c53b6e419b433fa4b9281de7acd3bd926d2ceddafe74cd3477aad",
+      "germanParagraphSHA256": "37623902569125b26a5bc491232858773f3faf81ac8067dce5ff1ca1cb00f879",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Previously concealed wisdom and recompense become manifest. Al-Khidr's explanation to Moses serves as an analogy.",
+      "quoteIds": [
+        "Q1.14"
+      ]
+    },
+    {
+      "passage": "34:1.15",
+      "arabicParagraphSHA256": "f5fa3663c978b3056bd29bff924a51c647af389f2ae8822145d67689c05c93fe",
+      "germanParagraphSHA256": "44caa251e2b75d9b8390bb6ae4104fbb611d873bfe75f99854585d684c6a83a5",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Trials may raise a believer's rank. Respite may allow repentance or allow a sinner's guilt to increase.",
+      "quoteIds": [
+        "Q1.15"
+      ]
+    },
+    {
+      "passage": "34:1.16",
+      "arabicParagraphSHA256": "44f55e6fe28bedca98c64b80714a4deebd510c95ea7f0accc2ba8b51a6a5c447",
+      "germanParagraphSHA256": "e78cacca1f316b602d9463413815976c8b111979962a8fb06d2abbe05e4c569a",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The response with praise on resurrection is introduced as an interpretation and not a grant of what every person desires.",
+      "quoteIds": [
+        "Q1.16"
+      ]
+    },
+    {
+      "passage": "34:1.17",
+      "arabicParagraphSHA256": "65f589f884d44d1e2dd1725ceacff827380d216b8f29c4775e5d1a5fc267a02f",
+      "germanParagraphSHA256": "46303179d9b3b57c664749ca234f01003f51868243081ed1b908db06ae9dcdd7",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Tenfold to seven-hundredfold credit, one entry for evil and possible credit for refraining for Allah's sake are distinct. The 131b ending is indirect.",
+      "quoteIds": [
+        "H1.3"
+      ]
+    },
+    {
+      "passage": "34:1.18",
+      "arabicParagraphSHA256": "a772f889971717c6ae20ad6918ca0af9cbe55551d49ff7ecd08887a8f0220392",
+      "germanParagraphSHA256": "112caf404949466cdecd29cde0778c1f4c345d6596f10b1888ee760186a875e9",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Prostration beneath the Throne precedes the inspired praise and leave to intercede. The author's link to the start of judgment follows the report.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:1.19",
+      "arabicParagraphSHA256": "ebad13adcd0b88411d4c9aa27b2204ee8bb0dcf8d05b8a9a3430f029a9534952",
+      "germanParagraphSHA256": "e610c2960bfaacd84883c295d54c38e88d706f1c64a6a62fbd875a880e56a611",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Sovereignty is joined to wisdom and knowledge. Wealth by itself does not confer sound judgment.",
+      "quoteIds": [
+        "Q1.17"
+      ]
+    },
+    {
+      "passage": "34:1.20",
+      "arabicParagraphSHA256": "a31f76c9508e32db91170bd28c446d149fb05326e0be7dc4a6cd7ecf32f3d607",
+      "germanParagraphSHA256": "0d117d321820c1f5201caee2ad0dfffda9e456f17ecad543aa0294bad42cea67",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Putting things in their proper place is illustrated by the difference between medical education and practical experience.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:1.21",
+      "arabicParagraphSHA256": "7e8467e8cd030eef84412feb196f35205042e363e30bc8f828ac1008c3126ed7",
+      "germanParagraphSHA256": "26f85dc12c349b40e995dcd10dcb3a15a77d3d8b9dd7ea35b70208ec659969ce",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Moses's experience with the Children of Israel informs his repeated counsel. The sequence from fifty prayers to five is preserved.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:1.22",
+      "arabicParagraphSHA256": "0b5bcf47193384a18ec2b226858f8aec8207589059df47bbdd380a8f57929aaa",
+      "germanParagraphSHA256": "f8d5aea80d0a6a0d063d1f9b9a58dbb5290278051e3b483a907f2eea1031afad",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Human experience is distinguished from Allah's knowledge of beginnings, outcomes and what would have happened even in unrealized circumstances.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:2.01",
+      "arabicParagraphSHA256": "a7834e2035d451ed8021613935115456aa77e3d356d61a270df44b3cc340a15c",
+      "germanParagraphSHA256": "9a4936f79f8cfefa88b5021a53f122b973e9622683fe59cf68f0c3e2ed1e4d88",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Entering and ascending are glossed. Repeated mā leaves the scope of the things entering, leaving, descending and ascending open.",
+      "quoteIds": [
+        "Q2.1",
+        "Q2.2"
+      ]
+    },
+    {
+      "passage": "34:2.02",
+      "arabicParagraphSHA256": "ecf08fb01c03f870456a2e891322285c777aec86846d16b55b7ea62357734d93",
+      "germanParagraphSHA256": "9737528131e70fe8d3b23cbc749be2d8f894b7225a97f3a1dfb045da898824b9",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Rain, provision and affliction descend. Worship ascends. Recorded evils include looks and concealed suspicion.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:2.03",
+      "arabicParagraphSHA256": "b7ac0ab949281cf2d8509d5e84ce2334632f863ebaccda44504e1c0c1a9eb3ea",
+      "germanParagraphSHA256": "1a17078fdf69c101b65b0c11743f4fb75bd180506106704c29f45934abc7ef31",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "All humanity could not count the movements of a single moment. Allah knows every particle, drop and movement.",
+      "quoteIds": [
+        "Q2.3"
+      ]
+    },
+    {
+      "passage": "34:2.04",
+      "arabicParagraphSHA256": "d67458dac566beadcadd8920bde3ccbd5553c69f5150f0479fb14728c5259999",
+      "germanParagraphSHA256": "69c39225e8b9df5ddf2a3da0558230816edd993a965c1050f6ad3efbc2b9af10",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The three Taha selections distinguish Moses's own prayer from the two brothers' fear and Allah's reassurance.",
+      "quoteIds": [
+        "Q2.4",
+        "Q2.5",
+        "Q2.6"
+      ]
+    },
+    {
+      "passage": "34:2.05",
+      "arabicParagraphSHA256": "be3e9dbc350d85752af8153a1e6dabf714f2e539ade0c52cb32ee24899efde6d",
+      "germanParagraphSHA256": "187ffeccbfc46097299dadc31f9ebb4db373f1543a0ec0ab62b526efefd4ad46",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The brothers already knew Allah hears and sees. Repetition renews certainty and steadiness under pressure.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:2.06",
+      "arabicParagraphSHA256": "d42802cd4c88cfa84ea3f756aa650126c592d6579505b25f4bca586fb16699fc",
+      "germanParagraphSHA256": "ca44979c3b6e1b70f6ab2094957b8f9425192333ee5c4c58619634a9bfca5211",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The example concerns an unjust person, not necessarily a ruler. A minor illness exposes apparent might as fragile.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:2.07",
+      "arabicParagraphSHA256": "e85db533cc0e3293a67c62142bb41ed252f2cf21c0b845ac91b67521433b158f",
+      "germanParagraphSHA256": "13ba80d55efb4d68040314ff9520b7d03261795470da4a108fc95d4b9e28fada",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The relation between ascending deeds and descending provision or punishment is illustrated with the conditional in 35:45.",
+      "quoteIds": [
+        "Q2.7"
+      ]
+    },
+    {
+      "passage": "34:2.08",
+      "arabicParagraphSHA256": "e5ab13f055e5cb9106dacd519304427e3ceccef61c05e064b6787ad892d41193",
+      "germanParagraphSHA256": "2e77915d2d776a56df09f5a12fedf32e0b330cc9aff4f0424a4fd616fb27d6e6",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Bukhari 6099 is indirect. Attribution of a child, health and provision lead into the distinction between recording evil and ascending in acceptance.",
+      "quoteIds": [
+        "Q2.8"
+      ]
+    },
+    {
+      "passage": "34:2.09",
+      "arabicParagraphSHA256": "17bfc796e29acf2416e8c205271cb0176ca89b8aa1a83c29896509d8e4f5a3b4",
+      "germanParagraphSHA256": "221953e76a6ad61a2f775bd57e21263775ad9bd9607afe4c66c852a8cc4ab5fb",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Divine knowledge does not entail immediate punishment for each sin. Mercy, respite and forgiveness according to Allah's will remain explicit.",
+      "quoteIds": [
+        "Q2.9"
+      ]
+    },
+    {
+      "passage": "34:2.10",
+      "arabicParagraphSHA256": "6fabf4efae2ee9284902ccd88b96adf0f82d6814d996a08761d700935ce0ba26",
+      "germanParagraphSHA256": "2aa3e76da73867b5e3a33a10747f4efbe24dcbec8ac095f0954d7317eb05101a",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Believers owe gratitude. The house of David and Saba's people are distinct examples, and Saba's turning away follows.",
+      "quoteIds": [
+        "Q2.10",
+        "Q2.11"
+      ]
+    },
+    {
+      "passage": "34:3.01",
+      "arabicParagraphSHA256": "1397ce1c036b797dfdb5c0dd32903490405cf54a097cf50e90726fcad9695c18",
+      "germanParagraphSHA256": "7badcc9f2c5d65bdcb9bf203581561796bf3e7653149e776360bdf3abba04d81",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The objection to resurrection and accountability is distinguished from the descriptions of divine sovereignty, wisdom and knowledge. The proposed motive is qualified.",
+      "quoteIds": [
+        "Q3.1",
+        "Q3.2",
+        "Q3.3"
+      ]
+    },
+    {
+      "passage": "34:3.02",
+      "arabicParagraphSHA256": "ce81005f97c0e94ee3e24e16d6811be1961d700229e6c8212b6775244d40d554",
+      "germanParagraphSHA256": "acbd69288e65ee62cbf00aa9e469beeff08049886d9862fc5dc9f4d22d3d2a17",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The owner's correction to five successive imperatives is reflected in 34:46–50. The link between propagated doubts and answering from revelation is retained.",
+      "quoteIds": [
+        "Q3.4",
+        "Q3.5"
+      ]
+    },
+    {
+      "passage": "34:3.03",
+      "arabicParagraphSHA256": "5d65be346c3a5d830d56fec83a694f7a11b12a9745a4e7831fc07bacc8065b9d",
+      "germanParagraphSHA256": "53040c78bb9d9a399fb7c3561035729b081e57d04dd5d3ea3545493639ee5621",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The first command to speak answers the denial of the Hour. Nurture, revelation and divine wisdom ground the oath and distinction between oppressor and oppressed.",
+      "quoteIds": [
+        "Q3.6",
+        "Q3.7"
+      ]
+    },
+    {
+      "passage": "34:3.04",
+      "arabicParagraphSHA256": "27d72eaf723230eaf1a04b6a20a12ff4172ac85f85806f91a38cc32e9804d616",
+      "germanParagraphSHA256": "a168df9c577115666c489b381a19d9b04cfadfe6251d76a68ec0846f862fb52c",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Those thrown into the fire for faithfulness are recompensed. The identification of the surah containing 85:11 is clear.",
+      "quoteIds": [
+        "Q3.8"
+      ]
+    },
+    {
+      "passage": "34:3.05",
+      "arabicParagraphSHA256": "7888cc99e157045becd20fb284e175e63d8ed12241a61c41aa5a12e1dfac4f90",
+      "germanParagraphSHA256": "bd500e19d199c678d23eb4b10b83d097c2ea20364f093b9a889f881ded6546f0",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The oath and the emphatic lām and nūn are explained. The shift from us to you directs the answer to the deniers without limiting the Hour to them.",
+      "quoteIds": [
+        "Q3.9",
+        "Q3.10",
+        "Q3.11"
+      ]
+    },
+    {
+      "passage": "34:3.06",
+      "arabicParagraphSHA256": "72aa9f47d183876ee147f136094b21a9f7b52a6183b5e57ba2c64dd3cec8b689",
+      "germanParagraphSHA256": "48bde7718266e7073f367c17a111236fa76ac1981e5c1f5205635b89c01fd11b",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Sensory limits are distinguished from divine knowledge of the unseen. The Arabic negative is explained as nothing escaping divine knowledge.",
+      "quoteIds": [
+        "Q3.12",
+        "Q3.13"
+      ]
+    },
+    {
+      "passage": "34:3.07",
+      "arabicParagraphSHA256": "4aa2c1b66240f76983f4943383ff0a6da78c7f541179a43e05dac68e7dffa632",
+      "germanParagraphSHA256": "4cd522f95d54077463307180ffe73bcab3af29fcd063f2d858c6c858c98a7940",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Two exegetical readings are framed by the possible reasons for denying resurrection.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:3.08",
+      "arabicParagraphSHA256": "08e7ab5f40866868e7acc18dfd6e8e5d5c859a88c45dd7c699c098917f1841e2",
+      "germanParagraphSHA256": "885e065c1508fdc464d986f86630261dba8a3aa933afaf0c1f5a0cce2893dc21",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The first answer addresses bodily re-creation after dispersal. The second addresses evasion of judgment for even hidden deeds.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:3.09",
+      "arabicParagraphSHA256": "9c8ab3d7a7113c367d27f012f17254b1a003669f975bd9cc4bd558ca609e7868",
+      "germanParagraphSHA256": "9a9357c2e1b49ab7c8eab858d0c07357222a57b376260aa11cbb59804370741d",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The mustard-seed verse is given both readings, bringing a hidden deed to account and bringing even the smallest thing from its hidden place.",
+      "quoteIds": [
+        "Q3.14"
+      ]
+    },
+    {
+      "passage": "34:3.10",
+      "arabicParagraphSHA256": "1cd1bb4cb894a63a760f5b7bc388478190357c09869fb14bedd24a234024e402",
+      "germanParagraphSHA256": "de0e280377cc8d29612cefd061d4152362c7a5d5158f57346d5a3817da7d1659",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "The two readings are applied respectively to those who doubt bodily resurrection and those who hope to escape judgment.",
+      "quoteIds": []
+    },
+    {
+      "passage": "34:4.01",
+      "arabicParagraphSHA256": "326601bb6dbb47380b60b84fb0b4d582d21e2cae24e41cbab2396619b1c91b6e",
+      "germanParagraphSHA256": "85a0b990e47dfc9ca6c8d7c31333708b688b5aa37af10e00b62e5a69119dee18",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Divine wisdom and differentiated recompense are illustrated by diligence versus neglect in studies, then by patient worship versus turning away.",
+      "quoteIds": [
+        "Q4.1"
+      ]
+    },
+    {
+      "passage": "34:4.02",
+      "arabicParagraphSHA256": "d9f7caefe4f6a65a6f3a42b34e086963149a0287c6e6ea1fa61bfb8b51f5752d",
+      "germanParagraphSHA256": "11087371fbab98be8e896108d1d60f83e4fb24b2c211c25231d7055e22776ca7",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Forgiveness precedes generous provision. Gratitude falls short of the gifts received even after abundant good deeds.",
+      "quoteIds": [
+        "Q4.2"
+      ]
+    },
+    {
+      "passage": "34:4.03",
+      "arabicParagraphSHA256": "bfe330784b867e98592d7c5a0fa9f86b4470d9937c551268fb7bff2f9c24ca87",
+      "germanParagraphSHA256": "9a6d85d3b167de58a74bc95c852660012f1a743487ae588f1c7e33ce5d80fb32",
+      "arabicFidelity": "AGREE",
+      "germanOnlyRead": "AGREE",
+      "reviewFocus": "Both explanations of generous provision are presented as interpretations, first its effortless availability and then its permanence. The earthly costs and Paradise contrast is maintained.",
+      "quoteIds": [
+        "Q4.3"
+      ]
+    }
+  ],
+  "openCorrections": []
+}
