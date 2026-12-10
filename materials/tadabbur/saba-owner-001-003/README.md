@@ -86,3 +86,8 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 
 - [34:2 final reader](BN-FINAL-002.md) · [quotation bindings](BN-QUOTE-BINDINGS-002.json) · [independent review](BN-REVIEW-002.json)
 - [34:3 final reader](BN-FINAL-003.md) · [quotation bindings](BN-QUOTE-BINDINGS-003.json) · [independent review](BN-REVIEW-003.json)
+
+## Brazilian Portuguese · Sabaʾ 34:2–3
+
+- [34:2 final reader](PT-FINAL-002.md) · [quotation bindings](PT-QUOTE-BINDINGS-002.json) · [independent review](PT-REVIEW-002.json)
+- [34:3 final reader](PT-FINAL-003.md) · [quotation bindings](PT-QUOTE-BINDINGS-003.json) · [independent review](PT-REVIEW-003.json)
