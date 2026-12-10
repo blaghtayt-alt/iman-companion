@@ -1,0 +1,49 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate.",
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:42–45",
+  "readerSHA256": "294ba1d229e37962184f4d7201aa1f5ff623330c86e978072539c201f6685c4b",
+  "bindingsSHA256": "cbd1e7e1907718085dd3004e29ee01a53b1742f5ecc6d8f1b7730b6d02092b9d",
+  "bindingSHA256": "cbd1e7e1907718085dd3004e29ee01a53b1742f5ecc6d8f1b7730b6d02092b9d",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "fee8c5d81058406b888ebb8df7d414ecd11ed3337b2c403c9a458b43a7a9dd33",
+  "hadithSourceWitnessesSHA256": "e18e06ad823721cd3bfaf4f9ee6627027f3bd6720ce84d1a09f83e74625f4304",
+  "paragraphsReviewed": 45,
+  "paragraphsByAyah": {
+    "42": 8,
+    "43": 22,
+    "44": 5,
+    "45": 10
+  },
+  "protectedOccurrences": 59,
+  "publishedQuranOccurrences": 42,
+  "publishedQuranSelections": 49,
+  "hadithOccurrences": 13,
+  "printedFootnotes": {
+    "distinctQuran": 28,
+    "QuranAnchoredOccurrences": 29
+  },
+  "sourceAndReadingPasses": [
+    "Compared the forty-five commentary paragraphs individually with the supplied Arabic. Read the Japanese independently, including dialogue, editorial omissions, source credits, and notes, then checked the revised passages against these final files.",
+    "Replayed all 59 Arabic coordinates. Checked 49 published verse excerpts, four Arabic language examples, all 13 report excerpts and the eight separate indirect references. The verse selections contain 28 distinct publisher notes across 29 placements."
+  ],
+  "checks": [
+    "In the Japanese verse excerpts, all five instances of divine われら remain printed. The one published その僕たち at 35:45 remains untouched, and its external reading is しもべ. The three Tokyo Camii selections match the individually inspected page text.",
+    "Verified the oath and its Arabic emphatic features, the distinction between changing the kind of recompense and moving it to a different recipient, the distinction between regularities of nature and those concerning communities, the individual and collective significance of lasting victory and the difference between delayed and absent accountability.",
+    "Retained the three Japanese publisher excerpts and ten project meanings with attribution. The JMA text of Muslim 160a is clearly named as a parallel to Bukhari 3, and the exact line break in the child’s words in Muslim 3005 remains. Zayd, Waraqa, Abu Sufyan, the Prophet directing his Companions, Haram and the mother and child retain their distinct roles.",
+    "The prayer of the wronged is the direct addressee of the divine oath in the Tabarani account, including both might and majesty. The indirect Muslim 2581 account retains all five wrongs and the transfer of deeds then sins."
+  ],
+  "acceptedRevisions": [
+    "Separated the Quranic narrator’s characterization from the oath-takers’ speech, made the Prophet the worshipper at Hira, and distinguished Tirmidhi’s criticism of one transmitter’s memory from al-Albani’s hasan assessment.",
+    "Clarified the truth of prophethood, visibility of worldly punishment, the funeral-prayer prohibition and the other people wronged. Improved the wording on those who died before seeing justice and placed 85:9 correctly in the sequence with the persecution explicit.",
+    "An editorial note now identifies the reported seventh year in Tirmidhi 3194 and Ibn Kathir’s ninth year after revelation in the unaltered Japanese 30:4 publisher’s note without collapsing the two accounts."
+  ],
+  "arabicGrammarOrLexicalExamples": 4
+}
