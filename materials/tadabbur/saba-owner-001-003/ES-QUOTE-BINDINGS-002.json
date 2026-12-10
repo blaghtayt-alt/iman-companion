@@ -1,0 +1,384 @@
+{
+  "scope": "Spanish Sabaʾ 34:2",
+  "readerSHA256": "30aa9f1aa464511d5fe1e810f429be0e4cb80053fa18f4f0fa38af377880d6c6",
+  "ownerSHA256": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+  "editions": {
+    "spanish_garcia": {
+      "archiveSHA256": "c44b0eb1da043301b77891bc3b53a6da4a8e2ba5bf365a384423ec4b0a933da5",
+      "archiveURL": "https://quranenc.com/downloads/csv/spanish_garcia_v1.0.2-csv.1.csv",
+      "publisher": "QuranEnc",
+      "translator": "Spanish Translation - Isa Garcia",
+      "version": "1.0.2"
+    },
+    "spanish_montada_latin": {
+      "archiveSHA256": "6675fe79f9f65ef5dd49a1f038c2f05f722f93f28c251c70605c60651d0666ed",
+      "archiveURL": "https://quranenc.com/downloads/csv/spanish_montada_latin_v1.0.1-csv.1.csv",
+      "publisher": "QuranEnc",
+      "translator": "Spanish Translation (Latin American) - issued by Noor International",
+      "version": "1.0.1"
+    }
+  },
+  "occurrences": {
+    "Q2.1": {
+      "verse": "34:2",
+      "arabicParagraph": 1,
+      "sourceArabic": "يَعْلَمُ مَا يَلِجُ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا",
+      "arabicCodepointRange": [
+        111,
+        220
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:2",
+          "rowID": "3608",
+          "text": "Sabe lo que ingresa en la tierra[1] y lo que surge de ella. Lo que desciende del cielo y lo que sube hacia él[2]",
+          "range": [
+            3,
+            115
+          ],
+          "parentSHA256": "78c42a983fa255ccb6e0f987d9048cd74618bc151f81ae43a18696d82e571117",
+          "sha256": "239fc2fb62ddace5fb028a7597645fe5c0df31ebe0089e9208cef0ba3a1be939",
+          "priorReaderVerbatimOffsets": [
+            12778,
+            16436
+          ],
+          "quoteScopedPublisherNote": "[1] Como la lluvia, las semillas, etc.\n[2] Como los ángeles y los registros de las obras del ser humano.",
+          "kind": "published-quran",
+          "publisherFootnotes": "[1] Como la lluvia, las semillas, etc.\n[2] Como los ángeles y los registros de las obras del ser humano."
+        }
+      ]
+    },
+    "Q2.2": {
+      "verse": "34:2",
+      "arabicParagraph": 1,
+      "sourceArabic": "مَا",
+      "arabicCodepointRange": [
+        278,
+        281
+      ],
+      "selections": [
+        {
+          "kind": "arabic-language-example",
+          "text": "مَا",
+          "reference": "34:2"
+        }
+      ]
+    },
+    "Q2.3": {
+      "verse": "34:2",
+      "arabicParagraph": 3,
+      "sourceArabic": "لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ",
+      "arabicCodepointRange": [
+        225,
+        300
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:3",
+          "rowID": "3609",
+          "text": "no se Le escapa el conocimiento de la existencia de una pequeña partícula en los cielos o en la Tierra",
+          "range": [
+            161,
+            263
+          ],
+          "parentSHA256": "1fb7059d3db46afb77278b6f56ab29f3af422bb2cce46f46fcfc9f834e005324",
+          "sha256": "2d798b849971c7fa1d6e4638507e7ec0191c5c9dd86179f549c6c4ba82f7192e",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.4": {
+      "verse": "34:2",
+      "arabicParagraph": 4,
+      "sourceArabic": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي",
+      "arabicCodepointRange": [
+        224,
+        308
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "20:25",
+          "rowID": "2373",
+          "text": "¡Señor mío! Abre mi corazón [y dame valor],",
+          "range": [
+            20,
+            63
+          ],
+          "parentSHA256": "5522b4a5cde63131635c0565814a78a5f9b84937126ed1e808c83c8001da23d1",
+          "sha256": "5c33cf0287945312e5d80946d34ebe34efe33ddf4b614fa9916cad2a174279b4",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        },
+        {
+          "edition": "spanish_garcia",
+          "reference": "20:26",
+          "rowID": "2374",
+          "text": "facilita mi misión,",
+          "range": [
+            4,
+            23
+          ],
+          "parentSHA256": "f1a035a457560a7c1339cc8c7c5c56119d9d0ec185520f574fa57db8a4656cc9",
+          "sha256": "003da4b2c9531f039504664c623323bc62d1cc374b18fd603f6bb669bd21a8b1",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        },
+        {
+          "edition": "spanish_garcia",
+          "reference": "20:27",
+          "rowID": "2375",
+          "text": "suelta el nudo que hay en mi lengua[1]",
+          "range": [
+            4,
+            42
+          ],
+          "parentSHA256": "01b73497047e0fa09c9c9ed13256533f89883320726ffdf1c9a564da0d46d15d",
+          "sha256": "141baf52eed76a8748e28922ff5a1351a6c561e9635ff03b7e285618b5c43322",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "[1] Para poder expresarse con elocuencia y argumentos convincentes.",
+          "kind": "published-quran",
+          "publisherFootnotes": "[1] Para poder expresarse con elocuencia y argumentos convincentes."
+        }
+      ]
+    },
+    "Q2.5": {
+      "verse": "34:2",
+      "arabicParagraph": 4,
+      "sourceArabic": "رَبَّنَا إِنَّنَا نَخَافُ أَنْ يَفْرُطَ عَلَيْنَا أَوْ أَنْ يَطْغَىٰ",
+      "arabicCodepointRange": [
+        390,
+        458
+      ],
+      "selections": [
+        {
+          "edition": "spanish_montada_latin",
+          "reference": "20:45",
+          "rowID": "2393",
+          "text": "¡Señor nuestro!, tememos que se precipite a castigarnos o que se exceda (con nosotros)",
+          "range": [
+            27,
+            113
+          ],
+          "parentSHA256": "3f59a24a0a70bf508f614989d0598a658cd8e92fc9c7fbbb93e5a400cddaffb5",
+          "sha256": "1b483606718dcf301d96eae33b9d4830c3d1590a2006b2e68fb7f84c694e800c",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.6": {
+      "verse": "34:2",
+      "arabicParagraph": 4,
+      "sourceArabic": "لَا تَخَافَا إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَىٰ",
+      "arabicCodepointRange": [
+        492,
+        541
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "20:46",
+          "rowID": "2394",
+          "text": "No tengan miedo, pues Yo estoy con ustedes escuchando y observando todo",
+          "range": [
+            18,
+            89
+          ],
+          "parentSHA256": "bf465a5a5c0a868107e9fd308f9dec47330b1b8cec2164bebe5cf53b69d5e2dd",
+          "sha256": "1d17d052a6f1421e552b61f21592a40610c3f999f40bca51b11e235b5f972f3b",
+          "priorReaderVerbatimOffsets": [
+            15065
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.7": {
+      "verse": "34:2",
+      "arabicParagraph": 7,
+      "sourceArabic": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِمَا كَسَبُوا مَا تَرَكَ عَلَىٰ ظَهْرِهَا مِنْ دَابَّةٍ",
+      "arabicCodepointRange": [
+        247,
+        337
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "35:45",
+          "rowID": "3705",
+          "text": "Si Dios castigara a la gente [inmediatamente] por sus pecados, no dejaría ninguna criatura sobre la faz de la Tierra",
+          "range": [
+            4,
+            120
+          ],
+          "parentSHA256": "b4d0b2f1b69791ce60d7f40229a4c3212dcad35ab4a4362667c105cbdce74ea7",
+          "sha256": "14685a823f344e58db2a905960287adc000b9ef7bb30ecf445ac76df9ae672dd",
+          "priorReaderVerbatimOffsets": [
+            15703
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.8": {
+      "verse": "34:2",
+      "arabicParagraph": 8,
+      "sourceArabic": "إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ",
+      "arabicCodepointRange": [
+        363,
+        435
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "35:10",
+          "rowID": "3670",
+          "text": "Hacia Él ascienden las buenas palabras y Él eleva las obras piadosas",
+          "range": [
+            103,
+            171
+          ],
+          "parentSHA256": "022cf361af34be01694f3e95f0832ad614fb89d0c39d6353bc53b46b6f719b0e",
+          "sha256": "fcbc7c29d1f6f5b0a6356a4e18e498a9786fb416db84864f581541493d3de12d",
+          "priorReaderVerbatimOffsets": [
+            13994
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.9": {
+      "verse": "34:2",
+      "arabicParagraph": 9,
+      "sourceArabic": "وَهُوَ الرَّحِيمُ الْغَفُورُ",
+      "arabicCodepointRange": [
+        43,
+        71
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:2",
+          "rowID": "3608",
+          "text": "Él es el Misericordioso, el Perdonador",
+          "range": [
+            117,
+            155
+          ],
+          "parentSHA256": "78c42a983fa255ccb6e0f987d9048cd74618bc151f81ae43a18696d82e571117",
+          "sha256": "e52eba204fee2469e69dc1794aad2269c56fc889a6c3f877d43158fc38fc26eb",
+          "priorReaderVerbatimOffsets": [
+            12892,
+            16550
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.10": {
+      "verse": "34:2",
+      "arabicParagraph": 10,
+      "sourceArabic": "اعْمَلُوا آلَ دَاوُودَ شُكْرًا وَقَلِيلٌ مِنْ عِبَادِيَ الشَّكُورُ",
+      "arabicCodepointRange": [
+        250,
+        316
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:13",
+          "rowID": "3619",
+          "text": "Trabajen con agradecimiento [a Dios por los favores concedidos] ¡oh, familia de David!, pero sepan que pocos de Mis siervos son agradecidos",
+          "range": [
+            136,
+            275
+          ],
+          "parentSHA256": "be9cbb18156370d9cf6a27328b5dfd6ac467f2d389d74d3b4b221736a788f050",
+          "sha256": "a0b4e395db37b67805bd28b5871fce7b93b4fbbd6e096d1a7d2a7f8c08ee866b",
+          "priorReaderVerbatimOffsets": [
+            61853,
+            64864,
+            65535,
+            66403
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q2.11": {
+      "verse": "34:2",
+      "arabicParagraph": 10,
+      "sourceArabic": "كُلُوا مِنْ رِزْقِ رَبِّكُمْ وَاشْكُرُوا لَهُ",
+      "arabicCodepointRange": [
+        366,
+        411
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:15",
+          "rowID": "3621",
+          "text": "Coman del sustento de su Señor y agradézcanle",
+          "range": [
+            152,
+            197
+          ],
+          "parentSHA256": "5476df0f3f1dbdb1a3d2ea9de8f605b8846abde8e734dda825d002abe62ac4ab",
+          "sha256": "ea296106f123f24a4c4f4e350e22b27e9327002a1ecbc63d0b1c01f17474959a",
+          "priorReaderVerbatimOffsets": [
+            65957,
+            77603,
+            79664,
+            81030,
+            82334
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    }
+  },
+  "sourceNotes": [
+    "34:2 [1] Como la lluvia, las semillas, etc.",
+    "34:2 [2] Como los ángeles y los registros de las obras del ser humano.",
+    "20:27 [1] Para poder expresarse con elocuencia y argumentos convincentes.",
+    "En 20:45 se usa la traducción de Noor International para conservar las dos posibilidades que expresan Moisés y Aarón. El ejemplo lingüístico mā pertenece al comentario.",
+    "En el párrafo 8, la referencia a al-Bukhārī 6099 es una paráfrasis del relato de Abū Mūsā."
+  ],
+  "indirectHadith": [
+    {
+      "reference": "al-Bukhārī 6099",
+      "narrator": "Abū Mūsā",
+      "kind": "indirect-report",
+      "paragraph": 8,
+      "sourceRecordIndex": 6122,
+      "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+      "arabicTextSHA256": "33f633bf815a7182a001e816c1bfeea356ad2a103df2fbf8d08470f34daaf243",
+      "url": "https://sunnah.com/bukhari:6099",
+      "note": "El párrafo resume el relato sobre la paciencia de Al-lah ante quienes le atribuyen un hijo, a los que concede salud y sustento."
+    }
+  ]
+}

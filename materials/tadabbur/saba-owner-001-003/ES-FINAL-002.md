@@ -1,0 +1,31 @@
+# Reflexión sobre la sura Sabaʾ, aleya 2
+
+## 34:2
+
+Después de dar a conocer a Sus siervos la amplitud de Su dominio y la perfección de Su sabiduría y de Su conocimiento de las cosas, Al-lah los lleva a reflexionar sobre la inmensidad de lo que sabe. Dice: «Sabe lo que ingresa en la tierra[1] y lo que surge de ella. Lo que desciende del cielo y lo que sube hacia él[2]». La palabra árabe *wulūj* significa «entrar», y *ʿurūj*, «subir». Fíjate en la repetición de *mā* (مَا, «lo que»), sin que se precise qué entra en la tierra y sale de ella, ni qué baja del cielo y sube a él. Así se entiende que abarca más cosas de las que un ser humano podría contar o conocer por completo.
+
+Todo el universo está en movimiento. Lo que baja del cielo no se reduce a la lluvia que vemos. De él descienden el sustento, las gracias, las bendiciones y los castigos. Y a él suben, en un número que nadie puede contar, las obras de los siervos de Al-lah, sus súplicas y sus palabras de glorificación y alabanza. El conocimiento de Al-lah abarca también las malas acciones que se les anotan a Sus siervos, hasta la mirada que una persona dirige a algo y la mala sospecha que guarda en su interior.
+
+Si se les encargara a todos los seres humanos contar cuanto entra en la tierra y sale de ella, y cuanto baja del cielo y sube a él, en un solo instante, no serían capaces de hacerlo. En cambio, Al-lah conoce cada partícula, cada gota y cada movimiento. Nada escapa a Su conocimiento ni por un instante. Como se verá en la siguiente aleya: «no se Le escapa el conocimiento de la existencia de una pequeña partícula en los cielos o en la Tierra» (34:3).
+
+El creyente necesita tener presente todo esto cuando se enfrenta a quienes defienden la falsedad. El ser humano necesita que se le afiance para poder cumplir la tarea que se le ha encomendado. Cuando Al-lah le ordenó a Moisés, la paz sea con él, que fuera al faraón, Moisés pidió ayuda a su Señor para cumplir su misión: «¡Señor mío! Abre mi corazón [y dame valor], facilita mi misión, suelta el nudo que hay en mi lengua[1]» (20:25–27). Cuando Al-lah les ordenó a Moisés y a su hermano Aarón, la paz sea con ambos, que fueran al faraón, ellos dijeron: «¡Señor nuestro!, tememos que se precipite a castigarnos o que se exceda (con nosotros)» (20:45). Al-lah les respondió: «No tengan miedo, pues Yo estoy con ustedes escuchando y observando todo» (20:46).
+
+¿Acaso Moisés y Aarón, la paz sea con ambos, no sabían que Al-lah oye y ve? Sí lo sabían, pero en esa situación necesitaban oírlo de Al-lah para que sus corazones cobraran mayor tranquilidad y firmeza. Por eso, el creyente necesita recitar el Corán una y otra vez. Así puede conocer significados que antes no conocía y, además, renovar en su corazón la certeza de aquello que ya sabe. De esos significados obtiene fuerza y firmeza para afrontar lo que le sucede.
+
+Una persona puede concentrar todos sus pensamientos en un opresor y agrandar su poder en su interior hasta creer que, si desapareciera, todos sus problemas se resolverían. Sin embargo, ese opresor es una criatura débil, a quien hasta una enfermedad leve podría impedirle moverse. Cuando el creyente reflexiona sobre la amplitud del universo y la grandeza del conocimiento y del gobierno de Al-lah, esas cosas vuelven a tener su verdadera dimensión para él. Ya no queda preso de lo que ve del poder de algunos seres humanos.
+
+Entre lo que desciende del cielo y lo que asciende a él hay dos cosas cuya relación conviene considerar: las obras buenas y malas de los siervos, y lo que desciende sobre ellos en forma de sustento, bendiciones y castigos. Si Al-lah respondiera a cada acto de desobediencia de Sus siervos con un castigo enviado sobre ellos, no quedaría criatura alguna sobre la faz de la tierra. Al-lah dice: «Si Dios castigara a la gente [inmediatamente] por sus pecados, no dejaría ninguna criatura sobre la faz de la Tierra» (35:45). Sin embargo, vemos cuánta desobediencia comete la gente y cómo el sustento y las bendiciones siguen llegando.
+
+El Profeta ﷺ habló de la paciencia de Al-lah: nadie tiene más paciencia que Él ante palabras ofensivas que oye. Hay quienes le atribuyen un hijo, y aun así Él les da salud y sustento (al-Bukhārī 6099). Piensa en las malas acciones que se anotan a esas personas por lo que dicen de Al-lah y en el sustento y el bienestar que, al mismo tiempo, les llegan. Esto no quiere decir que las malas acciones asciendan a Al-lah para ser aceptadas: se les anotan a quienes las cometen. Lo que asciende a Al-lah y es aceptado es la buena palabra y la obra recta. Al-lah dice: «Hacia Él ascienden las buenas palabras y Él eleva las obras piadosas» (35:10).
+
+Así se entiende por qué la aleya concluye con estas palabras: «Él es el Misericordioso, el Perdonador». Aunque conoce perfectamente los actos de desobediencia de Sus siervos, Al-lah no los castiga de inmediato por cada pecado. Los trata con misericordia, les da tiempo y perdona a quien Él quiere.
+
+Por otra parte, el sustento y las bendiciones que llegan a los siervos, así como lo que Al-lah dispone para ellos en su vida, merecen una gran gratitud. Aunque ellos no agradezcan esas bendiciones como se debe, Al-lah sigue teniéndoles misericordia y perdonándolos. Más adelante se hablará de la gratitud en la historia de la familia de David, la paz sea con ellos, en las palabras de Al-lah «Trabajen con agradecimiento [a Dios por los favores concedidos] ¡oh, familia de David!, pero sepan que pocos de Mis siervos son agradecidos» (34:13). También aparece en la historia de la gente de Sabaʾ, a quienes Al-lah dijo: «Coman del sustento de su Señor y agradézcanle» (34:15). Luego nos cuenta que se apartaron.
+
+## Fuentes de las citas
+
+- Traducciones del Corán: Isa García (v1.0.2-csv.1) y Noor International para Latinoamérica (v1.0.1-csv.1), publicadas en QuranEnc.
+- 34:2 [1] Como la lluvia, las semillas, etc. [Isa García](https://quranenc.com/es/browse/spanish_garcia/34).
+- 34:2 [2] Como los ángeles y los registros de las obras del ser humano. [Isa García](https://quranenc.com/es/browse/spanish_garcia/34).
+- 20:27 [1] Para poder expresarse con elocuencia y argumentos convincentes. [Isa García](https://quranenc.com/es/browse/spanish_garcia/20).
+- El hadiz se presenta en estilo indirecto. [Al-Bukhārī 6099](https://sunnah.com/bukhari:6099).

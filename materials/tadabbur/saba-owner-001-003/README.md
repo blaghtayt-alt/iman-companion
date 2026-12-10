@@ -23,3 +23,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Español · 34:3
 
 [Lectura](ES-FINAL-003.md) · [Citas](ES-QUOTE-BINDINGS-003.json) · [Revisión independiente](ES-INDEPENDENT-REVIEW-003.json)
+
+## Español · 34:2
+
+[Lectura](ES-FINAL-002.md) · [Citas](ES-QUOTE-BINDINGS-002.json) · [Revisión independiente](ES-INDEPENDENT-REVIEW-002.json)
