@@ -119,3 +119,9 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 - [Final Persian reader](FA-FINAL-001.md)
 - [Exact quotation bindings](FA-QUOTE-BINDINGS-001.json)
 - [Independent bilingual and standalone Persian review](FA-REVIEW-001.json)
+
+## Filipino · Sabaʾ 34:1
+
+- [Final Filipino reader](FIL-FINAL-001.md)
+- [Exact quotation bindings](FIL-QUOTE-BINDINGS-001.json)
+- [Independent bilingual and standalone Filipino review](FIL-REVIEW-001.json)
