@@ -1,0 +1,2496 @@
+{
+  "scope": "Simplified Chinese Fāṭir 35:31–37",
+  "readerSHA256": "7430fcc7f06f9b407c2c68e0a553533e08742774b531f3b08c00204208d59860",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "sourceNotes": [
+    "《古兰经》译文据 QuranEnc。《创造者章》及《披衣的人章》第6节采用穆罕默德·苏莱曼当代汉语译本，其他章节采用马坚译、穆罕默德·苏莱曼等修订本（1.0.8）。第31、32、36节保留部分阿拉伯语原词，供读者理解原文句法。第34节有两处节录的结引号为标明引文边界而加。",
+    "圣训译文取自圣训翻译百科全书中文版（HadeethEnc，1.16.0）。第32节关于记念安拉的话只引不同传述共有的答语。第33节关于辅士的阿拉伯语衣着比喻另作说明。",
+    "《布哈里圣训实录》第3350、6419段引自祁学义译《布哈里圣训实录全集》（宗教文化出版社），分别见第二卷第286页与第四卷第140页。《穆斯林圣训实录》第2851段关于牙齿的引文取自《天堂与火狱》第90页。",
+    "第34节关于艰难与容易的祈祷（《伊本·希班圣训实录》974），以及受苦者一度进入乐园后的回答（《穆斯林圣训实录》2807），沿用本项目据阿拉伯文所作的译意。第37节关于两个名字的话（《艾布·达伍德圣训集》4950）亦同。第35节为说明离家的意义所举的假设说法属于讲解。"
+  ],
+  "editions": {
+    "chinese_suliman": {
+      "edition": "chinese_suliman",
+      "version": "1.0.8-csv.1",
+      "translator": "马坚译，穆罕默德·苏莱曼等修订",
+      "publisher": "QuranEnc",
+      "archiveSHA256": "17723d8c30b99383a755844fffc15a21bbde3c0dcf63f27df0fd6b1a72d0201f",
+      "archiveURL": "https://quranenc.com/downloads/csv/chinese_suliman_v1.0.8-csv.1.csv",
+      "sourceHeader": "Translation Info:\n#---------------------------\n# Translation of the meanings of the Noble Qur'an\n# Language: Chinese\n# Translation ID: chinese_suliman\n# Source: https://quranenc.com\n# URL: https://quranenc.com/en/browse/chinese_suliman\n# Last update: 2025-10-09 15:51:38 (v1.0.8-csv.1)\n# Check for updates: https://quranenc.com/check/chinese_suliman/v1.0.8-csv.1\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------"
+    },
+    "chinese_suliman_modern": {
+      "edition": "chinese_suliman_modern",
+      "version": "1.0.0 in the archived catalog of 2026-09-16; individual verse/chapter API records do not carry edition versions",
+      "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+      "publisher": "QuranEnc",
+      "archiveURL": "https://quranenc.com/api/v1/translation/sura/chinese_suliman_modern/35",
+      "catalogSourceFactsSHA256": "f85f2f4547733429e0b1941962eb25edafffd6e57ef79b00f4f669e27c54aa09",
+      "archiveSHA256": "478d97aaab78c0d9e0d9dc42eb3da9b824b8091b308d8652f7f8be9591ff72f1"
+    },
+    "hadeethenc_zh_v1.16.0": {
+      "edition": "hadeethenc_zh_v1.16.0",
+      "version": "1.16.0",
+      "sourceHeader": "#---------------------------\r\n# Translated Prophetic Hadiths\r\n# Language: 中文\r\n# Source: https://hadeethenc.com/zh\r\n# Last update: 2026-05-10 18:02:46 (v1.16.0)\r\n# Check for updates: https://hadeethenc.com/en/check/zh/v1.16.0\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+      "sourceURL": "https://hadeethenc.com/zh",
+      "archiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+      "publisher": "HadeethEnc 圣训翻译百科全书"
+    },
+    "bukhari_zh_qi_2008": {
+      "edition": "bukhari_zh_qi_2008",
+      "translator": "祁学义",
+      "title": "布哈里圣训实录全集",
+      "publisher": "宗教文化出版社",
+      "version": "2008 年第一版，2009 年第二次印刷，ISBN 978-7-80254-043-9",
+      "sourceURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh-582842-full-sahih-albukhari.pdf",
+      "archiveSHA256": "39f414a6f49217be28aeeff0e0dc711fa01d89ab0874ce0207a22e284c7d500e"
+    },
+    "iman_zh_from_cited_arabic": {
+      "edition": "iman_zh_from_cited_arabic",
+      "translator": "本项目据所引阿拉伯语圣训译意。"
+    },
+    "quran_arabic_reading_example": {
+      "edition": "quran_arabic_reading_example",
+      "source": "Arabic Quran wording identified in the owner commentary to discuss the Arabic syntax, with a Chinese gloss outside the printed quotation."
+    },
+    "owner_arabic_example": {
+      "edition": "owner_arabic_example",
+      "source": "Hypothetical alternative wording supplied by the Arabic commentator, translated into Chinese."
+    },
+    "zh_paradise_and_hell_2011": {
+      "edition": "zh_paradise_and_hell_2011",
+      "title": "天堂与火狱",
+      "coverCredit": "艾布阿布杜拉·艾哈默德·穆士奎",
+      "publisher": "穆斯林华豪网站系列丛书-6",
+      "archiveSHA256": "df79d335ac80ca757854470bb6edf3d6fb93b088369809b983927ddd74b76bdf",
+      "version": "2011 - 1432",
+      "sourceURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh_paradise_and_hell_fire.pdf"
+    },
+    "bukhari_zh_qi_2008_vol4": {
+      "translator": "祁学义",
+      "title": "布哈里圣训实录全集",
+      "publisher": "宗教文化出版社",
+      "version": "2008 年第一版，2009 年第二次印刷，ISBN 978-7-80254-043-9",
+      "edition": "bukhari_zh_qi_2008_vol4",
+      "volume": 4,
+      "archiveSHA256": "6c59fdd9ff192c5c5301ad3fe9bf66016a9e1590f83d87f6b1cc0baf475b53c9",
+      "locator": "《布哈里圣训实录全集》第四卷第140页，第6419段；PDF第177页。"
+    }
+  },
+  "occurrences": {
+    "Q31-01": {
+      "verse": "35:31",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        136,
+        196
+      ],
+      "sourceArabic": "وَالَّذِي أَوْحَيْنَا إِلَيْكَ مِنَ الْكِتَابِ هُوَ الْحَقُّ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "我谕示给你的这部经典，确是真理",
+          "sha256": "79c2060d27f7044aeb101899891a2e9ef6367e51bfad3246c3eda27f22524510",
+          "range": [
+            0,
+            15
+          ],
+          "parentSHA256": "419e07db301cb1ce307cfe60aa2090e28bc6e6839d70d0d8e7b437a330cde40f",
+          "priorReaderContainsText": true,
+          "rowID": "3691",
+          "reference": "35:31",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我谕示给你的这部经典，确是真理」"
+    },
+    "Q31-02": {
+      "verse": "35:31",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        222,
+        226
+      ],
+      "sourceArabic": "هُوَ",
+      "selections": [
+        {
+          "edition": "quran_arabic_reading_example",
+          "reference": "Fāṭir 35:31 (Arabic commentary)",
+          "text": "هُوَ",
+          "sha256": "7af96a47a4b6cd3616042115c801115ee6c286ad969d97faaf3aace5c043f9c9",
+          "parentSHA256": "620e45c8060da13d8d7c69d1f590e0c4cbc6b7b0a16e05869d987ec6352e7a5e",
+          "range": [
+            183,
+            187
+          ],
+          "priorReaderContainsText": false,
+          "kind": "quoted-arabic-to-demonstrate-grammar",
+          "rowID": "35:31",
+          "sourceURL": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "scope": "Original grammatical element preserved because the clauses do not have the same word order in Chinese."
+        }
+      ],
+      "display": "「هُوَ」"
+    },
+    "Q31-03": {
+      "verse": "35:31",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        14,
+        46
+      ],
+      "sourceArabic": "مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "并证实它之前的经典。",
+          "sha256": "b17f5b7192d739e55139121e5dd7b20551733bd42d594d55b386460c78ee78fc",
+          "range": [
+            16,
+            26
+          ],
+          "parentSHA256": "419e07db301cb1ce307cfe60aa2090e28bc6e6839d70d0d8e7b437a330cde40f",
+          "priorReaderContainsText": true,
+          "rowID": "3691",
+          "reference": "35:31",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「并证实它之前的经典。」"
+    },
+    "Q31-04": {
+      "verse": "35:31",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        222,
+        338
+      ],
+      "sourceArabic": "وَأَنْزَلْنَا إِلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ مِنَ الْكِتَابِ وَمُهَيْمِنًا عَلَيْهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "我降示你这部包含真理的经典，以证实以前的一切天经，而监护之。",
+          "sha256": "31abb07ea139c7649394c4bb87bda78a29f28f499a7a501c63eb7b790a9a9713",
+          "range": [
+            0,
+            30
+          ],
+          "parentSHA256": "47e59754cbb8e8bcc83712dec9ac3c30c271f86b8258e8808344ecae91ed44c5",
+          "priorReaderContainsText": false,
+          "rowID": "717",
+          "reference": "5:48",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/5",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我降示你这部包含真理的经典，以证实以前的一切天经，而监护之。」"
+    },
+    "Q31-05": {
+      "verse": "35:31",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        28,
+        71
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ بِعِبَادِهِ لَخَبِيرٌ بَصِيرٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "确实，安拉对于他的仆人，是彻知的、明察的。",
+          "sha256": "6b150acf1286a16b16f6db739527fcdfaf42bbbfb405750f9181042f7c31ea0e",
+          "range": [
+            26,
+            47
+          ],
+          "parentSHA256": "419e07db301cb1ce307cfe60aa2090e28bc6e6839d70d0d8e7b437a330cde40f",
+          "priorReaderContainsText": true,
+          "rowID": "3691",
+          "reference": "35:31",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「确实，安拉对于他的仆人，是彻知的、明察的。」"
+    },
+    "Q31-06": {
+      "verse": "35:31",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        253,
+        297
+      ],
+      "sourceArabic": "اللَّهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسَالَتَهُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "安拉是最知道要把自己的使命安置在什么地方的。",
+          "sha256": "b026673d7962c6c2f9b8cb62674f0b36b24fc95ebf4da52bb8293ce8bf3d22c0",
+          "range": [
+            45,
+            67
+          ],
+          "parentSHA256": "8b0f424c2a0cebeec753055032d854a0f33cab19ccb18baac1c654b3cbbe1740",
+          "priorReaderContainsText": true,
+          "rowID": "913",
+          "reference": "6:124",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/6",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「安拉是最知道要把自己的使命安置在什么地方的。」"
+    },
+    "Q32-01": {
+      "verse": "35:32",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        109,
+        176
+      ],
+      "sourceArabic": "ثُمَّ أَوْرَثْنَا الْكِتَابَ الَّذِينَ اصْطَفَيْنَا مِنْ عِبَادِنَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "随后，我使我所拣选的仆人继承这部经典",
+          "sha256": "05d2744cba0c842ef56e1dcd8ce3d0057c2b031ba6698121c38266dc8cfedd02",
+          "range": [
+            0,
+            18
+          ],
+          "parentSHA256": "fabdf7e52c85e78cfdad1d41b792d77788e594bd0f58b3d5ced78e0179b6cf3d",
+          "priorReaderContainsText": true,
+          "rowID": "3692",
+          "reference": "35:32",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「随后，我使我所拣选的仆人继承这部经典」"
+    },
+    "Q32-02": {
+      "verse": "35:32",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        24,
+        46
+      ],
+      "sourceArabic": "أَوْرَثْنَا الْكِتَابَ",
+      "selections": [
+        {
+          "edition": "quran_arabic_reading_example",
+          "reference": "35:32",
+          "text": "أَوْرَثْنَا الْكِتَابَ",
+          "sha256": "157dafbd3dd1d04d0987d4eb67546e3be52dc5899a4251709c91641e4475eb04",
+          "parentSHA256": "5fda7d3a25539f7fad38e40799a73f6c707c7bd18deca9d971f7a31838eb7e01",
+          "range": [
+            24,
+            46
+          ],
+          "priorReaderContainsText": false,
+          "kind": "quoted-arabic-to-demonstrate-grammar",
+          "rowID": "35:32",
+          "sourceURL": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "scope": "Original grammatical element preserved because the clauses do not have the same word order in Chinese."
+        }
+      ],
+      "display": "「أَوْرَثْنَا الْكِتَابَ」"
+    },
+    "Q32-03": {
+      "verse": "35:32",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        84,
+        203
+      ],
+      "sourceArabic": "فَخَلَفَ مِنْ بَعْدِهِمْ خَلْفٌ وَرِثُوا الْكِتَابَ يَأْخُذُونَ عَرَضَ هَٰذَا الْأَدْنَىٰ وَيَقُولُونَ سَيُغْفَرُ لَنَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "在他们死亡之后，有不肖的后裔代替他们而继承了天经，那些后裔攫取今世浮利，还说：“我们将蒙饶恕。”",
+          "sha256": "594b2aa9d4b740bd5fc6120932e60472cb9a1d04e1c56a606e5c914780806472",
+          "range": [
+            0,
+            48
+          ],
+          "parentSHA256": "ad24044d50b201eadc6151e1804ca602aa398ac016e58a21e1c81df7b0d3b3a8",
+          "priorReaderContainsText": false,
+          "rowID": "1123",
+          "reference": "7:169",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/7",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在他们死亡之后，有不肖的后裔代替他们而继承了天经，那些后裔攫取今世浮利，还说：“我们将蒙饶恕。”」"
+    },
+    "S32-01": {
+      "verse": "35:32",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        451,
+        497
+      ],
+      "sourceArabic": "إن الله يرفع بهذا الكتاب أقوامًا ويضع به آخرين",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "reference": "Muslim 817a",
+          "text": "真主用这部经典抬高了一些人，贬低了另外一些人。",
+          "sha256": "89f7471b6126d61fe2fb5abc2d89c9d5f600f2a120a368237efee7fbeb568628",
+          "parentSHA256": "453c408de02681cd91fe4a3edccf3f59c25257f5a6c8dedda6f403499cd04873",
+          "range": [
+            32,
+            55
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "10119",
+          "sourceURL": "https://hadeethenc.com/zh/browse/hadith/10119",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "be90968ee73971db3f5c9f35694a0039df2700163b781a9f620311921036c3b4",
+          "publisherGrading": "[健全的圣训]",
+          "scope": "Corresponding selected clause only."
+        }
+      ],
+      "display": "「真主用这部经典抬高了一些人，贬低了另外一些人。」"
+    },
+    "Q32-04": {
+      "verse": "35:32",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        99,
+        201
+      ],
+      "sourceArabic": "فَمِنْهُمْ ظَالِمٌ لِنَفْسِهِ وَمِنْهُمْ مُقْتَصِدٌ وَمِنْهُمْ سَابِقٌ بِالْخَيْرَاتِ بِإِذْنِ اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他们中有人亏待自己，有人持守中道，也有人凭安拉的许可，在善行上走在前列。",
+          "sha256": "0739404b740dbd95d6ff0278f8f29d2db5cb968ad02764bc34f6c89446ccaf10",
+          "range": [
+            19,
+            55
+          ],
+          "parentSHA256": "fabdf7e52c85e78cfdad1d41b792d77788e594bd0f58b3d5ced78e0179b6cf3d",
+          "priorReaderContainsText": true,
+          "rowID": "3692",
+          "reference": "35:32",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他们中有人亏待自己，有人持守中道，也有人凭安拉的许可，在善行上走在前列。」"
+    },
+    "Q32-05": {
+      "verse": "35:32",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        198,
+        261
+      ],
+      "sourceArabic": "أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَسَالَتْ أَوْدِيَةٌ بِقَدَرِهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "他从天上降下雨水，一切沟壑就尽量流行。",
+          "sha256": "2ccfe3f1e237a8050b3be0b3379fe8b8211167eb251453b3058d794dfbe0b504",
+          "range": [
+            0,
+            19
+          ],
+          "parentSHA256": "0157ce63c1926ab2017b18394c66270a8ed2e57b3e369c1eb676819384b096ab",
+          "priorReaderContainsText": false,
+          "rowID": "1724",
+          "reference": "13:17",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/13",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他从天上降下雨水，一切沟壑就尽量流行。」"
+    },
+    "Q32-06": {
+      "verse": "35:32",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        312,
+        342
+      ],
+      "sourceArabic": "جَنَّاتُ عَدْنٍ يَدْخُلُونَهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "常住的乐园；他们将进入它",
+          "sha256": "fc399e11922a327e012b17c7b14054b35147ff5578ea533adf1ba5873e03ff1a",
+          "range": [
+            0,
+            12
+          ],
+          "parentSHA256": "6e6c4055a949240a36f1fee788c3f4ec36990b8ef827eb2a485a1a68bfc401d4",
+          "priorReaderContainsText": true,
+          "rowID": "3693",
+          "reference": "35:33",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「常住的乐园；他们将进入它」"
+    },
+    "Q32-07": {
+      "verse": "35:32",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        448,
+        462
+      ],
+      "sourceArabic": "يَدْخُلُونَهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他们将进入它",
+          "sha256": "36695dd065ce5c5488741298cb83aabf28b1215816735889cd1c0aa81e3f2470",
+          "range": [
+            6,
+            12
+          ],
+          "parentSHA256": "6e6c4055a949240a36f1fee788c3f4ec36990b8ef827eb2a485a1a68bfc401d4",
+          "priorReaderContainsText": true,
+          "rowID": "3693",
+          "reference": "35:33",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他们将进入它」"
+    },
+    "Q32-08": {
+      "verse": "35:32",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        36,
+        52
+      ],
+      "sourceArabic": "بِإِذْنِ اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "凭安拉的许可",
+          "sha256": "b989950d2aa065abd71ec95877611e9075008b1aaf6da7ea91fa45ac4dfdbc3b",
+          "range": [
+            39,
+            45
+          ],
+          "parentSHA256": "fabdf7e52c85e78cfdad1d41b792d77788e594bd0f58b3d5ced78e0179b6cf3d",
+          "priorReaderContainsText": true,
+          "rowID": "3692",
+          "reference": "35:32",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「凭安拉的许可」"
+    },
+    "Q32-09": {
+      "verse": "35:32",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        246,
+        304
+      ],
+      "sourceArabic": "وَالسَّابِقُونَ السَّابِقُونَ ۝ أُولَٰئِكَ الْمُقَرَّبُونَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "最先〔行善〕者，是最先〔入乐园〕的人。",
+          "sha256": "ab3db7bb80b2feed0e9188faac6a69f7dfd99ad578ab5ad0e8e99fbe101fb3a6",
+          "range": [
+            0,
+            19
+          ],
+          "parentSHA256": "ab3db7bb80b2feed0e9188faac6a69f7dfd99ad578ab5ad0e8e99fbe101fb3a6",
+          "priorReaderContainsText": false,
+          "rowID": "4989",
+          "reference": "56:10",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/56",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "这等人，确是受接近的人。",
+          "sha256": "78490ad747b6cdfa20b984cb7204125f43ce267aaa188b185490735e85ea79c0",
+          "range": [
+            0,
+            12
+          ],
+          "parentSHA256": "78490ad747b6cdfa20b984cb7204125f43ce267aaa188b185490735e85ea79c0",
+          "priorReaderContainsText": false,
+          "rowID": "4990",
+          "reference": "56:11",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/56",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「最先〔行善〕者，是最先〔入乐园〕的人。这等人，确是受接近的人。」"
+    },
+    "S32-02": {
+      "verse": "35:32",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        160,
+        191
+      ],
+      "sourceArabic": "لا يزال لسانك رطبًا من ذكر الله",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "reference": "Tirmidhī 3375",
+          "text": "让你的舌头因记念安拉而常常润湿。",
+          "sha256": "0d234797cec5cd31ca40e76b5584bccf74551746bdea948ffd4687d5eb9d0827",
+          "parentSHA256": "f3d61ce5d0652e5492ab7638a47e85e92ebf49b7681226c22062001c26340e63",
+          "range": [
+            102,
+            118
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "66541",
+          "sourceURL": "https://hadeethenc.com/zh/browse/hadith/66541",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "0479bff917aba552f4c69f005a9a210bc95fcecc59103fdc9d63649a6f73e507",
+          "publisherGrading": "[正确的]",
+          "scope": "Only shared moist-tongue answer; different question formulations in the parallel narrations."
+        }
+      ],
+      "display": "「让你的舌头因记念安拉而常常润湿。」"
+    },
+    "Q32-10": {
+      "verse": "35:32",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        15,
+        48
+      ],
+      "sourceArabic": "ذَٰلِكَ هُوَ الْفَضْلُ الْكَبِيرُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "那确是重大的恩典。",
+          "sha256": "10597cd828d11e562adabe59e8acd17fbaacacb1e30daa4e5ceb58b275597a97",
+          "range": [
+            55,
+            64
+          ],
+          "parentSHA256": "fabdf7e52c85e78cfdad1d41b792d77788e594bd0f58b3d5ced78e0179b6cf3d",
+          "priorReaderContainsText": true,
+          "rowID": "3692",
+          "reference": "35:32",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「那确是重大的恩典。」"
+    },
+    "Q33-01": {
+      "verse": "35:33",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        84,
+        114
+      ],
+      "sourceArabic": "جَنَّاتُ عَدْنٍ يَدْخُلُونَهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "常住的乐园；他们将进入它",
+          "sha256": "fc399e11922a327e012b17c7b14054b35147ff5578ea533adf1ba5873e03ff1a",
+          "range": [
+            0,
+            12
+          ],
+          "parentSHA256": "6e6c4055a949240a36f1fee788c3f4ec36990b8ef827eb2a485a1a68bfc401d4",
+          "priorReaderContainsText": true,
+          "rowID": "3693",
+          "reference": "35:33",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「常住的乐园；他们将进入它」"
+    },
+    "Q33-02": {
+      "verse": "35:33",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        534,
+        630
+      ],
+      "sourceArabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُمْ بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "自己归信，子孙也跟着归信者，我将使他们的子孙与他们同级",
+          "sha256": "d029eb994a4c6d74f4b471b41637b9dbfae403b3f616a6e4d0ac7c07aed7a9e0",
+          "range": [
+            0,
+            27
+          ],
+          "parentSHA256": "bf349b841f83c2882c4a6ffef2bcaf8f90c2e2dc8878bdfb45e314bc424ea06f",
+          "priorReaderContainsText": false,
+          "rowID": "4756",
+          "reference": "52:21",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/52",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「自己归信，子孙也跟着归信者，我将使他们的子孙与他们同级」"
+    },
+    "Q33-03": {
+      "verse": "35:33",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        159,
+        219
+      ],
+      "sourceArabic": "لَا يَمَسُّنَا فِيهَا نَصَبٌ وَلَا يَمَسُّنَا فِيهَا لُغُوبٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "在那里，我们既不会遭受疲惫，也不会感到困乏。",
+          "sha256": "e5c79a01b109d6db5e529f3a1123f6666a77f58c6cf7dc227113a25392cd79c2",
+          "range": [
+            20,
+            42
+          ],
+          "parentSHA256": "fc95b9ecfa617d68708feec958fd09184ff7ae450faa521ea023b22ba1a6e849",
+          "priorReaderContainsText": true,
+          "rowID": "3695",
+          "reference": "35:35",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在那里，我们既不会遭受疲惫，也不会感到困乏。」"
+    },
+    "Q33-04": {
+      "verse": "35:33",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        118,
+        204
+      ],
+      "sourceArabic": "يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِنْ ذَهَبٍ وَلُؤْلُؤًا وَلِبَاسُهُمْ فِيهَا حَرِيرٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "在那里，他们将佩戴黄金与珍珠手镯，他们在其中的衣着是丝绸。",
+          "sha256": "f11fedc6ffb95a4382cdbb51d7860f03b2395a0625d285f1704e599b3123d782",
+          "range": [
+            13,
+            42
+          ],
+          "parentSHA256": "6e6c4055a949240a36f1fee788c3f4ec36990b8ef827eb2a485a1a68bfc401d4",
+          "priorReaderContainsText": true,
+          "rowID": "3693",
+          "reference": "35:33",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在那里，他们将佩戴黄金与珍珠手镯，他们在其中的衣着是丝绸。」"
+    },
+    "Q33-05": {
+      "verse": "35:33",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        202,
+        240
+      ],
+      "sourceArabic": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "你应当奉你的养主——创造者的名义而宣读",
+          "sha256": "b87515aa03e16d31ad6698c68df545f7a694bc6453275b81f9f8448b5d5490d3",
+          "range": [
+            0,
+            19
+          ],
+          "parentSHA256": "f0ff47dda48dea14cd8b940a3c32299313e6578e73bc5d4be98db21150c1d627",
+          "priorReaderContainsText": true,
+          "rowID": "6107",
+          "reference": "96:1",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/96",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你应当奉你的养主——创造者的名义而宣读」"
+    },
+    "Q33-06": {
+      "verse": "35:33",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        262,
+        321
+      ],
+      "sourceArabic": "يَا أَيُّهَا الْمُزَّمِّلُ ۝ قُمِ اللَّيْلَ إِلَّا قَلِيلًا",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "披衣的人啊！",
+          "sha256": "fec32a02aad6f59f98d6c936c5256ee25830c66d37717dfedab45343149f2dd5",
+          "range": [
+            0,
+            6
+          ],
+          "parentSHA256": "fec32a02aad6f59f98d6c936c5256ee25830c66d37717dfedab45343149f2dd5",
+          "priorReaderContainsText": false,
+          "rowID": "5476",
+          "reference": "73:1",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/73",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "你应当在夜间礼拜，除开不多的时间",
+          "sha256": "92f6e731c32873c2ba58980cc0862ba4f753d90e0e9020ac7a9fb17680f8fb33",
+          "range": [
+            0,
+            16
+          ],
+          "parentSHA256": "da1bcd8211a8aa6fb0b8ef510eb81439346ba91775d96477acea5c2d1d107e29",
+          "priorReaderContainsText": false,
+          "rowID": "5477",
+          "reference": "73:2",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/73",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「披衣的人啊！你应当在夜间礼拜，除开不多的时间」"
+    },
+    "Q33-07": {
+      "verse": "35:33",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        346,
+        390
+      ],
+      "sourceArabic": "يَا أَيُّهَا الْمُدَّثِّرُ ۝ قُمْ فَأَنْذِرْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "盖被的人啊！",
+          "sha256": "447dc6b2faa075c027b888d848c6141eb08608ebe4ce2573c582942f23bf244f",
+          "range": [
+            0,
+            6
+          ],
+          "parentSHA256": "447dc6b2faa075c027b888d848c6141eb08608ebe4ce2573c582942f23bf244f",
+          "priorReaderContainsText": false,
+          "rowID": "5496",
+          "reference": "74:1",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/74",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "你应当起来，你应当警告",
+          "sha256": "ee622e07795800f707177a10b45144f15ef48614e0daac530e71da42598c1c3e",
+          "range": [
+            0,
+            11
+          ],
+          "parentSHA256": "2451c1e4ef946a1e4f9d857cadf7fa92d22b9463aa1c83b98790e6d2147b554d",
+          "priorReaderContainsText": true,
+          "rowID": "5497",
+          "reference": "74:2",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/74",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「盖被的人啊！你应当起来，你应当警告」"
+    },
+    "S33-01": {
+      "verse": "35:33",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        99,
+        123
+      ],
+      "sourceArabic": "الأنصار شعار والناس دثار",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "reference": "Bukhārī 4330",
+          "text": "辅士们是内辅，其他人是外助。",
+          "sha256": "2d86291ec31e0a46790f215c8340b84f04c696edcf944c718bef4beaf1acc728",
+          "parentSHA256": "bcda82dc167d286963f48d5f15724af242db5d6fe0189082a8a46ec1ae2c6a24",
+          "range": [
+            390,
+            404
+          ],
+          "priorReaderContainsText": false,
+          "kind": "published-hadith",
+          "rowID": "4458",
+          "sourceURL": "https://hadeethenc.com/zh/browse/hadith/4458",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "7027d86318d1e82a334b3ab82fcb1dfb783dfd29eb67c759699977a500dc3594",
+          "publisherGrading": "[健全的圣训]",
+          "scope": "The publisher renders the clothing metaphor by its relational meaning. The Chinese commentary explains the Arabic clothing image outside the selected quotation."
+        }
+      ],
+      "display": "「辅士们是内辅，其他人是外助。」"
+    },
+    "S33-02": {
+      "verse": "35:33",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        119,
+        141
+      ],
+      "sourceArabic": "ذهب أهل الدثور بالأجور",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "reference": "Muslim 1006",
+          "text": "富人们都已把报酬占去了！",
+          "sha256": "8030236a57e256c311eb5d86e19a94173cbcab0ed09bd457d23a950131cfdd4a",
+          "parentSHA256": "1aafe5232654d000bbb39d4531c1ea61c19187b0a744abf4d98a69e7c3a86506",
+          "range": [
+            62,
+            74
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "4558",
+          "sourceURL": "https://hadeethenc.com/zh/browse/hadith/4558",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "04fcff4f2d3ab242dbd7a23dde7630539feeb2fb95d8ef609a7749f3e4eb4523",
+          "publisherGrading": "[正确的]",
+          "scope": "Corresponding selected clause only."
+        }
+      ],
+      "display": "「富人们都已把报酬占去了！」"
+    },
+    "Q33-08": {
+      "verse": "35:33",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        90,
+        259
+      ],
+      "sourceArabic": "وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ تُرِيدُ زِينَةَ الْحَيَاةِ الدُّنْيَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "在早晨和晚夕祈祷自己的养主而求其喜悦者，你应当耐心地和他们在一起，不要藐视他们，而求今世生活的浮华。",
+          "sha256": "da6a096ed376d7ec1c8e6ca36e1f77212b8d447d1ac4c47b33bad1c4a01d43d4",
+          "range": [
+            0,
+            50
+          ],
+          "parentSHA256": "c109f30a64b5d90bf8057681d98e0eb5bdda796df7d665f98d3725ccc34b19af",
+          "priorReaderContainsText": false,
+          "rowID": "2168",
+          "reference": "18:28",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/18",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在早晨和晚夕祈祷自己的养主而求其喜悦者，你应当耐心地和他们在一起，不要藐视他们，而求今世生活的浮华。」"
+    },
+    "Q34-01": {
+      "verse": "35:34",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        47,
+        108
+      ],
+      "sourceArabic": "وَقَالُوا الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他们将说：“一切赞颂，全归安拉！他已替我们消除了忧愁。",
+          "sha256": "66ae4b3e18afde9194c5a484e713b88899bdda8f5df2d5c2fca310947f275015",
+          "range": [
+            0,
+            27
+          ],
+          "parentSHA256": "bc8fa4136b30bc1e07e8ddbb5cd855943c0f02d71c90553365836bc6412367ff",
+          "priorReaderContainsText": true,
+          "rowID": "3694",
+          "reference": "35:34",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他们将说：“一切赞颂，全归安拉！他已替我们消除了忧愁。”」"
+    },
+    "Q34-02": {
+      "verse": "35:34",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        315,
+        330
+      ],
+      "sourceArabic": "أَذْهَبَ عَنَّا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "替我们消除",
+          "sha256": "6e6749739311183ab71e9ebb0421f7ea54dd15128946c656ec0859b22ede3216",
+          "range": [
+            18,
+            23
+          ],
+          "parentSHA256": "bc8fa4136b30bc1e07e8ddbb5cd855943c0f02d71c90553365836bc6412367ff",
+          "priorReaderContainsText": true,
+          "rowID": "3694",
+          "reference": "35:34",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「替我们消除」"
+    },
+    "Q34-03": {
+      "verse": "35:34",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        195,
+        348
+      ],
+      "sourceArabic": "وَالَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًا وَقِيَامًا ۝ وَالَّذِينَ يَقُولُونَ رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "他们为他们的养主而通宵叩头和肃立；",
+          "sha256": "4f3b304299e27c4b89994306031df61281225fd5b141e7f9e1f9a9deb226699e",
+          "range": [
+            0,
+            17
+          ],
+          "parentSHA256": "4f3b304299e27c4b89994306031df61281225fd5b141e7f9e1f9a9deb226699e",
+          "priorReaderContainsText": false,
+          "rowID": "2919",
+          "reference": "25:64",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/25",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "他们常说：“我们的养主啊！求你为我们避开火狱的刑罚。火狱的刑罚确是令人非常痛苦的",
+          "sha256": "e7db014ccb130f361bd00637ceda35dd3a11f1afab51e0a8991de1bf7902bd46",
+          "range": [
+            0,
+            40
+          ],
+          "parentSHA256": "325a3ee9b1bd67737d324b9c09598c4f1058de83f8e1dbfd517a1a43b8ad2d58",
+          "priorReaderContainsText": false,
+          "rowID": "2920",
+          "reference": "25:65",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/25",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他们为他们的养主而通宵叩头和肃立；他们常说：“我们的养主啊！求你为我们避开火狱的刑罚。火狱的刑罚确是令人非常痛苦的”」"
+    },
+    "S34-01": {
+      "verse": "35:34",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        223,
+        287
+      ],
+      "sourceArabic": "اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحَزْن إذا شئت سهلًا",
+      "selections": [
+        {
+          "edition": "iman_zh_from_cited_arabic",
+          "kind": "project-hadith-rendering",
+          "reference": "Ibn Ḥibbān 974",
+          "text": "安拉啊！除你使之容易的之外，没有容易的事；只要你意欲，你便使艰难变得容易。",
+          "sha256": "cff858b7c108cd8f2dfa441d83fa27b969689fff6b1ca98d9033d41dcb666d67",
+          "range": null,
+          "sourceArabic": "اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحَزْن إذا شئت سهلًا",
+          "priorReaderContainsText": true,
+          "priorReaderSHA256": "ef3264aa16fcd99ecaa78dc209f35513ffe7254759135cbad63cd5ae33144253",
+          "sourceURL": "https://hadis.uk/saxix-ibn-xibban-xadis-974/88333/",
+          "parentArchiveSHA256": "8c34093ec5568a0a54eb321bbd12a328ddfb743b358199299903357041943817",
+          "arabicParentSHA256": "5fe77c342722347c32537503bc9d2faa4fc2d029c99cb3048774d63dbb725e80",
+          "arabicWitnessText": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ سَهْلًا إِذَا شِئْتَ",
+          "arabicWitnessRange": [
+            392,
+            493
+          ],
+          "arabicWitnessSHA256": "82cb6ef733fdc2a96b1aa5756ffcb5127c4c17121300db40316a7c46edc47281",
+          "witnessScope": "Anas. Two clauses. The source orders the conditional after the result in clause two; same meaning as in the owner wording. الْحَزْن means difficult, originally rough ground. The source credits Shuʿayb al-Arnaʾūṭ with grading this chain authentic. Russian is a separately identified project rendering."
+        }
+      ],
+      "display": "「安拉啊！除你使之容易的之外，没有容易的事；只要你意欲，你便使艰难变得容易。」"
+    },
+    "Q34-04": {
+      "verse": "35:34",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        156,
+        197
+      ],
+      "sourceArabic": "إِنَّ الَّذِينَ يَتْلُونَ كِتَابَ اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "确实，那些诵读安拉经典的人",
+          "sha256": "0bbd412d8cbe434756aeb848516575790eb9b3ddb6a31eac99257eb032656491",
+          "range": [
+            0,
+            13
+          ],
+          "parentSHA256": "37537d0ffda191b9d27fa8efc20900fee12a1a8c176ea8c13791f0bdfaa667ab",
+          "priorReaderContainsText": true,
+          "rowID": "3689",
+          "reference": "35:29",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「确实，那些诵读安拉经典的人」"
+    },
+    "Q34-05": {
+      "verse": "35:34",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        419,
+        483
+      ],
+      "sourceArabic": "إِنَّ نَاشِئَةَ اللَّيْلِ هِيَ أَشَدُّ وَطْئًا وَأَقْوَمُ قِيلًا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "reference": "73:6",
+          "text": "夜间起身礼拜，确是更能专注于心，也更适于诵读。",
+          "sha256": "f8262788dd3220f55c31d717d667dc43b64ba5e2e87ceb17f6cbab7b2eaa8e19",
+          "parentSHA256": "f8262788dd3220f55c31d717d667dc43b64ba5e2e87ceb17f6cbab7b2eaa8e19",
+          "range": [
+            0,
+            23
+          ],
+          "priorReaderContainsText": false,
+          "kind": "published-quran",
+          "rowID": "5481",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "sourceURL": "https://quranenc.com/api/v1/translation/aya/chinese_suliman_modern/73/6",
+          "parentArchiveSHA256": "9458eb40a26af4dc860e8fb784a65f0700ee982b34b98534b03bf01bfcb7e739",
+          "publisherFootnotes": {},
+          "scopedNotes": {},
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "「夜间起身礼拜，确是更能专注于心，也更适于诵读。」"
+    },
+    "Q34-06": {
+      "verse": "35:34",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        104,
+        149
+      ],
+      "sourceArabic": "يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "用吉祥的橄榄油燃着那盏明灯",
+          "sha256": "eef205559c0ed6736f270e126a44a9634012324078bc378d86bffc2161a64ed3",
+          "range": [
+            57,
+            70
+          ],
+          "parentSHA256": "00b8fd3c66f0297c7fb71de124e222024ff197d51b9092629a6fae64b0bb92bf",
+          "priorReaderContainsText": false,
+          "rowID": "2826",
+          "reference": "24:35",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/24",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「用吉祥的橄榄油燃着那盏明灯」"
+    },
+    "Q34-07": {
+      "verse": "35:34",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        281,
+        377
+      ],
+      "sourceArabic": "وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُمْ بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "自己归信，子孙也跟着归信者，我将使他们的子孙与他们同级",
+          "sha256": "d029eb994a4c6d74f4b471b41637b9dbfae403b3f616a6e4d0ac7c07aed7a9e0",
+          "range": [
+            0,
+            27
+          ],
+          "parentSHA256": "bf349b841f83c2882c4a6ffef2bcaf8f90c2e2dc8878bdfb45e314bc424ea06f",
+          "priorReaderContainsText": false,
+          "rowID": "4756",
+          "reference": "52:21",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/52",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「自己归信，子孙也跟着归信者，我将使他们的子孙与他们同级」"
+    },
+    "S34-02": {
+      "verse": "35:34",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        183,
+        210
+      ],
+      "sourceArabic": "إني حرمت الجنة على الكافرين",
+      "selections": [
+        {
+          "edition": "bukhari_zh_qi_2008",
+          "reference": "Bukhārī 3350",
+          "text": "我绝不让不归信的人进入乐园。",
+          "sha256": "305c3989c92d10e50053e707e0b1a9f511d32c60b486c430c12ef8e9482e83f4",
+          "parentSHA256": "305c3989c92d10e50053e707e0b1a9f511d32c60b486c430c12ef8e9482e83f4",
+          "range": [
+            0,
+            14
+          ],
+          "priorReaderContainsText": false,
+          "kind": "published-hadith",
+          "rowID": "3350",
+          "printedPage": 286,
+          "pdfPage": 811,
+          "pageImageSHA256": "d9b7c27b64aef47c5ff20afbf076fd983c5d6626c9ab74a8526ac664d212159e",
+          "parentArchiveSHA256": "39f414a6f49217be28aeeff0e0dc711fa01d89ab0874ce0207a22e284c7d500e",
+          "scope": "Range relative to the visually checked transcription of the selected printed clause; the entire page and archive are pinned separately.",
+          "sourceURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh-582842-full-sahih-albukhari.pdf#page=811"
+        }
+      ],
+      "display": "「我绝不让不归信的人进入乐园。」"
+    },
+    "S34-03": {
+      "verse": "35:34",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        234,
+        282
+      ],
+      "sourceArabic": "لا والله يا رب، ما مر بي بؤس قط، ولا رأيت شدة قط",
+      "selections": [
+        {
+          "edition": "iman_zh_from_cited_arabic",
+          "kind": "project-hadith-rendering",
+          "reference": "Muslim 2807",
+          "text": "不，以安拉发誓，我的主啊！我从未遭受任何苦难，也从未见过任何艰辛。",
+          "sha256": "77cbe00f81978bf92e94d98a7c382c3daedadebdea68e0fcaba6f01c779fe10a",
+          "range": null,
+          "sourceArabic": "لا والله يا رب، ما مر بي بؤس قط، ولا رأيت شدة قط",
+          "priorReaderContainsText": true,
+          "priorReaderSHA256": "ef3264aa16fcd99ecaa78dc209f35513ffe7254759135cbad63cd5ae33144253",
+          "sourceURL": "https://sunnah.com/muslim:2807",
+          "pairedArabicParentSHA256": "05668b11dc1dbcb27b90f9fe9abe665c0622e1cf045aab4f9570acfcf8c9b069",
+          "scope": "Second person in the Muslim narration, who experienced great hardship and is dipped once in Paradise; his sworn reply only."
+        }
+      ],
+      "display": "「不，以安拉发誓，我的主啊！我从未遭受任何苦难，也从未见过任何艰辛。」"
+    },
+    "Q34-08": {
+      "verse": "35:34",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        86,
+        118
+      ],
+      "sourceArabic": "إِنَّ رَبَّنَا لَغَفُورٌ شَكُورٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "我们的养主确是至赦的、善于酬谢的。",
+          "sha256": "2946355530b60300acc555bd538b1c8a256dc061e5cedfcb1cd6f0c5c494a866",
+          "range": [
+            27,
+            44
+          ],
+          "parentSHA256": "bc8fa4136b30bc1e07e8ddbb5cd855943c0f02d71c90553365836bc6412367ff",
+          "priorReaderContainsText": true,
+          "rowID": "3694",
+          "reference": "35:34",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我们的养主确是至赦的、善于酬谢的。」"
+    },
+    "Q34-09": {
+      "verse": "35:34",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        399,
+        478
+      ],
+      "sourceArabic": "لِيُوَفِّيَهُمْ أُجُورَهُمْ وَيَزِيدَهُمْ مِنْ فَضْلِهِ إِنَّهُ غَفُورٌ شَكُورٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "为的是使他完全报偿他们的报酬，并从他的恩惠中给他们增加赏赐。确实，他是至赦的、善于酬谢的。",
+          "sha256": "6a51edcebe68d0bdc973f907af913fb0bc7d9085e427e3222c11c65a030c9354",
+          "range": [
+            0,
+            45
+          ],
+          "parentSHA256": "6a51edcebe68d0bdc973f907af913fb0bc7d9085e427e3222c11c65a030c9354",
+          "priorReaderContainsText": true,
+          "rowID": "3690",
+          "reference": "35:30",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「为的是使他完全报偿他们的报酬，并从他的恩惠中给他们增加赏赐。确实，他是至赦的、善于酬谢的。」"
+    },
+    "Q35-01": {
+      "verse": "35:35",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        36,
+        87
+      ],
+      "sourceArabic": "الَّذِي أَحَلَّنَا دَارَ الْمُقَامَةِ مِنْ فَضْلِهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他凭借自己的恩惠，使我们居于永恒的居所",
+          "sha256": "12767b28455b7e0095ba3eed284419268030cd3d32816a2e3bc60646112b660d",
+          "range": [
+            0,
+            19
+          ],
+          "parentSHA256": "fc95b9ecfa617d68708feec958fd09184ff7ae450faa521ea023b22ba1a6e849",
+          "priorReaderContainsText": true,
+          "rowID": "3695",
+          "reference": "35:35",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他凭借自己的恩惠，使我们居于永恒的居所」"
+    },
+    "Q35-02": {
+      "verse": "35:35",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        157,
+        206
+      ],
+      "sourceArabic": "كَمَا أَخْرَجَكَ رَبُّكَ مِنْ بَيْتِكَ بِالْحَقِّ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "这正如你的养主本真理而使你从你家中出去",
+          "sha256": "fdfa984964527e94a15fdca89ec8feae508839f5e300cb680eea2aba55f4d1a8",
+          "range": [
+            0,
+            19
+          ],
+          "parentSHA256": "858a2ea9d9fd14f2ca41532c38ce48ad06a4f90d098f47e57219110efd9d3bc6",
+          "priorReaderContainsText": true,
+          "rowID": "1165",
+          "reference": "8:5",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/8",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「这正如你的养主本真理而使你从你家中出去」"
+    },
+    "Q35-03": {
+      "verse": "35:35",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        257,
+        333
+      ],
+      "sourceArabic": "وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ الْمُؤْمِنِينَ مَقَاعِدَ لِلْقِتَالِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "当时，你在早晨从家里出去，把信士们布置在阵地上。",
+          "sha256": "7ba45bdea3345486a2f028d33af88a47ed9a9d032d22f81b72803df49e21546d",
+          "range": [
+            0,
+            24
+          ],
+          "parentSHA256": "0028bdfc9f0cf4b501c5c64a0b0141dd8761b421b1aaab6135d33c07384264e0",
+          "priorReaderContainsText": true,
+          "rowID": "414",
+          "reference": "3:121",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/3",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「当时，你在早晨从家里出去，把信士们布置在阵地上。」"
+    },
+    "Q35-04": {
+      "verse": "35:35",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        38,
+        168
+      ],
+      "sourceArabic": "وَمَنْ يَخْرُجْ مِنْ بَيْتِهِ مُهَاجِرًا إِلَى اللَّهِ وَرَسُولِهِ ثُمَّ يُدْرِكْهُ الْمَوْتُ فَقَدْ وَقَعَ أَجْرُهُ عَلَى اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "谁从家中出走，欲迁至安拉和他的使者那里，而中途死亡，安拉必报酬谁。",
+          "sha256": "60a604ddd8b8138bf5f9ce7916e71d90bd3916cd4c257fbb37bde36dd761eb46",
+          "range": [
+            27,
+            60
+          ],
+          "parentSHA256": "a397b32109452ff9050c8c84430dc0ccfdb62a042acc56a41c85c7e68e285ff9",
+          "priorReaderContainsText": true,
+          "rowID": "593",
+          "reference": "4:100",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/4",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「谁从家中出走，欲迁至安拉和他的使者那里，而中途死亡，安拉必报酬谁。」"
+    },
+    "S35-01": {
+      "verse": "35:35",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        200,
+        225
+      ],
+      "sourceArabic": "ومن يهاجر إلى الله ورسوله",
+      "selections": [
+        {
+          "edition": "owner_arabic_example",
+          "kind": "commentator-language-example",
+          "reference": "Counterfactual wording without the mention of leaving home",
+          "text": "谁为了安拉和他的使者而迁徙",
+          "sha256": "360552bc0096b99bd294ad5e50778c9645e79f3a476e96e22ab4ed0b1a97875d",
+          "range": null,
+          "sourceArabic": "ومن يهاجر إلى الله ورسوله"
+        }
+      ],
+      "display": "「谁为了安拉和他的使者而迁徙」"
+    },
+    "Q35-05": {
+      "verse": "35:35",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        110,
+        170
+      ],
+      "sourceArabic": "لَا يَمَسُّنَا فِيهَا نَصَبٌ وَلَا يَمَسُّنَا فِيهَا لُغُوبٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "在那里，我们既不会遭受疲惫，也不会感到困乏。",
+          "sha256": "e5c79a01b109d6db5e529f3a1123f6666a77f58c6cf7dc227113a25392cd79c2",
+          "range": [
+            20,
+            42
+          ],
+          "parentSHA256": "fc95b9ecfa617d68708feec958fd09184ff7ae450faa521ea023b22ba1a6e849",
+          "priorReaderContainsText": true,
+          "rowID": "3695",
+          "reference": "35:35",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在那里，我们既不会遭受疲惫，也不会感到困乏。」"
+    },
+    "Q35-06": {
+      "verse": "35:35",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        84,
+        110
+      ],
+      "sourceArabic": "فَإِذَا فَرَغْتَ فَانْصَبْ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "当你的事务完毕时，你应当勤劳",
+          "sha256": "5dfbb98ef8e1cf79049c6b1624b2c5cc284d271d1666b04a4d0c190d9fe5eba4",
+          "range": [
+            0,
+            14
+          ],
+          "parentSHA256": "56c975f979da8cbcf0ec6f5169778b8f19e57204c1fbe11d2f492dc295cc34bf",
+          "priorReaderContainsText": true,
+          "rowID": "6097",
+          "reference": "94:7",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/94",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「当你的事务完毕时，你应当勤劳」"
+    },
+    "Q35-07": {
+      "verse": "35:35",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        152,
+        180
+      ],
+      "sourceArabic": "لَا يَمَسُّنَا فِيهَا نَصَبٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "我们既不会遭受疲惫",
+          "sha256": "b000364fc554c27ab27e550356387bd9861e2bdc7b1e037cd2e632c13449114a",
+          "range": [
+            24,
+            33
+          ],
+          "parentSHA256": "fc95b9ecfa617d68708feec958fd09184ff7ae450faa521ea023b22ba1a6e849",
+          "priorReaderContainsText": true,
+          "rowID": "3695",
+          "reference": "35:35",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我们既不会遭受疲惫」"
+    },
+    "S35-02": {
+      "verse": "35:35",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        302,
+        349
+      ],
+      "sourceArabic": "نعمتان مغبون فيهما كثير من الناس: الصحة والفراغ",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "reference": "Bukhārī 6412",
+          "text": "两种恩典，许多人在其中是亏损的：健康与空闲。",
+          "sha256": "b18cc55a1cec0683ceb6b49a06881836a001debbea4fb7889b804fb8449715fa",
+          "parentSHA256": "b951fb84c1de250e21f25e46d46fe6deb2823cbf3766a19200cce0ab7100257a",
+          "range": [
+            30,
+            52
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "5449",
+          "sourceURL": "https://hadeethenc.com/zh/browse/hadith/5449",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "1fc33e8a6c8ed71b3eb12acfd18a9d1352224d6c0604dbd0f90334013d65d667",
+          "publisherGrading": "[正确的]",
+          "scope": "Corresponding selected clause only."
+        }
+      ],
+      "display": "「两种恩典，许多人在其中是亏损的：健康与空闲。」"
+    },
+    "Q35-08": {
+      "verse": "35:35",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        61,
+        74
+      ],
+      "sourceArabic": "مِنْ فَضْلِهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "凭借自己的恩惠",
+          "sha256": "73a19962d6111016ed8a1673596c4b732b033b2868eadb24d8a283a83f51e32b",
+          "range": [
+            1,
+            8
+          ],
+          "parentSHA256": "fc95b9ecfa617d68708feec958fd09184ff7ae450faa521ea023b22ba1a6e849",
+          "priorReaderContainsText": true,
+          "rowID": "3695",
+          "reference": "35:35",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「凭借自己的恩惠」"
+    },
+    "Q35-09": {
+      "verse": "35:35",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        161,
+        211
+      ],
+      "sourceArabic": "وَمِنْهُمْ سَابِقٌ بِالْخَيْرَاتِ بِإِذْنِ اللَّهِ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "也有人凭安拉的许可，在善行上走在前列。",
+          "sha256": "388921593c1c4fe79cdce071d478baffa615febff4b2d8aa8c9bbf30a6b1da70",
+          "range": [
+            36,
+            55
+          ],
+          "parentSHA256": "fabdf7e52c85e78cfdad1d41b792d77788e594bd0f58b3d5ced78e0179b6cf3d",
+          "priorReaderContainsText": true,
+          "rowID": "3692",
+          "reference": "35:32",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「也有人凭安拉的许可，在善行上走在前列。」"
+    },
+    "Q36-01": {
+      "verse": "35:36",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        63,
+        183
+      ],
+      "sourceArabic": "وَالَّذِينَ كَفَرُوا لَهُمْ نَارُ جَهَنَّمَ لَا يُقْضَىٰ عَلَيْهِمْ فَيَمُوتُوا وَلَا يُخَفَّفُ عَنْهُمْ مِنْ عَذَابِهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "至于那些否认的人，他们将遭受火狱之火；既不会被判死而死去，也不会减轻他们的刑罚。",
+          "sha256": "8e8f017393ee3e7fc1d103d0af21991545f3f646f3d656bc67f86cbb3bcb0b13",
+          "range": [
+            0,
+            40
+          ],
+          "parentSHA256": "c82bf6ab0fca63843d52401d5fe04ef26669e5d1932c1b7b684fcbe8eabb2563",
+          "priorReaderContainsText": true,
+          "rowID": "3696",
+          "reference": "35:36",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「至于那些否认的人，他们将遭受火狱之火；既不会被判死而死去，也不会减轻他们的刑罚。」"
+    },
+    "Q36-02": {
+      "verse": "35:36",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        203,
+        209
+      ],
+      "sourceArabic": "لَهُمْ",
+      "selections": [
+        {
+          "edition": "quran_arabic_reading_example",
+          "reference": "35:36",
+          "text": "لَهُمْ",
+          "sha256": "b77c7c33bc309ae415164ce1936ec5884432047058428fea3a0a8647a1825c16",
+          "parentSHA256": "2f327acfbae5207001e9064aac97ca99596bf84f47d4c24827ded1b1d5bf44fb",
+          "range": [
+            84,
+            90
+          ],
+          "priorReaderContainsText": false,
+          "kind": "quoted-arabic-to-demonstrate-grammar",
+          "rowID": "35:36",
+          "sourceURL": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "scope": "Original grammatical element preserved because the clauses do not have the same word order in Chinese."
+        }
+      ],
+      "display": "「لَهُمْ」"
+    },
+    "Q36-03": {
+      "verse": "35:36",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        121,
+        182
+      ],
+      "sourceArabic": "وَيَأْتِيهِ الْمَوْتُ مِنْ كُلِّ مَكَانٍ وَمَا هُوَ بِمَيِّتٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "死亡将从各处降临他，但他永不会死。",
+          "sha256": "f5177a82a622b64737e6ba5d0106e3192f5e9e98bed427a217a6431f285e98a9",
+          "range": [
+            14,
+            31
+          ],
+          "parentSHA256": "a717c470e5210ceb153cd0b4984841459f79ae44dcb2a4937c8a4d61c1d7a29c",
+          "priorReaderContainsText": true,
+          "rowID": "1767",
+          "reference": "14:17",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/14",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「死亡将从各处降临他，但他永不会死。」"
+    },
+    "Q36-04": {
+      "verse": "35:36",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        328,
+        404
+      ],
+      "sourceArabic": "وَنَادَوْا يَا مَالِكُ لِيَقْضِ عَلَيْنَا رَبُّكَ قَالَ إِنَّكُمْ مَاكِثُونَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "他们将喊叫说：“马立克啊！请你的养主处决我们吧！”他说：“你们必定要留在刑罚中。”",
+          "sha256": "e022bfb11cc9f7e9825e0e11665002b9f759d1589a5f80fa1ee60ea54635222d",
+          "range": [
+            0,
+            41
+          ],
+          "parentSHA256": "e022bfb11cc9f7e9825e0e11665002b9f759d1589a5f80fa1ee60ea54635222d",
+          "priorReaderContainsText": true,
+          "rowID": "4402",
+          "reference": "43:77",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/43",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他们将喊叫说：“马立克啊！请你的养主处决我们吧！”他说：“你们必定要留在刑罚中。”」"
+    },
+    "Q36-05": {
+      "verse": "35:36",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        514,
+        554
+      ],
+      "sourceArabic": "وَلَا يُخَفَّفُ عَنْهُمْ مِنْ عَذَابِهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "也不会减轻他们的刑罚。",
+          "sha256": "854b12123d49dcab30dde1b5f79681fc1cd9fc234089e5fbc8f0c9824680c389",
+          "range": [
+            29,
+            40
+          ],
+          "parentSHA256": "c82bf6ab0fca63843d52401d5fe04ef26669e5d1932c1b7b684fcbe8eabb2563",
+          "priorReaderContainsText": true,
+          "rowID": "3696",
+          "reference": "35:36",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「也不会减轻他们的刑罚。」"
+    },
+    "Q36-06": {
+      "verse": "35:36",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        15,
+        46
+      ],
+      "sourceArabic": "كَذَٰلِكَ نَجْزِي كُلَّ كَفُورٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "我就这样报偿每一个极端忘恩的人。",
+          "sha256": "fe60ce63e6bd1a75709794602c817f2a8950a72de6e397b469524f6732565d7f",
+          "range": [
+            40,
+            56
+          ],
+          "parentSHA256": "c82bf6ab0fca63843d52401d5fe04ef26669e5d1932c1b7b684fcbe8eabb2563",
+          "priorReaderContainsText": true,
+          "rowID": "3696",
+          "reference": "35:36",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我就这样报偿每一个极端忘恩的人。」"
+    },
+    "Q36-07": {
+      "verse": "35:36",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        56,
+        63
+      ],
+      "sourceArabic": "كَفُورٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "极端忘恩的人",
+          "sha256": "fc5a2cfc2cecfea3ced45450c98a76bca6d49a45327b01b731e16638e69b9a13",
+          "range": [
+            49,
+            55
+          ],
+          "parentSHA256": "c82bf6ab0fca63843d52401d5fe04ef26669e5d1932c1b7b684fcbe8eabb2563",
+          "priorReaderContainsText": true,
+          "rowID": "3696",
+          "reference": "35:36",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「极端忘恩的人」"
+    },
+    "Q36-08": {
+      "verse": "35:36",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        198,
+        213
+      ],
+      "sourceArabic": "غَفُورٌ شَكُورٌ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "至赦的、善于酬谢的",
+          "sha256": "7e047f636ff12c531765a6242af83459e0cc66a1d60187653e9c1518b4f95343",
+          "range": [
+            35,
+            44
+          ],
+          "parentSHA256": "6a51edcebe68d0bdc973f907af913fb0bc7d9085e427e3222c11c65a030c9354",
+          "priorReaderContainsText": true,
+          "rowID": "3690",
+          "reference": "35:30",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「至赦的、善于酬谢的」"
+    },
+    "Q37-01": {
+      "verse": "35:37",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        99,
+        126
+      ],
+      "sourceArabic": "وَهُمْ يَصْطَرِخُونَ فِيهَا",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "他们将在其中呼喊",
+          "sha256": "0a841b3b1af39d079ad7c7342179a7ee0b9b42074d3619b165a04fc36281d49a",
+          "range": [
+            0,
+            8
+          ],
+          "parentSHA256": "fcc7ece07de5ce55365cb088dccff2eeeb1077bed3cf3871379074279823e3cb",
+          "priorReaderContainsText": true,
+          "rowID": "3697",
+          "reference": "35:37",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「他们将在其中呼喊」"
+    },
+    "S37-01": {
+      "verse": "35:37",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        90,
+        123
+      ],
+      "sourceArabic": "ضرس الكافر أو ناب الكافر مثل أُحد",
+      "selections": [
+        {
+          "edition": "zh_paradise_and_hell_2011",
+          "reference": "Muslim 2851",
+          "text": "否认者的臼齿、或犬齿犹如吴侯德山一样",
+          "sha256": "53c9874d042c05290fa67b03c6fbcd755c8a86146974ee8553282ac8f1dfce0c",
+          "parentSHA256": "53c9874d042c05290fa67b03c6fbcd755c8a86146974ee8553282ac8f1dfce0c",
+          "range": [
+            0,
+            18
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "2851",
+          "printedPage": 90,
+          "pdfPage": 90,
+          "pageImageSHA256": "00a56427c6cbf04f0111b28f205d9cc0c9b7d3f77c58ff3bfa39304b5e36e90a",
+          "parentArchiveSHA256": "df79d335ac80ca757854470bb6edf3d6fb93b088369809b983927ddd74b76bdf",
+          "scope": "Range relative to the visually checked transcription of the selected printed clause; the entire page and archive are pinned separately.",
+          "sourceURL": "https://d1.islamhouse.com/data/zh/ih_books/single/zh_paradise_and_hell_fire.pdf#page=90"
+        }
+      ],
+      "display": "「否认者的臼齿、或犬齿犹如吴侯德山一样」"
+    },
+    "Q37-02": {
+      "verse": "35:37",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        282,
+        368
+      ],
+      "sourceArabic": "كُلَّمَا نَضِجَتْ جُلُودُهُمْ بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا الْعَذَابَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "每当他们的皮肤烧焦的时候，我另换一套皮肤给他们，以便他们尝试刑罚。",
+          "sha256": "88dd1ee91e5850ee288b319eed38d66c76bfc77a7b249582431b96f02e5e8aa6",
+          "range": [
+            19,
+            52
+          ],
+          "parentSHA256": "59c43a1a9f1300c3f8fb565b0ab31cdf4267e6cd2ee6cf180f68b79dffae98a1",
+          "priorReaderContainsText": true,
+          "rowID": "549",
+          "reference": "4:56",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/4",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「每当他们的皮肤烧焦的时候，我另换一套皮肤给他们，以便他们尝试刑罚。」"
+    },
+    "Q37-03": {
+      "verse": "35:37",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        241,
+        368
+      ],
+      "sourceArabic": "وَتَرَى الْمُجْرِمِينَ يَوْمَئِذٍ مُقَرَّنِينَ فِي الْأَصْفَادِ ۝ سَرَابِيلُهُمْ مِنْ قَطِرَانٍ وَتَغْشَىٰ وُجُوهَهُمُ النَّارُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "在那日，你将看见罪人们带着桎梏，成双成对地被捆绑起来，",
+          "sha256": "9b46f78866ff228972318a3b8518c30f45b0bda5efc81361ea0fd1f6d4b57baa",
+          "range": [
+            0,
+            27
+          ],
+          "parentSHA256": "9b46f78866ff228972318a3b8518c30f45b0bda5efc81361ea0fd1f6d4b57baa",
+          "priorReaderContainsText": true,
+          "rowID": "1799",
+          "reference": "14:49",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/14",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "他们的衬衣是用沥青做的，火将笼罩他们的脸。",
+          "sha256": "9923ab288524437bf8eb32d042c408414f7b62eb0f999ba4f54dd374e08d53fb",
+          "range": [
+            0,
+            21
+          ],
+          "parentSHA256": "9923ab288524437bf8eb32d042c408414f7b62eb0f999ba4f54dd374e08d53fb",
+          "priorReaderContainsText": true,
+          "rowID": "1800",
+          "reference": "14:50",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/14",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「在那日，你将看见罪人们带着桎梏，成双成对地被捆绑起来，他们的衬衣是用沥青做的，火将笼罩他们的脸。」"
+    },
+    "Q37-04": {
+      "verse": "35:37",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        606,
+        748
+      ],
+      "sourceArabic": "فَالْيَوْمَ الَّذِينَ آمَنُوا مِنَ الْكُفَّارِ يَضْحَكُونَ ۝ عَلَى الْأَرَائِكِ يَنْظُرُونَ ۝ هَلْ ثُوِّبَ الْكُفَّارُ مَا كَانُوا يَفْعَلُونَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "故今日信士们，嘲笑不归信的人们，",
+          "sha256": "c00fce29ea7b27c6ade79b21075e34bfc37999ec8f15eed5befead213d27fa59",
+          "range": [
+            0,
+            16
+          ],
+          "parentSHA256": "c00fce29ea7b27c6ade79b21075e34bfc37999ec8f15eed5befead213d27fa59",
+          "priorReaderContainsText": false,
+          "rowID": "5882",
+          "reference": "83:34",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/83",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "他们靠在床上注视着，",
+          "sha256": "29caff0446c73923c07de7a84c54f8017b762798efa4b1e86aef5e15f8ea45b9",
+          "range": [
+            0,
+            10
+          ],
+          "parentSHA256": "29caff0446c73923c07de7a84c54f8017b762798efa4b1e86aef5e15f8ea45b9",
+          "priorReaderContainsText": false,
+          "rowID": "5883",
+          "reference": "83:35",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/83",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        },
+        {
+          "edition": "chinese_suliman",
+          "text": "“不归信的人们已获得他们的行为的报酬了吗？”",
+          "sha256": "02b1e2d46f0423c5b6434ae84cc21ff298b822674e38bbf5832638d2e7614d1b",
+          "range": [
+            0,
+            22
+          ],
+          "parentSHA256": "02b1e2d46f0423c5b6434ae84cc21ff298b822674e38bbf5832638d2e7614d1b",
+          "priorReaderContainsText": false,
+          "rowID": "5884",
+          "reference": "83:36",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/83",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「故今日信士们，嘲笑不归信的人们，他们靠在床上注视着，“不归信的人们已获得他们的行为的报酬了吗？”」"
+    },
+    "Q37-05": {
+      "verse": "35:37",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        36,
+        105
+      ],
+      "sourceArabic": "رَبَّنَا أَخْرِجْنَا نَعْمَلْ صَالِحًا غَيْرَ الَّذِي كُنَّا نَعْمَلُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "我们的养主啊！求你放我们出去吧；我们将行善，不再像从前那样行事。",
+          "sha256": "163e5faabaec9b75949ca2587ed016564f0c1daa5e57a949fe3cab4479630b9b",
+          "range": [
+            10,
+            42
+          ],
+          "parentSHA256": "fcc7ece07de5ce55365cb088dccff2eeeb1077bed3cf3871379074279823e3cb",
+          "priorReaderContainsText": true,
+          "rowID": "3697",
+          "reference": "35:37",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「我们的养主啊！求你放我们出去吧；我们将行善，不再像从前那样行事。」"
+    },
+    "Q37-06": {
+      "verse": "35:37",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        121,
+        151
+      ],
+      "sourceArabic": "غَيْرَ الَّذِي كُنَّا نَعْمَلُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "不再像从前那样行事",
+          "sha256": "e7861fd00fbfa086c1ad789ae970a9edd935721b706042da662440103d46c6d4",
+          "range": [
+            32,
+            41
+          ],
+          "parentSHA256": "fcc7ece07de5ce55365cb088dccff2eeeb1077bed3cf3871379074279823e3cb",
+          "priorReaderContainsText": true,
+          "rowID": "3697",
+          "reference": "35:37",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「不再像从前那样行事」"
+    },
+    "S37-02": {
+      "verse": "35:37",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        33,
+        51
+      ],
+      "sourceArabic": "وأصدقها حارث وهمام",
+      "selections": [
+        {
+          "edition": "iman_zh_from_cited_arabic",
+          "kind": "project-hadith-rendering",
+          "reference": "Abū Dāwūd 4950",
+          "text": "最符合实情的名字是哈里斯和罕玛姆。",
+          "sha256": "f898f6c27af25307d4efd689a711700f08f8b3e17d69b0957931aa067163d56e",
+          "range": null,
+          "sourceArabic": "وأصدقها حارث وهمام",
+          "priorReaderContainsText": true,
+          "priorReaderSHA256": "92b99fde9fd51bc13a9ad4a0fcd69e61b9235cf54317b5b0e9a2b42b8c7a631b",
+          "sourceURL": "https://sunnah.com/abudawud:4950",
+          "parentArchiveSHA256": "898bd839ecf8db80ebfd96552c555844f5441504582c01e29207e1944a8e2104",
+          "arabicParentSHA256": "e32e7c099fd4aafe8468be4954866ba2fa3e31271350ecff8749a21d0c22a3d2",
+          "arabicWitnessText": "وَأَصْدَقُهَا حَارِثٌ وَهَمَّامٌ",
+          "arabicWitnessRange": [
+            433,
+            465
+          ],
+          "arabicWitnessSHA256": "9812a2ba2e2d31376f55bc3ab63077c17c49099ce1b1491046fdfb62a273c67d",
+          "witnessScope": "Only the names clause, in Arabic order. Al-Albānī’s qualified grade excludes a separate opening clause; do not attach a blanket grade. An older Russian selection reverses the names and was not used."
+        }
+      ],
+      "display": "「最符合实情的名字是哈里斯和罕玛姆。」"
+    },
+    "S37-03": {
+      "verse": "35:37",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        344,
+        387
+      ],
+      "sourceArabic": "كل الناس يغدو، فبائع نفسه فمعتقها أو موبقها",
+      "selections": [
+        {
+          "edition": "hadeethenc_zh_v1.16.0",
+          "reference": "Muslim 223",
+          "text": "每个人清晨早起，然后买卖自己，要么释放之，要么毁灭之。",
+          "sha256": "04481a990692c8b763cfd542ce530487718bd0008bc8b42da3a83d75a20812fd",
+          "parentSHA256": "ba926d717327850661935014efac902df4c8f1e48f65fd65694f0207dc5efdbd",
+          "range": [
+            127,
+            154
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "65004",
+          "sourceURL": "https://hadeethenc.com/zh/browse/hadith/65004",
+          "parentArchiveSHA256": "93db4546141ef130bb66578f3abe45c268110a0d208a59fa161772ec74c637ad",
+          "pairedArabicParentSHA256": "485ce48c069386e21c276261e7206152151375c8fb6f362a27ebd1e26358233c",
+          "publisherGrading": "[正确的]",
+          "scope": "Corresponding selected clause only."
+        }
+      ],
+      "display": "「每个人清晨早起，然后买卖自己，要么释放之，要么毁灭之。」"
+    },
+    "Q37-07": {
+      "verse": "35:37",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        120,
+        231
+      ],
+      "sourceArabic": "إِنْ تَكُونُوا تَأْلَمُونَ فَإِنَّهُمْ يَأْلَمُونَ كَمَا تَأْلَمُونَ وَتَرْجُونَ مِنَ اللَّهِ مَا لَا يَرْجُونَ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "如果你们感到痛苦，那么，他们确是像你们一样感到痛苦的；你们希望从安拉那里获得他们所不能希望的报酬。",
+          "sha256": "a265579b8ded19dc27717e205f6b87f6c22429427036745a7824e73624be386e",
+          "range": [
+            14,
+            63
+          ],
+          "parentSHA256": "99da093f9ba9054ae0b22e5d1231b02c5a677706ce1d479b83246f1db10c2898",
+          "priorReaderContainsText": true,
+          "rowID": "597",
+          "reference": "4:104",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/4",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「如果你们感到痛苦，那么，他们确是像你们一样感到痛苦的；你们希望从安拉那里获得他们所不能希望的报酬。」"
+    },
+    "Q37-08": {
+      "verse": "35:37",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        49,
+        131
+      ],
+      "sourceArabic": "أَوَلَمْ نُعَمِّرْكُمْ مَا يَتَذَكَّرُ فِيهِ مَنْ تَذَكَّرَ وَجَاءَكُمُ النَّذِيرُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "难道我没有赐予你们足够长的寿命，使愿意觉悟的人能够觉悟吗？警告者也确已来到你们。",
+          "sha256": "b186460870b14b40340cd26be35d097f241eb07e5a3df2cf8f17e2123a44796f",
+          "range": [
+            43,
+            83
+          ],
+          "parentSHA256": "fcc7ece07de5ce55365cb088dccff2eeeb1077bed3cf3871379074279823e3cb",
+          "priorReaderContainsText": true,
+          "rowID": "3697",
+          "reference": "35:37",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「难道我没有赐予你们足够长的寿命，使愿意觉悟的人能够觉悟吗？警告者也确已来到你们。」"
+    },
+    "S37-04": {
+      "verse": "35:37",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        208,
+        255
+      ],
+      "sourceArabic": "أعذر الله إلى امرئ أخّر أجله حتى بلّغه ستين سنة",
+      "selections": [
+        {
+          "edition": "bukhari_zh_qi_2008_vol4",
+          "reference": "Bukhārī 6419",
+          "text": "真主不接受一个活了六十岁的人的借口。",
+          "sha256": "841454fffb7fb707235c10466c98a3512be501e33304c4566fab81a1cdc877b9",
+          "parentSHA256": "841454fffb7fb707235c10466c98a3512be501e33304c4566fab81a1cdc877b9",
+          "range": [
+            0,
+            18
+          ],
+          "priorReaderContainsText": true,
+          "kind": "published-hadith",
+          "rowID": "6419",
+          "printedPage": 140,
+          "pdfPage": 177,
+          "pageImageSHA256": "61b008ca9331ddeb81e4c845e3c722f2d10561f1abc9e37bc1f8a61e3ef77d7e",
+          "parentArchiveSHA256": "6c59fdd9ff192c5c5301ad3fe9bf66016a9e1590f83d87f6b1cc0baf475b53c9",
+          "scope": "Range relative to the visually checked transcription of the selected printed clause; the entire page and archive are pinned separately.",
+          "arabicSourceURL": "https://sunnah.com/bukhari:6419"
+        }
+      ],
+      "display": "「真主不接受一个活了六十岁的人的借口。」"
+    },
+    "Q37-09": {
+      "verse": "35:37",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        120,
+        164
+      ],
+      "sourceArabic": "وَلَوْ رُدُّوا لَعَادُوا لِمَا نُهُوا عَنْهُ",
+      "selections": [
+        {
+          "edition": "chinese_suliman",
+          "text": "即使他们得复返人世，他们仍必再犯他们以前所被禁戒的事。",
+          "sha256": "558f56348caa89347aa993ae7ab440c346e5559f47fe33dcf33fb68784e3f444",
+          "range": [
+            23,
+            50
+          ],
+          "parentSHA256": "8119c00b48c14053b891a3f8823a69e1c19714c2b3eb50e83e2d6b042871ff4e",
+          "priorReaderContainsText": true,
+          "rowID": "817",
+          "reference": "6:28",
+          "kind": "published-quran",
+          "translator": "马坚译，穆罕默德·苏莱曼等修订",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman/6",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「即使他们得复返人世，他们仍必再犯他们以前所被禁戒的事。」"
+    },
+    "Q37-10": {
+      "verse": "35:37",
+      "arabicParagraph": 10,
+      "arabicCodepointRange": [
+        22,
+        65
+      ],
+      "sourceArabic": "فَذُوقُوا فَمَا لِلظَّالِمِينَ مِنْ نَصِيرٍ",
+      "selections": [
+        {
+          "edition": "chinese_suliman_modern",
+          "text": "你们尝试吧！不义的人绝没有任何援助者。",
+          "sha256": "cea64134fd02e039fd9ecc989dcb3f143d45656b533a67321f78b61ec05ead69",
+          "range": [
+            83,
+            102
+          ],
+          "parentSHA256": "fcc7ece07de5ce55365cb088dccff2eeeb1077bed3cf3871379074279823e3cb",
+          "priorReaderContainsText": true,
+          "rowID": "3697",
+          "reference": "35:37",
+          "kind": "published-quran",
+          "translator": "穆罕默德·苏莱曼译（当代汉语译本）",
+          "link": "https://quranenc.com/zh/browse/chinese_suliman_modern/35",
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "scopedNotes": {}
+        }
+      ],
+      "display": "「你们尝试吧！不义的人绝没有任何援助者。」"
+    }
+  },
+  "indirectHadith": [
+    {
+      "kind": "historical-sira",
+      "paragraph": 3,
+      "reference": "Ibn Hishām, al-Sīra al-nabawiyya, 1/469–470 (owner edition)",
+      "scope": "Umm Salama, Abū Salama and their son Salama, their separation and reunion in Medina. Ibn Isḥāq transmits her account. The source edition in this check has distinct pagination.",
+      "witnesses": [
+        {
+          "sourceURL": "https://arabic-keyboard.info/books/ar/read-book/%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A7%D8%A8%D9%86-%D9%87%D8%B4%D8%A7%D9%85-%D8%AA-%D8%B7%D9%87-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%A4%D9%88%D9%81-%D8%B3%D8%B9%D8%AF",
+          "archiveSHA256": "c7e07192130cf963a43c367ec05e85f678cbaa16b48bbc2f14e16a7185574855",
+          "pointer": "lines 2091 onward"
+        }
+      ],
+      "verse": "35:33"
+    },
+    {
+      "paragraph": 4,
+      "reference": "Muslim 2979",
+      "scope": "Poor emigrants enter Paradise forty autumns before the rich. The transmitter is ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ; no narrower descriptor for the rich is asserted. Indirect only.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=20492",
+          "locator": 2979
+        },
+        {
+          "sourceURL": "https://d1.islamhouse.com/data/ru/ih_books/single/ru_sahih_muslim.pdf#page=838",
+          "archiveSHA256": "80a024f17e743e859a808088f904ad4ded9a3d78dc88b31e7d37742b877d7cd6",
+          "abridgedItem": 2097,
+          "physicalPage": 838
+        }
+      ],
+      "verse": "35:33"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "decision": "AGREE",
+  "locale": "pt-BR",
+  "scope": "Brazilian Portuguese Fāṭir 35:38–42",
+  "reviewer": {
+    "role": "Independent Arabic–Brazilian Portuguese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "72b1b2a102235297502f1f18c97abe163746222c9b4389e97f19c5415a3628fb",
+  "bindingsSHA256": "dc8de0ea9927ab2a0bce8517e5fa70406174fb3ff61613293643e6cce1f345d2",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:38": 2,
+    "35:39": 9,
+    "35:40": 8,
+    "35:41": 7,
+    "35:42": 8
+  },
+  "boundOccurrences": 49,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified both interpretations of 40:10, the male spouse verse selection, first ten verses specified in the indirect Muslim report, both readings of zawāl, and distinction between Zayd and Salman."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "decision": "AGREE",
+  "locale": "zh-CN",
+  "scope": "Simplified Chinese Fāṭir 35:31–37",
+  "reviewer": {
+    "role": "Independent Arabic–Simplified Chinese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "7430fcc7f06f9b407c2c68e0a553533e08742774b531f3b08c00204208d59860",
+  "bindingsSHA256": "23cbe71ccc6a834079f6a57164415332614ff937155df19480a6597b53b1983e",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:31": 3,
+    "35:32": 10,
+    "35:33": 10,
+    "35:34": 11,
+    "35:35": 8,
+    "35:36": 4,
+    "35:37": 10
+  },
+  "boundOccurrences": 73,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified both pronoun antecedent readings, the metaphor for the Ansar, the separate reports about relationships and suffering in Paradise, and named exact printed Chinese quotations."
+  }
+}
