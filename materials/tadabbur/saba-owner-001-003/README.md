@@ -31,3 +31,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Español · 34:1
 
 [Lectura](ES-FINAL-001.md) · [Citas](ES-QUOTE-BINDINGS-001.json) · [Revisión independiente](ES-INDEPENDENT-REVIEW-001.json)
+
+## Русский · 34:2–3
+
+[Аят 2](RU-FINAL-002.md) · [Аят 3](RU-FINAL-003.md) · [Источники цитат 2](RU-QUOTE-BINDINGS-002.json) · [Источники цитат 3](RU-QUOTE-BINDINGS-003.json) · [Рецензия 2](RU-REVIEW-002.json) · [Рецензия 3](RU-REVIEW-003.json)
