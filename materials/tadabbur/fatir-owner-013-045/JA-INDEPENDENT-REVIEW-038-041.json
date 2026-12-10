@@ -1,0 +1,49 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate.",
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:38–41",
+  "readerSHA256": "8be19f1719e4536b162a5ca887bca5a06ab852a47e25d3ab06ec001eefd8fbab",
+  "bindingsSHA256": "6552742dd96666268a1f904351da2086298959c0d6915f82a2a92d4efa5a1f40",
+  "bindingSHA256": "6552742dd96666268a1f904351da2086298959c0d6915f82a2a92d4efa5a1f40",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "674061a067d210a463f6a23691ff061a0d086f9cfe27aff841a19dd365d90be3",
+  "hadithSourceWitnessesSHA256": "d1e35f5845a91dfe8d563ba60b0a2d9bf0941dff37d8df02630c390af5d1303f",
+  "paragraphsReviewed": 26,
+  "paragraphsByAyah": {
+    "38": 2,
+    "39": 9,
+    "40": 8,
+    "41": 7
+  },
+  "protectedOccurrences": 35,
+  "publishedQuranOccurrences": 34,
+  "publishedQuranSelections": 36,
+  "hadithOccurrences": 1,
+  "authorHypotheticalWordingCount": 0,
+  "printedFootnotes": {
+    "distinctQuran": 20,
+    "QuranAnchoredOccurrences": 20
+  },
+  "sourceAndReadingPasses": [
+    "Compared all 26 commentary paragraphs with the Arabic owner manuscript and reread the Japanese on its own. Rechecked the revised passages on the exact final files.",
+    "Matched all 35 indexed Arabic locations to the Japanese reader. Checked all 36 Saeed Sato selections and 20 cited publisher notes. Verified identical Japanese project wording and Arabic for the mosquito-wing hadith in 35:21 and 35:39."
+  ],
+  "checks": [
+    "The four instances of divine われら remain printed verbatim. The 2:23 quotation keeps 僕（ムハンマド*） and gives the しもべ reading outside its quotation. The distinct noun 奴隷 in 2:221 is appropriate to the passage.",
+    "The editorial gap in the quotation from 7:69 is followed by its sense in idiomatic Japanese. The dialogue quoted from 28:79 and 40:10 uses outer 『』 around the printing’s own 「」.",
+    "The two explanations of divine hatred and of the heavens and earth failing or leaving their places are distinct; the sun’s passage beyond the meridian illustrates the lexical point.",
+    "The protection described in the indirect first-ten-verses report Muslim 809a is affirmed, and the proposed explanation for that protection is qualified."
+  ],
+  "acceptedRevisions": [
+    "Clarified who imposed the duty and from whose perspective the person’s standing is known.",
+    "Clarified the distinction between those who trust the Dajjal and those who resist, the scope of the proposed reason for protection, and the subjects of the concluding two 35:41 paragraphs.",
+    "Separated nested dialogue and clarified the sense of the publisher quotation spanning a marked omission."
+  ]
+}
