@@ -157,3 +157,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 
 - [34:2 final reader](VI-FINAL-002.md) · [quotation bindings](VI-QUOTE-BINDINGS-002.json) · [independent review](VI-REVIEW-002.json)
 - [34:3 final reader](VI-FINAL-003.md) · [quotation bindings](VI-QUOTE-BINDINGS-003.json) · [independent review](VI-REVIEW-003.json)
+
+## Vietnamese · Sabaʾ 34:1
+
+- [34:1 final reader](VI-FINAL-001.md) · [quotation bindings](VI-QUOTE-BINDINGS-001.json) · [independent review](VI-REVIEW-001.json)
