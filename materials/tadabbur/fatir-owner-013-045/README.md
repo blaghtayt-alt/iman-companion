@@ -101,3 +101,9 @@ German verses 28–45, Spanish verses 24–45, Japanese verses 14–45 and the o
 - [Final Spanish reader](ES-FINAL-038-042.md)
 - [Exact quotation bindings](ES-QUOTE-BINDINGS-038-042.json)
 - [Independent bilingual and standalone Spanish review](ES-REVIEW-038-042.json)
+
+## Spanish · Fāṭir 35:43–45
+
+- [Final Spanish reader](ES-FINAL-043-045.md)
+- [Exact quotation bindings](ES-QUOTE-BINDINGS-043-045.json)
+- [Independent bilingual and standalone Spanish review](ES-REVIEW-043-045.json)
