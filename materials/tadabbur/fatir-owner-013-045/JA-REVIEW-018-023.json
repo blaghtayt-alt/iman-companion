@@ -1,0 +1,52 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate.",
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:18–23, final reader and its quotation bindings",
+  "readerSHA256": "35cf38df6b7faf8199970e0d419bbd0e06d028b5379aa10c242a4d4c849bb60b",
+  "bindingsSHA256": "93f6f4160443ffde06f61433c950094169cbf020e86dbee443fb27687cd3f731",
+  "bindingSHA256": "93f6f4160443ffde06f61433c950094169cbf020e86dbee443fb27687cd3f731",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "f0ba3fa5bfc7d992b6d9d46fb4be16109f5cb022ee2d9b92df0382b65496025f",
+  "hadithSourceWitnessesSHA256": "10d586a6a54f7340bb8cd6feae210aa5ecd274f417f24b1ec4a1b92a701d58b6",
+  "paragraphsReviewed": 24,
+  "paragraphsByAyah": {
+    "18": 5,
+    "19": 4,
+    "20": 3,
+    "21": 5,
+    "22": 4,
+    "23": 3
+  },
+  "protectedOccurrences": 26,
+  "publishedQuranOccurrences": 25,
+  "publishedQuranSelections": 31,
+  "hadithOccurrences": 1,
+  "indirectHadith": 2,
+  "printedFootnotes": 11,
+  "sourceAndReadingPasses": [
+    "Compared all 24 Arabic paragraphs with the corresponding Japanese narrative and references. Read the Japanese independently for register, clause boundaries, attributed speakers, subjects and the relation of each cited passage to the surrounding prose.",
+    "Rechecked the requested revisions and all 26 indexed placements on the final bytes; verified exact Sato CSV rows, Unicode ranges and hashes for the 31 verse excerpts."
+  ],
+  "checks": [
+    "Q18-01–10 preserve the burden metaphors and distinguish the benefit of responding to a warning from the responsibility to convey it. The end of 35:18 is expressly identified after the two cross-references.",
+    "Japanese commentary explains the Arabic singular and plural distinction without inserting number into published 35:20. All three divine われら in 18:7–8 and the printed 奴隷*女性 in 2:221 are unchanged. The selected excerpts contain no 僕 requiring an external reading.",
+    "The 11 numbered publisher notes correspond to anchors within the selected ranges. Original typography, including the publisher’s exact 24:35 note [4], is retained.",
+    "Tirmidhī 2320 is explicitly identified as Japanese in-meaning translation. The wording preserves the mosquito wing and one drink of water. Both separate reports on the types of ground and the number of followers are summarized indirectly with their collection references.",
+    "The two kinds of land providing benefit and the barren type remain distinct. The caller gives priority to an eager learner, and the prophet with no followers still fulfilled the command to convey the message."
+  ],
+  "acceptedRevisions": [
+    "A request for help on Judgment Day is expressed as a question about its efficacy.",
+    "The person distressed by unheeded advice is identified as the one calling people to good.",
+    "The cross-reference to 80:7 is distinguished from the following return to 35:18.",
+    "The comparison of missed opportunities for obedience with lost earthly pleasures reads naturally.",
+    "The caller is explicitly the person allocating time and attention to the learner.",
+    "The prophet who had no followers is identified as the person who fulfilled his duty."
+  ]
+}

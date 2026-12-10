@@ -113,3 +113,9 @@ German verses 28–45, Spanish verses 24–45, Japanese verses 14–45 and the o
 - [Final Japanese reader](JA-FINAL-014-017.md)
 - [Exact quotation bindings](JA-QUOTE-BINDINGS-014-017.json)
 - [Independent bilingual and standalone Japanese review](JA-REVIEW-014-017.json)
+
+## Japanese · Fāṭir 35:18–23
+
+- [Final Japanese reader](JA-FINAL-018-023.md)
+- [Exact quotation bindings](JA-QUOTE-BINDINGS-018-023.json)
+- [Independent bilingual and standalone Japanese review](JA-REVIEW-018-023.json)
