@@ -1,0 +1,34 @@
+{
+  "decision": "AGREE",
+  "scope": "German Tadabbur, Fāṭir 35:33–37",
+  "reviewer": "Independent AI translator-reviewer, separate from the commentary author",
+  "model": "gpt-6.2-astra",
+  "reasoning": "xhigh",
+  "readerSHA256": "001afdf670906adfae66ad1f3ca3f4890cacf1625fa60103100220866105b224",
+  "bindingsSHA256": "5671e0a18b0937712ff650146ce0c2ea14d5962fbfbb1e95c1ec8bbe56e7da4c",
+  "sourceArabicMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "sourceArabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsByAyah": {
+    "33": 10,
+    "34": 11,
+    "35": 8,
+    "36": 4,
+    "37": 10
+  },
+  "reviewedArabicParagraphs": 43,
+  "quotationAndLinguisticMarkers": 55,
+  "bilingualReview": {
+    "33": "Both readings of the three groups, permanent residence, Umm Salama’s separation and reunion, forty autumns, and the contrast between the two garments and between wealth and competition in good works are preserved.",
+    "34": "The interpretations of sorrow, rough ground as a separate lexical sense, the prayer of Anas, the different scriptural and prophetic speakers, and the closing divine names are clear.",
+    "35": "Both historical departures, the actual wording of 4:100 versus the author’s imagined shorter wording, two interpretations of fatigue, health and free time, and entry by divine grace are distinct.",
+    "36": "The Arabic pronoun phrase, the intensive form of kufūr, the plea to Mālik, the denial of death or relief, and the warning to the living retain their contexts.",
+    "37": "Unanswered pleas and rebuke, both singular teeth and Mount Uḥud, persecutors and persecuted in Mecca, repetition of the quoted description of deeds, the two names, opportunity and warning, the age of sixty, and the driving analogy retain their sense."
+  },
+  "standaloneGerman": "Read all five final sections continuously in German, including quotations and source credits. Narrative speakers, transitions and the Arabic vocabulary explanations remain clear. Nested quotations are closed, the author’s hypothetical wording is signalled, and the two German project renderings are labelled in the body and sources.",
+  "sourceChecks": {
+    "quran": "All 50 published verse slices across 44 markers verified by exact code-point range and parent and selection SHA-256 against the frozen German Ruwwad CSV. Q34-01 and Q34-03 contain editorial closing quote marks outside the selected excerpt. Q36-04 preserves both internal speaker boundaries.",
+    "hadith": "Three HadeethEnc and five CC BY 4.0 Hadithsammlung excerpts verified against the recorded German parents. The two project renderings reproduce the difficulty sense in Ibn Ḥibbān 974 and both singular dental alternatives in Muslim 2851. The poor emigrants’ forty autumns (Muslim 2979) and Umm Salama’s migration (Ibn Hišām) remain reported narrative.",
+    "authorExample": "S35-01 retains the author’s imagined wording, separately classified from Qur’an 4:100 and from hadith."
+  }
+}

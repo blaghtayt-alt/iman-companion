@@ -69,3 +69,7 @@ German verses 28–45, Spanish verses 24–45, Japanese verses 14–45 and the o
 ### Russian verse 13
 
 [Russian reader](RU-FINAL-013.md) · [Quotation bindings](RU-QUOTE-BINDINGS-013.json) · [Independent review](RU-INDEPENDENT-REVIEW-013.json)
+
+### German verses 33–37
+
+[German reader](DE-FINAL-033-037.md) · [Quotation bindings](DE-QUOTE-BINDINGS-033-037.json) · [Independent review](DE-REVIEW-033-037.json)
