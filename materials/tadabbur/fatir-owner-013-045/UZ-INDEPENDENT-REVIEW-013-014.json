@@ -1,0 +1,23 @@
+{
+  "decision": "AGREE",
+  "locale": "uz",
+  "scope": "Uzbek Fāṭir 35:13–14",
+  "reviewer": {
+    "role": "Independent Arabic–Uzbek and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "e20bf251ef65441e64a4c81248fcce24ec640b291f7d888a7db58c4ce1889f59",
+  "bindingsSHA256": "6f2513a7b0aba143aa0b5ff526ad750bd94fbbc27ecb3cf7545b418fd4983f26",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:13": 7,
+    "35:14": 4
+  },
+  "boundOccurrences": 16,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "All 11 paired paragraphs, wisdom narrative, source edition script, Heraclius and two existing Vorislar quotations, and separate Ibn Kathir and Al-Hakim notes."
+  }
+}

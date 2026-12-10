@@ -1,0 +1,22 @@
+{
+  "decision": "AGREE",
+  "locale": "vi",
+  "scope": "Vietnamese Fāṭir 35:42–42",
+  "reviewer": {
+    "role": "Independent Arabic–Vietnamese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "a4cf34f92564844e36902ff9cd93c967e93d4d06a29b6efb0f43a2c86961bce2",
+  "bindingsSHA256": "aea9e0fc48f4d65f899e4f686438087d66adba4cb150628930b51cec3eb91cde",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:42": 8
+  },
+  "boundOccurrences": 14,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Compared all 8 Arabic paragraphs, both language forms, Zayd speech, Abu Ayyub and grading judgments. The published Vietnamese length term is retained and clarified outside the quote."
+  }
+}

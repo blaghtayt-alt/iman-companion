@@ -1,0 +1,25 @@
+{
+  "decision": "AGREE",
+  "locale": "ur",
+  "scope": "Urdu Fāṭir 35:38–41",
+  "reviewer": {
+    "role": "Independent Arabic–Urdu and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "73702d405b26d2cc512b331e1081d68bb20eb4bc4b76decc3d991268fb756844",
+  "bindingsSHA256": "b7797ff358d38855fcf1e7a67073f105d21167854ea149bace71337f090ab8b1",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:38": 2,
+    "35:39": 9,
+    "35:40": 8,
+    "35:41": 7
+  },
+  "boundOccurrences": 35,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Reviewed all 26 Arabic paragraphs, both readings of 40:10, 35:41 fading/displacement, exact 2:221 clause and mosquito report, plus distinction for 2:23 and final prose edits."
+  }
+}

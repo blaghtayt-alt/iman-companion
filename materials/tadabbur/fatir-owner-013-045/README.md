@@ -506,3 +506,51 @@ The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](h
 ## Persian · Fāṭir 35:13–14
 
 - [Final reader](FA-FINAL-013-014.md) · [Quotation bindings](FA-QUOTE-BINDINGS-013-014.json) · [Independent review](FA-INDEPENDENT-REVIEW-013-014.json)
+
+## Urdu · Fāṭir 35:38–41
+
+- [Final reader](UR-FINAL-038-041.md) · [Quotation bindings](UR-QUOTE-BINDINGS-038-041.json) · [Independent review](UR-INDEPENDENT-REVIEW-038-041.json)
+
+## Urdu · Fāṭir 35:42–42
+
+- [Final reader](UR-FINAL-042-042.md) · [Quotation bindings](UR-QUOTE-BINDINGS-042-042.json) · [Independent review](UR-INDEPENDENT-REVIEW-042-042.json)
+
+## Urdu · Fāṭir 35:43–43
+
+- [Final reader](UR-FINAL-043-043.md) · [Quotation bindings](UR-QUOTE-BINDINGS-043-043.json) · [Independent review](UR-INDEPENDENT-REVIEW-043-043.json)
+
+## Urdu · Fāṭir 35:44–45
+
+- [Final reader](UR-FINAL-044-045.md) · [Quotation bindings](UR-QUOTE-BINDINGS-044-045.json) · [Independent review](UR-INDEPENDENT-REVIEW-044-045.json)
+
+## Uzbek · Fāṭir 35:13–14
+
+- [Final reader](UZ-FINAL-013-014.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-013-014.json) · [Independent review](UZ-INDEPENDENT-REVIEW-013-014.json)
+
+## Uzbek · Fāṭir 35:15–18
+
+- [Final reader](UZ-FINAL-015-018.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-015-018.json) · [Independent review](UZ-INDEPENDENT-REVIEW-015-018.json)
+
+## Persian · Fāṭir 35:15–18
+
+- [Final reader](FA-FINAL-015-018.md) · [Quotation bindings](FA-QUOTE-BINDINGS-015-018.json) · [Independent review](FA-INDEPENDENT-REVIEW-015-018.json)
+
+## Persian · Fāṭir 35:19–23
+
+- [Final reader](FA-FINAL-019-023.md) · [Quotation bindings](FA-QUOTE-BINDINGS-019-023.json) · [Independent review](FA-INDEPENDENT-REVIEW-019-023.json)
+
+## Filipino · Fāṭir 35:15–18
+
+- [Final reader](FIL-FINAL-015-018.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-015-018.json) · [Independent review](FIL-INDEPENDENT-REVIEW-015-018.json)
+
+## Vietnamese · Fāṭir 35:42–42
+
+- [Final reader](VI-FINAL-042-042.md) · [Quotation bindings](VI-QUOTE-BINDINGS-042-042.json) · [Independent review](VI-INDEPENDENT-REVIEW-042-042.json)
+
+## Filipino · Fāṭir 35:19–23
+
+- [Final reader](FIL-FINAL-019-023.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-019-023.json) · [Independent review](FIL-INDEPENDENT-REVIEW-019-023.json)
+
+## Persian · Fāṭir 35:24–26
+
+- [Final reader](FA-FINAL-024-026.md) · [Quotation bindings](FA-QUOTE-BINDINGS-024-026.json) · [Independent review](FA-INDEPENDENT-REVIEW-024-026.json)
