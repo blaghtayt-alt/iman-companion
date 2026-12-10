@@ -1,0 +1,90 @@
+{
+  "scope": "German Fāṭir, 35:18–23 only",
+  "reviewer": "Independent AI Arabic–German final reviewer /root/final_de_fatir, GPT-6.2 Astra xhigh. Separate from translation author and quotation researcher.",
+  "decision": "AGREE — APPROVED FINAL FOR THE EXACT REVIEWED BYTES",
+  "reader": "DE-CANDIDATE-018-023.md",
+  "readerSHA256": "0680028bc43ec0c653bf530c383d18e4efdaac0036a6b992e7bdcc2de9919702",
+  "bindings": "DE-QUOTE-BINDINGS-018-023.json",
+  "bindingsSHA256": "c52519c2487b69ea9ecda0da208d5ff74d348989092dfe9697560e2812496713",
+  "arabicSectionsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "priorReview": "DE-INDEPENDENT-REVIEW-018-023-PRE-REVISION.private.json",
+  "priorReviewSHA256": "a8691da76bffee55f7cdb0e127d68d5a01eaaa7c3d4a8f70ebf941ced35a6587",
+  "quotationPreparationSHA256": "1c45838ac6edb3b39c17f3439b25e27de5c001b74ff32858708353b53f3dda4a",
+  "ruwwadCsvSHA256": "e8df900e5c38b21e71bf204027f5d8b28f340fceacd072a8b2b4e6d9c3b0235f",
+  "sections": {
+    "18": {
+      "paragraphs": 5,
+      "quotationOccurrences": 10,
+      "decision": "AGREE"
+    },
+    "19": {
+      "paragraphs": 4,
+      "quotationOccurrences": 4,
+      "decision": "AGREE"
+    },
+    "20": {
+      "paragraphs": 3,
+      "quotationOccurrences": 2,
+      "decision": "AGREE"
+    },
+    "21": {
+      "paragraphs": 5,
+      "quotationOccurrences": 5,
+      "decision": "AGREE"
+    },
+    "22": {
+      "paragraphs": 4,
+      "quotationOccurrences": 3,
+      "decision": "AGREE"
+    },
+    "23": {
+      "paragraphs": 3,
+      "quotationOccurrences": 2,
+      "decision": "AGREE"
+    }
+  },
+  "checks": {
+    "arabicToGerman": "24 paragraphs in six surah sections compared against the owner Arabic. All three revised paragraphs were separately rechecked against their complete corresponding Arabic paragraphs. Reversing the three exact approved edits recovers the previously reviewed reader byte-for-byte.",
+    "germanOnlyReread": "Completed a German-only reread of the full pre-revision reader and then a separate German-only reread of each of the three revised paragraphs in full. AGREE for the revised German readability.",
+    "quotations": {
+      "decision": "AGREE",
+      "occurrences": 26,
+      "publishedQuranOccurrences": 25,
+      "componentVerseSelections": 31,
+      "hadithInMeaning": 1,
+      "method": "All Arabic occurrence text slices and paragraph indices matched the owner extract. German quoted spans were compared in order within each paragraph. Independently parsed the archived German Ruwwad CSV v1.0.16-csv.1 with CSV record semantics, identified each row by surah/ayah and ID, compared each crop, crop digest, full parent digest, footer, and exact edition attribution. All cited rows had an empty footnotes field.",
+      "quranNotes": "Both lexical 35:18 forms, the 35:12 two-seas cut, 18:7–8, all 80:5–10, and limits of 2:55 and 28:56 individually checked.",
+      "hadithNotes": "S21-01 is expressly introduced as sinngemäß, preserving the wing of a mosquito and one drink of water, with at-Tirmidhī 2320. The analogy of the three soils (al-Buḫārī 79 / Muslim 2282) and prophets with a small group or no followers (al-Buḫārī 5705 / Muslim 220) are faithful attributed commentary paraphrases."
+    },
+    "bindingIdentity": "Substituting the prior reader hash into the revised bindings recovered the prior binding file byte-for-byte. Rechecked all 26 Arabic and German occurrence windows and the 31 published Ruwwad component selections and archived footnotes on the revised bytes."
+  },
+  "revisions": [
+    {
+      "key": "35:22.1",
+      "before": "Zeigt sich sein Glaube immer weniger in seinen Taten und tut er immer weniger Gutes, obwohl er dazu in der Lage ist, so ist das ein Zeichen dafür, dass sein Glaube geschwächt ist.",
+      "after": "Zeigt sich der Glaube eines Menschen nur wenig in seinen Taten und tut er wenig Gutes, obwohl er dazu in der Lage ist, so ist das ein Zeichen für die Schwäche seines Glaubens.",
+      "verdict": "AGREE on exact final German in context",
+      "reason": "ضعف أثر الإيمان and نقص إيمانه describe a weak effect in actions and doing good despite ability. Repeating immer weniger restricts the statement to a continuing decline.",
+      "arabicParagraphSHA256": "c6d5ec094da95c589bca9fec34a921e77531c2328218aa519d0fc76c8e47f80c",
+      "finalParagraphSHA256": "78f3b7c04628e2254704653a8a2f5cf3fdcdcbb3b7a22f65304535f4fc865a9f"
+    },
+    {
+      "key": "35:19.1",
+      "before": "Ihr Unterschied besteht in ihrer Verschiedenartigkeit, und beide sind den Menschen von Nutzen. Die folgenden Verse stellen dagegen Gegensätze einander gegenüber, etwa Rechtleitung und Irrweg.",
+      "after": "Die beiden Meere sind verschieden, doch jedes von ihnen nützt den Menschen. In den folgenden Versen geht es dagegen um Gegensätze wie Rechtleitung und Irrweg.",
+      "verdict": "AGREE on exact final German in context",
+      "reason": "Removes a tautology while retaining the difference of kind, both seas’ usefulness and the contrast with opposites.",
+      "arabicParagraphSHA256": "4289958680652258bbee8f234ae8f37ee17ae55290d0aa94905c25dfa0faae9a",
+      "finalParagraphSHA256": "d7a50712d2b93e88438d497458b18ca40219e9f5f00beb9fd11620a9d81eff70"
+    },
+    {
+      "key": "35:23.1",
+      "before": "Ob ihnen aber zuteilwird, die Wahrheit anzunehmen, steht in Allahs Hand.",
+      "after": "Nur Allah kann ihnen dazu verhelfen, die Wahrheit anzunehmen.",
+      "verdict": "AGREE on exact final German in context",
+      "reason": "Makes التوفيق لقبوله فبيد الله idiomatic in German while attributing the enabling of acceptance to Allah.",
+      "arabicParagraphSHA256": "3a41c9702d03cbd96fb55af3d13827151d2d3487040faa92b8c9c90921a1089c",
+      "finalParagraphSHA256": "280e15d3122aa151d526e8da819d47d2ebf4d99e971e835af1b123d4c21f9edf"
+    }
+  ]
+}
