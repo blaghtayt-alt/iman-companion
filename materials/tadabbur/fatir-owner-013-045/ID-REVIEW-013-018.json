@@ -1,0 +1,43 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Indonesian AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact reader and binding files. Publication and application tests are separate.",
+  "decision": "AGREE",
+  "scope": "Indonesian Fāṭir 35:13–18",
+  "readerSHA256": "7aabaa6b7c2c67a89043f9dee62457ac2be424fb9ff0cbe7920fe77aba31d457",
+  "bindingsSHA256": "02a0cac4a5bb1482c9e58b3db16a9ff05c9cbceddb32e5419f7a94ae1199b991",
+  "bindingSHA256": "02a0cac4a5bb1482c9e58b3db16a9ff05c9cbceddb32e5419f7a94ae1199b991",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "dc326999c8b93e38a6e0e705e1edbef75b7f9df3d6abf7962c85c5cdbd475417",
+  "hadithSourceWitnessesSHA256": "5263f39f984d79ec4f3b52faa1dbc96766dc7b600834e17cda4e76125a2fc7a3",
+  "paragraphsByAyah": {
+    "35:13": 7,
+    "35:14": 4,
+    "35:15": 9,
+    "35:16": 4,
+    "35:17": 2,
+    "35:18": 5
+  },
+  "checks": {
+    "sourceParagraphsRead": 31,
+    "exactIndexedDisplays": 52,
+    "quranOccurrences": 37,
+    "quranVerseSelections": 39,
+    "historicallyReusedExactQuranSelections": 25,
+    "directReportedUtterances": 14,
+    "directHadithSourceSpans": 15,
+    "indirectReports": 4,
+    "grammaticalCounterexample": 1,
+    "anchoredPublisherNotes": 1,
+    "bilingual": "Compared all 31 paragraphs with the Arabic, including speakers, qualifications, reasoning, and examples. Replayed 52 indexed quote placements.",
+    "targetOnly": "Read the connected Indonesian apart from the Arabic, then verified the revised external quotation stops, the single community, the Arabic noun wāzirah and the attribution to Umar and Heraklius.",
+    "quran": "39 Kemenag selections matched their archived parent text. The printed Sesunggunya, its separate correction, the entire [709] note, and the printed Allah lah retain their scope.",
+    "hadith": "Replayed frozen HadeethEnc, indexed Indonesian Bukhari, and both named PDF selections. Heraklius speaks in 2804. The Prophet identifies himself as the labinah in 3535 with an outside gloss. The two separated adhan calls retain the omission sign and the separate response and external meanings. The visitor’s false allegation about Ayub quotes a credited Abu Ya‘la parallel, distinct from the cited Ibn Hibban report. Al-Albani’s hasan grading applies to Ibn Majah 4019.",
+    "grammar": "The hypothetical indefinite Arabic formula at 35:15 is distinct from the definite Quranic wording. At 35:18 the outside lexical gloss distinguishes wizr and wāzirah from the exact Indonesian Quran translation."
+  }
+}
