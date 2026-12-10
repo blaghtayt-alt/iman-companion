@@ -1,0 +1,682 @@
+{
+  "scope": "Spanish Sabaʾ 34:1",
+  "readerSHA256": "9175163f1ba814438d5c8f3ea0b20ce5ca3f0411531fcb3c190c99b643d04584",
+  "ownerSHA256": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+  "editions": {
+    "spanish_garcia": {
+      "archiveSHA256": "c44b0eb1da043301b77891bc3b53a6da4a8e2ba5bf365a384423ec4b0a933da5",
+      "archiveURL": "https://quranenc.com/downloads/csv/spanish_garcia_v1.0.2-csv.1.csv",
+      "publisher": "QuranEnc",
+      "translator": "Spanish Translation - Isa Garcia",
+      "version": "1.0.2"
+    },
+    "spanish_montada_latin": {
+      "archiveSHA256": "6675fe79f9f65ef5dd49a1f038c2f05f722f93f28c251c70605c60651d0666ed",
+      "archiveURL": "https://quranenc.com/downloads/csv/spanish_montada_latin_v1.0.1-csv.1.csv",
+      "publisher": "QuranEnc",
+      "translator": "Spanish Translation (Latin American) - issued by Noor International",
+      "version": "1.0.1"
+    },
+    "hisn_es_risala": {
+      "title": "Saʿīd ibn ʿAlī ibn Wahf al-Qaḥṭānī, La fortaleza del musulmán: súplicas del Corán y la Sunnah, §106, p. 128",
+      "archiveSHA256": "a24562787beebfd34f38e69425771578f4a4d6e25f174b70f3d7f04816287f21",
+      "archiveURL": "https://risala.prh.gov.sa/storage/contents/1470/es_hisnul_muslim.pdf",
+      "translator": null,
+      "coordinateSystem": "Unicode code points of full physical PDF page text in PyMuPDF reading order with whitespace runs folded to one space.",
+      "physicalPage": 129,
+      "parentSHA256": "8681b62dbcf6f4f1ab98e9a341048b9349ee05dc22e9a2f468b862b417bed610",
+      "publicationRole": "Spanish paired-Hisn witness and its grading footnote. The same two formulas are separately attested, character-for-character, in IslamHouse distributions under its attributed, unchanged-republication terms."
+    },
+    "muslim_colombo_islamhouse": {
+      "title": "Sahîh Muslim, Oficina de Cultura y Difusión Islámica (Argentina), Libro de la fe, n.º 238, p. 102. IslamHouse.",
+      "archiveSHA256": "288d066f2ec52d3f6178bc2596ad8434c1d9b29dfafd80bb2af07ecdfe02fe8a",
+      "archiveURL": "https://d1.islamhouse.com/data/es/ih_books/parts/Sahih_Muslim/es_02_Los_funerales_en_el_Islam.pdf",
+      "translator": "Abdu Rahman Colombo Al-Ÿerrâhi (edición IslamHouse)",
+      "coordinateSystem": "Unicode code points of full physical PDF page text in PyMuPDF reading order with whitespace runs folded to one space.",
+      "physicalPage": 102,
+      "parentSHA256": "040c9292c29f77b803b6898a4e8f1fc4a9a6459a39abc58baf4464e51b8d3cfc",
+      "termsURL": "https://d1.islamhouse.com/html/faq.htm"
+    },
+    "uzaimin_fast_islamhouse": {
+      "title": "Muhámmad ibn Salih al-‘Uzaimin, El Ayuno. Preguntas y respuestas sobre sus reglas, p. 39. IslamHouse.",
+      "archiveSHA256": "939508e3ac4c109faf1365ed059b5fdf0cb322615fe1b3fb4211f7d6c4b5a073",
+      "archiveURL": "https://d1.islamhouse.com/data/es/ih_books/single/es-ayuno-preguntas-y-respuestas.pdf",
+      "translator": null,
+      "coordinateSystem": "Unicode code points of full physical PDF page text in PyMuPDF reading order with whitespace runs folded to one space.",
+      "physicalPage": 39,
+      "parentSHA256": "8e16a0102e8a6b5ab18b28ae0d5d68e6918b112d70c121390d3e0e359b89c611",
+      "termsURL": "https://d1.islamhouse.com/html/faq.htm"
+    },
+    "atfal_islamhouse": {
+      "title": "Lo que los niños musulmanes no deben ignorar, pregunta 34, p. 133. IslamHouse.",
+      "archiveSHA256": "79c8b0fac5d556a061b58bbf7ca551ce50d5a8ca12e71390ae3c894879f6ed28",
+      "archiveURL": "https://d1.islamhouse.com/data/es/ih_books/single/es-atfal.pdf",
+      "translator": null,
+      "coordinateSystem": "Unicode code points of full physical PDF page text in PyMuPDF reading order with whitespace runs folded to one space.",
+      "physicalPage": 133,
+      "parentSHA256": "b324fde58f0772553764e875cb1b32dcd26fc879badbe1330c46e85bd488d603",
+      "termsURL": "https://d1.islamhouse.com/html/faq.htm"
+    }
+  },
+  "occurrences": {
+    "Q1.1": {
+      "verse": "34:1",
+      "arabicParagraph": 1,
+      "sourceArabic": "كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ",
+      "arabicCodepointRange": [
+        342,
+        378
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "25:32",
+          "rowID": "2887",
+          "text": "Sabe que te lo he revelado gradualmente[1] para dar firmeza a tu corazón",
+          "range": [
+            98,
+            170
+          ],
+          "parentSHA256": "0917ad9743b605f8a391f16db514f9dfaf112b21d53e849f27737332580609eb",
+          "sha256": "09c15835395ed01cb4b620b67d6f3e786b7f6f28a76fa019edf0413ff76f4a1d",
+          "priorReaderVerbatimOffsets": [
+            4125
+          ],
+          "quoteScopedPublisherNote": "[1] En respuesta a cada situación.",
+          "kind": "published-quran",
+          "publisherFootnotes": "[1] En respuesta a cada situación."
+        }
+      ]
+    },
+    "Q1.2": {
+      "verse": "34:1",
+      "arabicParagraph": 2,
+      "sourceArabic": "فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ",
+      "arabicCodepointRange": [
+        193,
+        266
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "9:124",
+          "rowID": "1359",
+          "text": "Mientras que a los verdaderos creyentes sí les aumenta la fe, y se alegran por eso",
+          "range": [
+            112,
+            194
+          ],
+          "parentSHA256": "827593f0e17aa1539ef111545d65779fed038f8b98c6a5e26de3c59d01131055",
+          "sha256": "edf8f7e9d74eac9f7949b24d3d27396de6385d92073d55b4b992d02ad77d1da2",
+          "priorReaderVerbatimOffsets": [
+            4627
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.3": {
+      "verse": "34:1",
+      "arabicParagraph": 3,
+      "sourceArabic": "نَحْنُ أَكْثَرُ أَمْوَالًا وَأَوْلَادًا وَمَا نَحْنُ بِمُعَذَّبِينَ",
+      "arabicCodepointRange": [
+        117,
+        184
+      ],
+      "selections": [
+        {
+          "edition": "spanish_montada_latin",
+          "reference": "34:35",
+          "rowID": "3641",
+          "text": "Nosotros tenemos más riquezas e hijos y no seremos castigados",
+          "range": [
+            11,
+            72
+          ],
+          "parentSHA256": "045a887edadb6ed27744520b33d5bc9e73f3eab03ad8f5fcdd8043ef878d9f3b",
+          "sha256": "3b936744f8e15bd542757f06f92a9a5fba8cef34c981bf041a7c515312357c70",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.4": {
+      "verse": "34:1",
+      "arabicParagraph": 3,
+      "sourceArabic": "بَلْ مَكْرُ اللَّيْلِ وَالنَّهَارِ",
+      "arabicCodepointRange": [
+        285,
+        319
+      ],
+      "selections": [
+        {
+          "edition": "spanish_montada_latin",
+          "reference": "34:33",
+          "rowID": "3639",
+          "text": "¡No! Ustedes lo tramaron de noche y de día",
+          "range": [
+            50,
+            92
+          ],
+          "parentSHA256": "dae04d12398ebf83cd3cf511b6531df857c5181ee85c6c657be5190b892a8c66",
+          "sha256": "ceb68f62ce69e2bac9516d3f016d49627bb02d9308c296dbc7141e3869360cea",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.5": {
+      "verse": "34:1",
+      "arabicParagraph": 6,
+      "sourceArabic": "الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "arabicCodepointRange": [
+        126,
+        157
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "1:7",
+          "rowID": "7",
+          "text": "los que has colmado con Tus favores",
+          "range": [
+            16,
+            51
+          ],
+          "parentSHA256": "23baffc64fc06e825a3b4e844c554a250aa98d48c335f102cf53dcdf26d87fc4",
+          "sha256": "b4e974f2b5b4b3eb53f634ad8459516e8795231b71be65f53a93c5dfe015cade",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.6": {
+      "verse": "34:1",
+      "arabicParagraph": 6,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "arabicCodepointRange": [
+        241,
+        278
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "1:2",
+          "rowID": "2",
+          "text": "Todas las alabanzas son para Dios, Señor[1] de todo cuanto existe",
+          "range": [
+            3,
+            68
+          ],
+          "parentSHA256": "907942c0a350670968143ef96e5f03240f479b838b6a40c422505e9855a227e5",
+          "sha256": "2dcb3f9c61fc716ed63f6fc78dd0c319bc63aba029ce454721ac9a6a3353f1c9",
+          "priorReaderVerbatimOffsets": [
+            5163
+          ],
+          "quoteScopedPublisherNote": "[1] Cuando se refiere a Dios, el término árabe Rabb – رب , traducido como “Señor”, incluye los significados de poseedor, amo, gobernante, controlador, sustentador, proveedor, guardián y cuidador.",
+          "kind": "published-quran",
+          "publisherFootnotes": "[1] Cuando se refiere a Dios, el término árabe Rabb – رب , traducido como “Señor”, incluye los significados de poseedor, amo, gobernante, controlador, sustentador, proveedor, guardián y cuidador."
+        }
+      ]
+    },
+    "Q1.7": {
+      "verse": "34:1",
+      "arabicParagraph": 7,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ",
+      "arabicCodepointRange": [
+        191,
+        282
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "6:1",
+          "rowID": "790",
+          "text": "Alabado sea Dios que creó los cielos y la Tierra, y originó las tinieblas y la luz",
+          "range": [
+            3,
+            85
+          ],
+          "parentSHA256": "a778eb54f1124276b61b9b43cfe91a9670cb29f6cc26370dc5c353e1941b1d50",
+          "sha256": "08753f326b6193d725e37db1ed9f7a4067daaedec230e4df2fdd5995934ebb07",
+          "priorReaderVerbatimOffsets": [
+            5626
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.8": {
+      "verse": "34:1",
+      "arabicParagraph": 8,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا",
+      "arabicCodepointRange": [
+        159,
+        249
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "18:1",
+          "rowID": "2141",
+          "text": "¡Alabado sea Dios! Quien ha revelado a Su siervo el Libro en el que no hay contradicciones ni defectos[1]",
+          "range": [
+            3,
+            108
+          ],
+          "parentSHA256": "8258c6d01f9946a27d786c6fade2f044ccc97c1febd8ba775e89cd094ad99200",
+          "sha256": "bce1264a090df714dd6428f8217e5f2d067eae60d91abb3d0ce55da9fe511cba",
+          "priorReaderVerbatimOffsets": [
+            6035
+          ],
+          "quoteScopedPublisherNote": "[1] Ver Corán 4:82.",
+          "kind": "published-quran",
+          "publisherFootnotes": "[1] Ver Corán 4:82."
+        }
+      ]
+    },
+    "Q1.9": {
+      "verse": "34:1",
+      "arabicParagraph": 9,
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "arabicCodepointRange": [
+        192,
+        264
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "¡Alabado sea Dios, a Quien pertenece cuanto hay en los cielos y la Tierra!",
+          "range": [
+            3,
+            77
+          ],
+          "parentSHA256": "4d45ede6e38836f447cca86a58025729b92fb67866cdc771f79403a5a8891d05",
+          "sha256": "2ae65d191fe651d31b8c9faf244ab0623a182c069e01ea36b13333a487bb82f4",
+          "priorReaderVerbatimOffsets": [
+            2530,
+            2909,
+            7967,
+            11031
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.10": {
+      "verse": "34:1",
+      "arabicParagraph": 9,
+      "sourceArabic": "لَهُ",
+      "arabicCodepointRange": [
+        283,
+        287
+      ],
+      "selections": [
+        {
+          "kind": "arabic-language-example",
+          "text": "لَهُ",
+          "reference": "34:1"
+        }
+      ]
+    },
+    "H1.1": {
+      "verse": "34:1",
+      "arabicParagraph": 11,
+      "sourceArabic": "الحمد لله الذي بنعمته تتم الصالحات",
+      "arabicCodepointRange": [
+        48,
+        82
+      ],
+      "selections": [
+        {
+          "edition": "hisn_es_risala",
+          "reference": "Sunan Ibn Mājah 3803",
+          "rowID": "§106 / p. 128",
+          "physicalPage": 129,
+          "text": "Alabado sea Al-láh por cuya bendición las cosas buenas suceden",
+          "range": [
+            466,
+            528
+          ],
+          "parentSHA256": "8681b62dbcf6f4f1ab98e9a341048b9349ee05dc22e9a2f468b862b417bed610",
+          "sha256": "65dd02de71e1338275f2f6a8bb6d437b7fa03346fd94c2202b48739e64cbdaf8",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "attributedUnmodifiedPublicationWitness": {
+            "edition": "uzaimin_fast_islamhouse",
+            "physicalPage": 39,
+            "sourceURL": "https://d1.islamhouse.com/data/es/ih_books/single/es-ayuno-preguntas-y-respuestas.pdf",
+            "text": "Alabado sea Al-láh por cuya bendición las cosas buenas suceden",
+            "range": [
+              2403,
+              2465
+            ],
+            "parentSHA256": "8e16a0102e8a6b5ab18b28ae0d5d68e6918b112d70c121390d3e0e359b89c611",
+            "sha256": "65dd02de71e1338275f2f6a8bb6d437b7fa03346fd94c2202b48739e64cbdaf8",
+            "priorReaderVerbatimOffsets": []
+          },
+          "kind": "published-hadith",
+          "publisherFootnotes": ""
+        }
+      ],
+      "canonicalArabicURL": "https://sunnah.com/ibnmajah:3803",
+      "schoolGradingByWitness": "La edición de Ibn Mājah 3803 consultada indica ḍaʿīf (débil) según Darussalam. La nota 2 de Al-Qaḥṭānī menciona la vía de Ibn as-Sunnī (377), la autenticación de al-Ḥākim (1/499) y la de al-Albānī en Ṣaḥīḥ al-Ŷāmiʿ (4/201). Son valoraciones atribuidas a sus respectivos testimonios."
+    },
+    "H1.2": {
+      "verse": "34:1",
+      "arabicParagraph": 11,
+      "sourceArabic": "الحمد لله على كل حال",
+      "arabicCodepointRange": [
+        108,
+        128
+      ],
+      "selections": [
+        {
+          "edition": "hisn_es_risala",
+          "reference": "Sunan Ibn Mājah 3803",
+          "rowID": "§106 / p. 128",
+          "physicalPage": 129,
+          "text": "Alabado sea Al-láh en toda circunstancia",
+          "range": [
+            660,
+            700
+          ],
+          "parentSHA256": "8681b62dbcf6f4f1ab98e9a341048b9349ee05dc22e9a2f468b862b417bed610",
+          "sha256": "1849ec7d6a6bcacb32ba3553f90efb6b3e009c876d02a12dbb8170d40e46fb0e",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "attributedUnmodifiedPublicationWitness": {
+            "edition": "atfal_islamhouse",
+            "physicalPage": 133,
+            "sourceURL": "https://d1.islamhouse.com/data/es/ih_books/single/es-atfal.pdf",
+            "text": "Alabado sea Al-láh en toda circunstancia",
+            "range": [
+              318,
+              358
+            ],
+            "parentSHA256": "b324fde58f0772553764e875cb1b32dcd26fc879badbe1330c46e85bd488d603",
+            "sha256": "1849ec7d6a6bcacb32ba3553f90efb6b3e009c876d02a12dbb8170d40e46fb0e",
+            "priorReaderVerbatimOffsets": []
+          },
+          "kind": "published-hadith",
+          "publisherFootnotes": ""
+        }
+      ],
+      "canonicalArabicURL": "https://sunnah.com/ibnmajah:3803",
+      "schoolGradingByWitness": "La edición de Ibn Mājah 3803 consultada indica ḍaʿīf (débil) según Darussalam. La nota 2 de Al-Qaḥṭānī menciona la vía de Ibn as-Sunnī (377), la autenticación de al-Ḥākim (1/499) y la de al-Albānī en Ṣaḥīḥ al-Ŷāmiʿ (4/201). Son valoraciones atribuidas a sus respectivos testimonios."
+    },
+    "Q1.11": {
+      "verse": "34:1",
+      "arabicParagraph": 12,
+      "sourceArabic": "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "arabicCodepointRange": [
+        44,
+        90
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "a Quien pertenece cuanto hay en los cielos y la Tierra",
+          "range": [
+            22,
+            76
+          ],
+          "parentSHA256": "4d45ede6e38836f447cca86a58025729b92fb67866cdc771f79403a5a8891d05",
+          "sha256": "2da1f26af6c619338b1997e0d7ce03a7f840a39cf950be3ad9254fa85099a7e7",
+          "priorReaderVerbatimOffsets": [
+            2549,
+            2928,
+            7986,
+            11050
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.12": {
+      "verse": "34:1",
+      "arabicParagraph": 13,
+      "sourceArabic": "وَلَهُ الْحَمْدُ فِي الْآخِرَةِ",
+      "arabicCodepointRange": [
+        15,
+        46
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "Suyas serán las alabanzas en la otra vida",
+          "range": [
+            78,
+            119
+          ],
+          "parentSHA256": "4d45ede6e38836f447cca86a58025729b92fb67866cdc771f79403a5a8891d05",
+          "sha256": "7d59ce629d9069006dfe1b837d7b7863ca701fa2c0cf3079297f2d73a8999ab5",
+          "priorReaderVerbatimOffsets": [
+            2605,
+            2984,
+            8042,
+            11106
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.13": {
+      "verse": "34:1",
+      "arabicParagraph": 13,
+      "sourceArabic": "مَالِكِ يَوْمِ الدِّينِ",
+      "arabicCodepointRange": [
+        154,
+        177
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "1:4",
+          "rowID": "4",
+          "text": "Soberano absoluto del Día del Juicio Final",
+          "range": [
+            3,
+            45
+          ],
+          "parentSHA256": "bc92db95641b0c629fda153b4738537bf2b551c8f48613e192a541661218b448",
+          "sha256": "d7387b9013ae7957ff6fd454a0285cbe36280bcdc38ca1772bc6e19f0a4a1cc2",
+          "priorReaderVerbatimOffsets": [
+            8330
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.14": {
+      "verse": "34:1",
+      "arabicParagraph": 14,
+      "sourceArabic": "ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِعْ عَلَيْهِ صَبْرًا",
+      "arabicCodepointRange": [
+        406,
+        458
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "18:82",
+          "rowID": "2222",
+          "text": "Esta es la interpretación de aquello que no pudiste soportar con paciencia",
+          "range": [
+            304,
+            378
+          ],
+          "parentSHA256": "b874917239a2288e94687a458a9b3b2d16a4f2b38f2ff7f43277d2ae8356716c",
+          "sha256": "eb10e0855ab8a6a76f66374bf26615efbf02ff667fda9fcfe6af38ce85d98be8",
+          "priorReaderVerbatimOffsets": [
+            9503
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.15": {
+      "verse": "34:1",
+      "arabicParagraph": 15,
+      "sourceArabic": "إِنَّمَا نُمْلِي لَهُمْ لِيَزْدَادُوا إِثْمًا",
+      "arabicCodepointRange": [
+        160,
+        205
+      ],
+      "selections": [
+        {
+          "edition": "spanish_montada_latin",
+          "reference": "3:178",
+          "rowID": "471",
+          "text": "Se lo aplazamos para que pequen más",
+          "range": [
+            98,
+            133
+          ],
+          "parentSHA256": "4eda5aafc5282caeb1b5204f06562e990ff5ee3ceff59bc4f8cb9a7287f76c13",
+          "sha256": "ad9e33b0bb67802cf2adbcbe0acb9b488e1a89db48d22938188b1759b5a61dc9",
+          "priorReaderVerbatimOffsets": [],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "Q1.16": {
+      "verse": "34:1",
+      "arabicParagraph": 16,
+      "sourceArabic": "يَوْمَ يَدْعُوكُمْ فَتَسْتَجِيبُونَ بِحَمْدِهِ",
+      "arabicCodepointRange": [
+        44,
+        90
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "17:52",
+          "rowID": "2081",
+          "text": "El día que los convoque responderán alabándolo",
+          "range": [
+            4,
+            50
+          ],
+          "parentSHA256": "5c8a27f40f3f97be30b6bb5f795b41c692429b3c23d00643287d692271f4b8d4",
+          "sha256": "56e25601f5e98a94223684acf4fdc534ea419f0abfd820ebcea5274a694e6e26",
+          "priorReaderVerbatimOffsets": [
+            9762
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    },
+    "H1.3": {
+      "verse": "34:1",
+      "arabicParagraph": 17,
+      "sourceArabic": "ولا يهلك على الله إلا هالك",
+      "arabicCodepointRange": [
+        392,
+        418
+      ],
+      "selections": [
+        {
+          "edition": "muslim_colombo_islamhouse",
+          "reference": "Ṣaḥīḥ Muslim 131b",
+          "rowID": "238",
+          "physicalPage": 102,
+          "text": "Y Allah no destruye a nadie excepto aquel que esté condenado a la destrucción",
+          "range": [
+            1786,
+            1863
+          ],
+          "parentSHA256": "040c9292c29f77b803b6898a4e8f1fc4a9a6459a39abc58baf4464e51b8d3cfc",
+          "sha256": "4d46c124e7cb67aafaec9e4afa3b8bf96898bd3aa538a04964f93ea5fe3bef9f",
+          "priorReaderVerbatimOffsets": [
+            10189
+          ],
+          "quoteScopedPublisherNote": "",
+          "editionMarginalNote": "(1) Nadie será condenado excepto quien esté condenado a la destrucción. ¿Y quién puede ser este desafortunado? Aquel que deliberadamente persiste en albergar malos pensamientos y cometer malas acciones; el que evita el bien a propósito y no hace el menor esfuerzo para tener buenos pensamientos, expresar buenas ideas o hacer buenas acciones.",
+          "parallelEdition": {
+            "title": "Edición digital de un tomo, p. 54, n.º 238",
+            "url": "https://www.muslim-library.com/dl/books/spanish_Sahih_Muslim.pdf#page=54",
+            "sha256": "1f2d44def4685f532a36e8f1eeb6f128d20185efb3f3f6c0c3e5e04b70d15218"
+          },
+          "kind": "published-hadith",
+          "publisherFootnotes": ""
+        }
+      ],
+      "canonicalArabicURL": "https://sunnah.com/muslim:131b",
+      "schoolGradingByWitness": "La última cláusula se encuentra en la variante 131b, que la edición española numera 238."
+    },
+    "Q1.17": {
+      "verse": "34:1",
+      "arabicParagraph": 19,
+      "sourceArabic": "وَهُوَ الْحَكِيمُ الْخَبِيرُ",
+      "arabicCodepointRange": [
+        138,
+        166
+      ],
+      "selections": [
+        {
+          "edition": "spanish_garcia",
+          "reference": "34:1",
+          "rowID": "3607",
+          "text": "Él es el Sabio, el que está bien informado",
+          "range": [
+            121,
+            163
+          ],
+          "parentSHA256": "4d45ede6e38836f447cca86a58025729b92fb67866cdc771f79403a5a8891d05",
+          "sha256": "ec715bf671d327dd34c8fa161302c80f08793bad95968f36d9c9c0d4bc781279",
+          "priorReaderVerbatimOffsets": [
+            2648,
+            3027,
+            8085,
+            11149
+          ],
+          "quoteScopedPublisherNote": "",
+          "kind": "published-quran",
+          "publisherFootnotes": ""
+        }
+      ]
+    }
+  },
+  "sourceNotes": [
+    "QuranEnc. Traducción de Muhammad Isa García v1.0.2-csv.1; Noor International para Latinoamérica v1.0.1-csv.1 (34:33, 34:35 y 3:178).",
+    "25:32 [1] En respuesta a cada situación.",
+    "1:2 [1] Cuando se refiere a Dios, el término árabe Rabb – رب , traducido como “Señor”, incluye los significados de poseedor, amo, gobernante, controlador, sustentador, proveedor, guardián y cuidador.",
+    "18:1 [1] Ver Corán 4:82.",
+    "Lahu (لَهُ) es la expresión árabe examinada; «a Él» es una glosa del comentario.",
+    "Para las dos fórmulas de Ibn Mājah 3803, véase al-Qaḥṭānī, La fortaleza del musulmán, §106, p. 128, ed. Risala. La primera coincide exactamente con El Ayuno, de Ibn al-‘Uzaimin, p. 39, y la segunda con Lo que los niños musulmanes no deben ignorar, pregunta 34, p. 133 (IslamHouse).",
+    "La edición de Ibn Mājah 3803 consultada indica ḍaʿīf (débil) según Darussalam. La nota 2 de Al-Qaḥṭānī menciona la vía de Ibn as-Sunnī (377), la autenticación de al-Ḥākim (1/499) y la de al-Albānī en Ṣaḥīḥ al-Ŷāmiʿ (4/201). Son valoraciones atribuidas a sus respectivos testimonios.",
+    "El cierre de Muslim 131b corresponde al n.º 238 de la traducción de Abdu Rahman Colombo Al-Ÿerrâhi, Sahîh Muslim, Oficina de Cultura y Difusión Islámica de Argentina, p. 102 del ejemplar distribuido por IslamHouse. La nota 1 de esta edición lo explica en relación con quien persiste deliberadamente en el mal.",
+    "La primera fórmula aparece con la expresión «las cosas buenas suceden». El árabe alude a las buenas obras que llegan a término por el favor de Al-lah."
+  ]
+}
