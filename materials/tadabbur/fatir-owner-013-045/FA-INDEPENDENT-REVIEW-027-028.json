@@ -1,0 +1,23 @@
+{
+  "decision": "AGREE",
+  "locale": "fa",
+  "scope": "Persian Fāṭir 35:27–28",
+  "reviewer": {
+    "role": "Independent Arabic–Persian and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "14b6bb1200dfe270509389dc0e8c186d44b9436e437f9b7784cc0f2b83dc2678",
+  "bindingsSHA256": "187f0ca24f4c48cc274a3112339cdc9f0074a60b7d73a18c22d1604d6510b203",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:27": 5,
+    "35:28": 9
+  },
+  "boundOccurrences": 18,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Reviewed all 14 owner paragraphs, three soil descriptions and separate recitation readings in 35:28 with exact letters and sources."
+  }
+}

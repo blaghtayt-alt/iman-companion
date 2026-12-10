@@ -574,3 +574,39 @@ The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](h
 ## Filipino · Fāṭir 35:24–27
 
 - [Final reader](FIL-FINAL-024-027.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-024-027.json) · [Independent review](FIL-INDEPENDENT-REVIEW-024-027.json)
+
+## Filipino · Fāṭir 35:28–30
+
+- [Final reader](FIL-FINAL-028-030.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-028-030.json) · [Independent review](FIL-INDEPENDENT-REVIEW-028-030.json)
+
+## Thai · Fāṭir 35:15–18
+
+- [Final reader](TH-FINAL-015-018.md) · [Quotation bindings](TH-QUOTE-BINDINGS-015-018.json) · [Independent review](TH-INDEPENDENT-REVIEW-015-018.json)
+
+## Thai · Fāṭir 35:19–23
+
+- [Final reader](TH-FINAL-019-023.md) · [Quotation bindings](TH-QUOTE-BINDINGS-019-023.json) · [Independent review](TH-INDEPENDENT-REVIEW-019-023.json)
+
+## Thai · Fāṭir 35:24–27
+
+- [Final reader](TH-FINAL-024-027.md) · [Quotation bindings](TH-QUOTE-BINDINGS-024-027.json) · [Independent review](TH-INDEPENDENT-REVIEW-024-027.json)
+
+## Uzbek · Fāṭir 35:19–23
+
+- [Final reader](UZ-FINAL-019-023.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-019-023.json) · [Independent review](UZ-INDEPENDENT-REVIEW-019-023.json)
+
+## Persian · Fāṭir 35:27–28
+
+- [Final reader](FA-FINAL-027-028.md) · [Quotation bindings](FA-QUOTE-BINDINGS-027-028.json) · [Independent review](FA-INDEPENDENT-REVIEW-027-028.json)
+
+## Persian · Fāṭir 35:29–30
+
+- [Final reader](FA-FINAL-029-030.md) · [Quotation bindings](FA-QUOTE-BINDINGS-029-030.json) · [Independent review](FA-INDEPENDENT-REVIEW-029-030.json)
+
+## Persian · Fāṭir 35:31–33
+
+- [Final reader](FA-FINAL-031-033.md) · [Quotation bindings](FA-QUOTE-BINDINGS-031-033.json) · [Independent review](FA-INDEPENDENT-REVIEW-031-033.json)
+
+## Persian · Fāṭir 35:34–35
+
+- [Final reader](FA-FINAL-034-035.md) · [Quotation bindings](FA-QUOTE-BINDINGS-034-035.json) · [Independent review](FA-INDEPENDENT-REVIEW-034-035.json)

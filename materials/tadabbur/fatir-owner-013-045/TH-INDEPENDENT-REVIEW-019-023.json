@@ -1,0 +1,26 @@
+{
+  "decision": "AGREE",
+  "locale": "th",
+  "scope": "Thai Fāṭir 35:19–23",
+  "reviewer": {
+    "role": "Independent Arabic–Thai and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "148baad14eb92a27c49f38d3004453040a9a5cea850c0a22e33287b472edb3aa",
+  "bindingsSHA256": "560175dd07e17a1c618749994248f3339e1adc234098467a5732876270406ca6",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:19": 4,
+    "35:20": 3,
+    "35:21": 5,
+    "35:22": 4,
+    "35:23": 3
+  },
+  "boundOccurrences": 16,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Reviewed 19 complete Arabic paragraphs and Thai prose. The analogy, female subject, direct Tirmidhi quotation and indirect descriptions all retain their intended distinctions."
+  }
+}
