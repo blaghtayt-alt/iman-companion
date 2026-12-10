@@ -610,3 +610,47 @@ The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](h
 ## Persian · Fāṭir 35:34–35
 
 - [Final reader](FA-FINAL-034-035.md) · [Quotation bindings](FA-QUOTE-BINDINGS-034-035.json) · [Independent review](FA-INDEPENDENT-REVIEW-034-035.json)
+
+## Filipino · Fāṭir 35:31–32
+
+- [Final reader](FIL-FINAL-031-032.md) · [Quotation bindings](FIL-QUOTE-BINDINGS-031-032.json) · [Independent review](FIL-INDEPENDENT-REVIEW-031-032.json)
+
+## Persian · Fāṭir 35:36–37
+
+- [Final reader](FA-FINAL-036-037.md) · [Quotation bindings](FA-QUOTE-BINDINGS-036-037.json) · [Independent review](FA-INDEPENDENT-REVIEW-036-037.json)
+
+## Persian · Fāṭir 35:38–40
+
+- [Final reader](FA-FINAL-038-040.md) · [Quotation bindings](FA-QUOTE-BINDINGS-038-040.json) · [Independent review](FA-INDEPENDENT-REVIEW-038-040.json)
+
+## Persian · Fāṭir 35:41–42
+
+- [Final reader](FA-FINAL-041-042.md) · [Quotation bindings](FA-QUOTE-BINDINGS-041-042.json) · [Independent review](FA-INDEPENDENT-REVIEW-041-042.json)
+
+## Persian · Fāṭir 35:43–43
+
+- [Final reader](FA-FINAL-043-043.md) · [Quotation bindings](FA-QUOTE-BINDINGS-043-043.json) · [Independent review](FA-INDEPENDENT-REVIEW-043-043.json)
+
+## Persian · Fāṭir 35:44–45
+
+- [Final reader](FA-FINAL-044-045.md) · [Quotation bindings](FA-QUOTE-BINDINGS-044-045.json) · [Independent review](FA-INDEPENDENT-REVIEW-044-045.json)
+
+## Uzbek · Fāṭir 35:24–27
+
+- [Final reader](UZ-FINAL-024-027.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-024-027.json) · [Independent review](UZ-INDEPENDENT-REVIEW-024-027.json)
+
+## Uzbek · Fāṭir 35:28–30
+
+- [Final reader](UZ-FINAL-028-030.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-028-030.json) · [Independent review](UZ-INDEPENDENT-REVIEW-028-030.json)
+
+## Uzbek · Fāṭir 35:31–32
+
+- [Final reader](UZ-FINAL-031-032.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-031-032.json) · [Independent review](UZ-INDEPENDENT-REVIEW-031-032.json)
+
+## Uzbek · Fāṭir 35:33–35
+
+- [Final reader](UZ-FINAL-033-035.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-033-035.json) · [Independent review](UZ-INDEPENDENT-REVIEW-033-035.json)
+
+## Uzbek · Fāṭir 35:36–37
+
+- [Final reader](UZ-FINAL-036-037.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-036-037.json) · [Independent review](UZ-INDEPENDENT-REVIEW-036-037.json)
