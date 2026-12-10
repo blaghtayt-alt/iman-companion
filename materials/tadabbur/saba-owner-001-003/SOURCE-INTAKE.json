@@ -1,8 +1,8 @@
 {
   "scope": "34:1–3",
   "status": "owner-supplied source. Translation and reader review pending.",
-  "composition": "Exact supplied paragraphs in verse order, with LF line endings and Markdown headings.",
-  "sourceSHA256": "9b60910da851a88666177f78bf5f06efa9e95727ca46760682c0a8ee8331f787",
+  "composition": "Submitted paragraphs in verse order, with LF line endings, Markdown headings and the one owner-approved correction below.",
+  "sourceSHA256": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
   "earlierVersion": "materials/tadabbur/ar/extended/034.md",
   "passages": [
     {
@@ -21,7 +21,23 @@
       "ayah": "34:3",
       "paragraphs": 10,
       "suppliedSHA256": "6f019dc44005b6ef702d7cd0032bee3c868fd93da0f3091bb2d6fcf6713bf872",
-      "normalizedBodySHA256": "510eddfd5cd4e673ae1cd7909ce2fdaf737f884f1217278c3308aa4355df887a"
+      "normalizedBodySHA256": "4fb881c35ff3249bfa1f35e7a898b967d2234ba0eff65394e3897e990b1dd2f9"
+    }
+  ],
+  "initialSourceSHA256": "9b60910da851a88666177f78bf5f06efa9e95727ca46760682c0a8ee8331f787",
+  "ownerCorrections": [
+    {
+      "ayah": "34:3",
+      "paragraph": 2,
+      "before": "حتى يأتي في أربع آيات متتالية قرب ختامها",
+      "after": "حتى يأتي في خمس آيات متتالية قرب ختامها",
+      "verification": [
+        "34:46",
+        "34:47",
+        "34:48",
+        "34:49",
+        "34:50"
+      ]
     }
   ]
 }
