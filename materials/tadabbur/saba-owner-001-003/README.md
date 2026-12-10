@@ -97,3 +97,9 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 - [Final Bengali reader](BN-FINAL-001.md)
 - [Exact quotation bindings](BN-QUOTE-BINDINGS-001.json)
 - [Independent bilingual and standalone Bengali review](BN-REVIEW-001.json)
+
+## Brazilian Portuguese · Sabaʾ 34:1
+
+- [Final Brazilian Portuguese reader](PT-FINAL-001.md)
+- [Exact quotation bindings](PT-QUOTE-BINDINGS-001.json)
+- [Independent bilingual and standalone Portuguese review](PT-REVIEW-001.json)
