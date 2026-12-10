@@ -1,0 +1,71 @@
+{
+  "reviewer": "Independent AI bilingual reviewer, assigned separately from the French commentary author and 24–35 quotation selector",
+  "scope": "French Fāṭir 35:28, 35:29 and 35:30, complete three-passage reader and associated quotation bindings.",
+  "decision": "AGREE / APPROVED FINAL FOR THIS EXACT FRENCH FILE",
+  "reader": "FR-FINAL-028-030.md",
+  "readerSHA256": "a5cdb3faf8e758fe83466f940431e35c2e03dd912e2f475c85a09aa818f1c1cf",
+  "quoteBindings": "FR-QUOTE-BINDINGS-028-030.json",
+  "quoteBindingsSHA256": "2c5f0e5dc9193689e6865967cea2f8ec3b37b843c64cac15dfcf8a2bdffde4a0",
+  "ownerArabicSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "arabicSectionExtractSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "dispositionByVerse": {
+    "28": {
+      "paragraphs": 9,
+      "quotedOccurrences": 13,
+      "sourceSectionStringSHA256": "f5971c527d49f4b08e1fe8629102cf127fb1703a35ab10c6833f0403726e6912",
+      "targetSectionStringSHA256": "582c78c524439e8bb35d6fef8459732f9de5cc1df14a91579c919ef331279d33",
+      "decision": "AGREE"
+    },
+    "29": {
+      "paragraphs": 11,
+      "quotedOccurrences": 12,
+      "sourceSectionStringSHA256": "e1b4e6b06d1b0b0bd7574dda2910a233b7be72bbc3d67a0cbc063501c055a638",
+      "targetSectionStringSHA256": "ffae34466adefd0a42c6f5d6b466033b2ab590834fa5d404413a115877e7d2a2",
+      "decision": "AGREE"
+    },
+    "30": {
+      "paragraphs": 7,
+      "quotedOccurrences": 14,
+      "sourceSectionStringSHA256": "67a1925a3e50ce3940b62354e0eba7a3e62d178b4461b108275fbda97c793a7d",
+      "targetSectionStringSHA256": "d313aae7a96705cc68ee872c83aea8ca5f02e8308c34c4e06fcab32edbb66487",
+      "decision": "AGREE"
+    }
+  },
+  "bilingualRead": "Compared 9 + 11 + 7 paragraphs against the Arabic owner text, including grammar of both pause readings, recitation and following, distinctions between Arabic verb forms, the named collections and the separate exchanges in Muslim 189, and the three acts and three honours in 76. Followed each speaker, scope and modality.",
+  "targetOnlyRead": "Separately read all 27 French paragraphs, heading, verse transitions and attached note at the final candidate hash. The subject/object explanation and bridge between Noor and Maach read coherently. The body is approved for the named passage.",
+  "quoteVerification": {
+    "publishedQuranWindows": 32,
+    "Qur’anic pause sign": 1,
+    "publishedNotes": 1,
+    "publishedFawazBilingual": 1,
+    "traduction du sens de la recension arabe citée": 1,
+    "publishedHadeethEnc": 6
+  },
+  "ownerOccurrences": 39,
+  "publisherNotes": [
+    "96:19 note 1 reproduced in reader. The additional contextual phrase gains impérissables in verse 30 paragraph 1 is verbatim from Maach 35:29."
+  ],
+  "sourceAndReadabilityDecisions": [
+    {
+      "location": "28.1–4",
+      "decision": "AGREE",
+      "resolution": "The edition places the French words C’est ainsi que at the beginning of the next sentence. The revised passage explicitly shows the Arabic word, which bears the pause, and explains its backward and forward links separately. The object is Allah and the subject is the scholars. The verbatim edition’s capital S in Seuls remains intact."
+    },
+    {
+      "location": "29.8 S29-02",
+      "decision": "AGREE",
+      "resolution": "The supplied reading has وإني; the speaker remains the Qur’an and the French retains first person moi / je, the limiting temporal reference aujourd’hui and the contrast from one merchant to all commerce. The first limb compte sur son commerce gives the merchant’s reliance on obtaining his trade’s return, which the subsequent sentence explains. The second limb retains the Arabic commercial image and the whole is introduced as a rendering in meaning. The optional suggestion to harmonize the two predicates is stylistic; this form is acceptable. Other narrations with second-person وإنك are outside the quote."
+    },
+    {
+      "location": "29.11",
+      "decision": "AGREE",
+      "resolution": "The revised sentence now gives time and effort their proper objects and preserves the Arabic warning regarding the recitation and study of the Qur’an."
+    },
+    {
+      "location": "30.3–7",
+      "decision": "AGREE",
+      "resolution": "The first and fifth replies in Muslim 189 align to distinct appropriate spans. The Scripture and narration quotations and the commentary about favour beyond what was earned remain distinguished."
+    }
+  ],
+  "reviewCharacter": "Independent AI editorial and textual review; the decision is limited to the identified bytes and language."
+}

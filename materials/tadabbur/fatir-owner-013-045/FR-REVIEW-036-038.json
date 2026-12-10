@@ -1,0 +1,62 @@
+{
+  "reviewer": "Independent AI Arabic-to-French reviewer, distinct from commentary author; same reviewer previously prepared the quotation source map for 36–45.",
+  "scope": "French final 35:36–38 plus attached French quote notes and bindings",
+  "decision": "AGREE / APPROVED FINAL FOR THESE EXACT BYTES",
+  "reader": "FR-FINAL-036-038.md",
+  "readerSHA256": "fdd22786beb22a9020ef4868da3c5a2ecf6fa5572801c1578fe7b4137d2534fc",
+  "quoteBindings": "FR-QUOTE-BINDINGS-036-038.json",
+  "quoteBindingsSHA256": "78a19e4b40947963265a48975dfa4a591b4dac3f3fca1965a0fa1fca56568337",
+  "ownerArabicSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "sourceSectionExtractSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "sections": {
+    "36": {
+      "paragraphs": 4,
+      "ownerOccurrences": 8,
+      "sourceSectionStringSHA256": "46bde96f282455de06193dbe3c1ca6b195c6d1dc2bb62561d85593fd90bd7c33",
+      "finalSectionStringSHA256": "bb1e20b0c5fa2a8f2aae0d647364a462ab0bdb031a2e622b65ef41c714f721b4",
+      "decision": "AGREE"
+    },
+    "37": {
+      "paragraphs": 10,
+      "ownerOccurrences": 14,
+      "sourceSectionStringSHA256": "5ec55b0ec62d44d7987ddf2c8f073f77ff6572ba7aef6f937eec079f0d6a803a",
+      "finalSectionStringSHA256": "5f28fbbea75a17d2fa0614243a8d318d463bcdd8d702b749ba1b2f6812a8c73d",
+      "decision": "AGREE"
+    },
+    "38": {
+      "paragraphs": 2,
+      "ownerOccurrences": 4,
+      "sourceSectionStringSHA256": "9396df0909ea5d548a75077622cec5fa8d9e8b3887def1bf04b03763fcb35f45",
+      "finalSectionStringSHA256": "3d15d124f3ec804a47a12b76dc92baa906ce730589ab2368a1703da5d27deb9d",
+      "decision": "AGREE"
+    }
+  },
+  "checks": {
+    "exact published Quran excerpt": 21,
+    "publishedVerseWindows": 24,
+    "source-language grammatical term in commentary": 1,
+    "notes": 2,
+    "verbatim prior French reader excerpt": 4
+  },
+  "totalSourceOccurrences": 26,
+  "bilingualPass": "Read all four Arabic paragraphs of 36, ten of 37 and two of 38 compared to the complete French text. Content, speakers, quoted passage boundaries, warnings, exceptions and interpretive alternatives are preserved. Checked 26 marked displays in paragraph order, 24 published Qur’an windows in their full French parent records, both associated publisher notes, and the four French report quotations against their exact earlier French reader spans.",
+  "targetOnlyPass": "Separately reread the exact revised French from its credits through its two footnotes. The lemmata and speakers can be followed, including the exact edition’s compact différemment at verse 37. The two distinct explanations in 38 remain clearly separated.",
+  "changesAccepted": [
+    {
+      "location": "Front matter",
+      "change": "A list with three French edition credits now reads naturally."
+    },
+    {
+      "location": "36.2",
+      "change": "« les plus dures du châtiment » conveys أشد without the potential extra suggestion of cruelty."
+    },
+    {
+      "location": "36.3",
+      "change": "The intensifying form of كفور is explained after the self-contained excerpt, avoiding a syntactic break after its retained period."
+    },
+    {
+      "location": "38.1",
+      "change": "« ce qu’ils portent réellement dans leur cœur » preserves حقيقة ما في صدورهم without imputing deliberate concealment in this sentence."
+    }
+  ]
+}
