@@ -1,0 +1,686 @@
+{
+  "scope": "Urdu source review for Sabaʾ 34:1",
+  "readerSHA256": "5f5abd235aa82302195ab5ae17e04d65be689788ccfa8b86f65930967c40871e",
+  "ownerSHA256": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+  "editions": {
+    "urdu_junagarhi": {
+      "edition": "urdu_junagarhi",
+      "version": "1.1.3",
+      "translator": "Urdu Translation - Muhammad Junagarhi",
+      "archiveSHA256": "027cd258d87285bdb8afbffa60fd141c450a1d029b14c16501355ab24481fec4",
+      "archiveURL": "https://quranenc.com/downloads/csv/urdu_junagarhi_v1.1.3-csv.1.csv",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/ur/browse/urdu_junagarhi/34",
+      "terms": "https://quranenc.com/en/home"
+    },
+    "ur.maududi": {
+      "edition": "ur.maududi",
+      "version": "Tanzil, 2010-11-15",
+      "translator": "Abul A'ala Maududi",
+      "archiveSHA256": "24feef067b0fed09c58bf5835b226801961f49352b8e553f8daf3c63ec77cd30",
+      "archiveURL": "https://tanzil.net/trans/?transID=ur.maududi&type=txt",
+      "publisher": "Tanzil",
+      "online": "https://tanzil.net/#trans/ur.maududi/34:1",
+      "terms": "https://tanzil.net/trans/"
+    }
+  },
+  "occurrences": {
+    "Q1.1": {
+      "verse": "34:1",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        342,
+        378
+      ],
+      "sourceArabic": "كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "urdu_junagarhi",
+          "reference": "25:32",
+          "rowID": "2887",
+          "text": "اسی طرح ہم نے (تھوڑا تھوڑا کرکے) اتارا تاکہ اس سے ہم آپ کا دل قوی رکھیں",
+          "range": [
+            78,
+            149
+          ],
+          "sha256": "68edb2cfd1767d5c275f0925f70066d3167d268365a9f0eece874a674fbcf867",
+          "parentSHA256": "e087f0b9f560b47ae1936f8ab887ad4a2e9e5e609c589cb1c5c072e6bbf9290c",
+          "priorReaderVerbatimOffsets": [
+            1898
+          ],
+          "priorGitReaderOffsets": {
+            "materials/tadabbur/fatir-owner-final-003-009/reader-ur.md": [
+              18724
+            ],
+            "materials/tadabbur/ur/extended/035.md": [
+              23941
+            ],
+            "materials/tadabbur/ur/extended/093.md": [
+              8650
+            ]
+          },
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Urdu Translation - Muhammad Junagarhi",
+          "link": "https://quranenc.com/ur/browse/urdu_junagarhi/25"
+        }
+      ]
+    },
+    "Q1.2": {
+      "verse": "34:1",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        193,
+        266
+      ],
+      "sourceArabic": "فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "9:124",
+          "rowID": "9:124",
+          "text": "جو لوگ ایمان لائے ہیں ان کے ایمان میں تو فی الواقع (ہر نازل ہونے والی سورت نے) اضافہ ہی کیا ہے اور وہ اس سے دلشاد ہیں",
+          "range": [
+            166,
+            283
+          ],
+          "sha256": "3ca15d22f81f678666cd75c4e63947e4ac9472e780965ad0fa192ebe7f18804a",
+          "parentSHA256": "2f94d2933a17cbd7cf05841f39f574ec44ca5457901d5d04af969b45ecec5f8b",
+          "priorReaderVerbatimOffsets": [
+            2144
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/9:124"
+        }
+      ]
+    },
+    "Q1.3": {
+      "verse": "34:1",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        117,
+        184
+      ],
+      "sourceArabic": "نَحْنُ أَكْثَرُ أَمْوَالًا وَأَوْلَادًا وَمَا نَحْنُ بِمُعَذَّبِينَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "34:35",
+          "rowID": "34:35",
+          "text": "ہم تم سے زیادہ مال اولاد رکھتے ہیں اور ہم ہرگز سزا پانے والے نہیں ہیں",
+          "range": [
+            26,
+            95
+          ],
+          "sha256": "d97e7d351005c4d9c7290c153daa795eb01ee8dd043a633f174269d2f3eebce4",
+          "parentSHA256": "a9bde3b0e2ac8bad71aa3bf65ec64b07a3008ad8054598b9559856c622aa126d",
+          "priorReaderVerbatimOffsets": [
+            108149,
+            149618
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/34:35"
+        }
+      ]
+    },
+    "Q1.4": {
+      "verse": "34:1",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        285,
+        319
+      ],
+      "sourceArabic": "بَلْ مَكْرُ اللَّيْلِ وَالنَّهَارِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "34:33",
+          "rowID": "34:33",
+          "text": "نہیں، بلکہ شب و روز کی مکاری تھی",
+          "range": [
+            47,
+            79
+          ],
+          "sha256": "a25fd6fafc6a8d2b310f6ee1c404c4e81fe0bdd3a747a6c4969c5e97388d2bc1",
+          "parentSHA256": "4a737b11f946abd8c25279b7ee41aeb983b8ecf2e35e04b8ad8049c5791907a1",
+          "priorReaderVerbatimOffsets": [
+            99888
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/34:33"
+        }
+      ]
+    },
+    "Q1.5": {
+      "verse": "34:1",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        126,
+        157
+      ],
+      "sourceArabic": "الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "urdu_junagarhi",
+          "reference": "1:7",
+          "rowID": "7",
+          "text": "جن پر تو نے انعام کیا[1]",
+          "range": [
+            16,
+            40
+          ],
+          "sha256": "cec2fb7a6c3039619ce15e0a2307b6ac8a2edd7dd9000ffbb9d387736c281480",
+          "parentSHA256": "3fb5813f9eb253cbba5fa9848bba9c9510d3cba701142c79c446f9d2687e624d",
+          "priorReaderVerbatimOffsets": [],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {
+            "1": "[1] یہ صراط مستقیم کی وضاحت ہے کہ یہ سیدھا راستہ وہ ہے جس پر وہ لوگ چلے، جن پر تیرا انعام ہوا، یہ منعم علیہ گروہ ہے انبیا شہدا صدیقین اور صالحین کا۔ جیسا کہ سورۂ نساء میں ہے: «وَمَنْ يُطِعِ اللَّهَ وَالرَّسُولَ فَأُولَئِكَ مَعَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِمْ مِنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا» (النساء: 69) ”اور جو اللہ اور اس کے رسول (صلى الله عليه وسلم) کی اطاعت کرتے ہیں، وہ قیامت کے روز ان لوگوں کے ساتھ ہوں گے جن پر اللہ نے انعام کیا، یعنی انبیا، صدیقین، شہدا، اور صالحین، اور ان لوگوں کی رفاقت بہت ہی خوب ہے۔“ اس آیت میں یہ بھی وضاحت کردی گئی ہے کہ انعام یافتہ لوگوں کا یہ راستہ اطاعت الٰہی اور اطاعت رسول (صلى الله عليه وسلم) ہی کا راستہ ہے، نہ کہ کوئی اور راستہ۔"
+          },
+          "quoteScopedPublisherNote": "[1] یہ صراط مستقیم کی وضاحت ہے کہ یہ سیدھا راستہ وہ ہے جس پر وہ لوگ چلے، جن پر تیرا انعام ہوا، یہ منعم علیہ گروہ ہے انبیا شہدا صدیقین اور صالحین کا۔ جیسا کہ سورۂ نساء میں ہے: «وَمَنْ يُطِعِ اللَّهَ وَالرَّسُولَ فَأُولَئِكَ مَعَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِمْ مِنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا» (النساء: 69) ”اور جو اللہ اور اس کے رسول (صلى الله عليه وسلم) کی اطاعت کرتے ہیں، وہ قیامت کے روز ان لوگوں کے ساتھ ہوں گے جن پر اللہ نے انعام کیا، یعنی انبیا، صدیقین، شہدا، اور صالحین، اور ان لوگوں کی رفاقت بہت ہی خوب ہے۔“ اس آیت میں یہ بھی وضاحت کردی گئی ہے کہ انعام یافتہ لوگوں کا یہ راستہ اطاعت الٰہی اور اطاعت رسول (صلى الله عليه وسلم) ہی کا راستہ ہے، نہ کہ کوئی اور راستہ۔",
+          "translator": "Urdu Translation - Muhammad Junagarhi",
+          "link": "https://quranenc.com/ur/browse/urdu_junagarhi/1"
+        }
+      ]
+    },
+    "Q1.6": {
+      "verse": "34:1",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        241,
+        278
+      ],
+      "sourceArabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "1:2",
+          "rowID": "1:2",
+          "text": "تعریف اللہ ہی کے لیے ہے جو تمام کائنات کا رب ہے",
+          "range": [
+            0,
+            47
+          ],
+          "sha256": "c8f13278de246203e17b2bd235187dbec658145e2b8f1136f9ec8d0010164ff4",
+          "parentSHA256": "c8f13278de246203e17b2bd235187dbec658145e2b8f1136f9ec8d0010164ff4",
+          "priorReaderVerbatimOffsets": [
+            2560
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/1:2"
+        }
+      ]
+    },
+    "Q1.7": {
+      "verse": "34:1",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        191,
+        282
+      ],
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "urdu_junagarhi",
+          "reference": "6:1",
+          "rowID": "790",
+          "text": "تمام تعریفیں اللہ ہی کے ﻻئق ہیں جس نے آسمانوں کو اور زمین کو پیدا کیا اور تاریکیوں اور نور کو بنایا[1]",
+          "range": [
+            0,
+            102
+          ],
+          "sha256": "5ad19694f1af691eb332cdfeefb00d57838ddfb4d05f7e43a970d7bf4b4bdd47",
+          "parentSHA256": "e2b9ee5dbec928c656f614d363eec4a00ac066b339d4f9d6481fcd9b58abe214",
+          "priorReaderVerbatimOffsets": [],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {
+            "1": "[1] ظلمات سے رات کی تاریکی اور نور سے دن کی روشنی یا کفر کی تاریکی اور ایمان کی روشنی مراد ہے۔ نور کے مقابلے میں ظلمات کو جمع ذکر کیا گیا ہے، اس لئے کہ ظلمات کے اسباب بھی بہت سے ہیں اور اس کی انواع بھی متعدد ہیں اور نور کا ذکر بطور جنس ہے جو اپنی تمام انواع کو شامل ہے۔ (فتح القدیر) یہ بھی ہوسکتا ہے کہ چونکہ ہدایت اور ایمان کا راستہ ایک ہی ہے، چار یا پانچ یا متعدد نہیں ہیں، اس لئے نور کو واحد ذکر کیا گیا ہے۔"
+          },
+          "quoteScopedPublisherNote": "[1] ظلمات سے رات کی تاریکی اور نور سے دن کی روشنی یا کفر کی تاریکی اور ایمان کی روشنی مراد ہے۔ نور کے مقابلے میں ظلمات کو جمع ذکر کیا گیا ہے، اس لئے کہ ظلمات کے اسباب بھی بہت سے ہیں اور اس کی انواع بھی متعدد ہیں اور نور کا ذکر بطور جنس ہے جو اپنی تمام انواع کو شامل ہے۔ (فتح القدیر) یہ بھی ہوسکتا ہے کہ چونکہ ہدایت اور ایمان کا راستہ ایک ہی ہے، چار یا پانچ یا متعدد نہیں ہیں، اس لئے نور کو واحد ذکر کیا گیا ہے۔",
+          "translator": "Urdu Translation - Muhammad Junagarhi",
+          "link": "https://quranenc.com/ur/browse/urdu_junagarhi/6"
+        }
+      ]
+    },
+    "Q1.8": {
+      "verse": "34:1",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        159,
+        249
+      ],
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "18:1",
+          "rowID": "18:1",
+          "text": "تعریف اللہ کے لئے ہے جس نے اپنے بندے پر یہ کتاب نازل کی اور اس میں کوئی ٹیڑھ نہ رکھی",
+          "range": [
+            0,
+            84
+          ],
+          "sha256": "5d8cef484979d3de8f131f1903db20205ad8574772004db1790b1cdc28e41cc6",
+          "parentSHA256": "5d8cef484979d3de8f131f1903db20205ad8574772004db1790b1cdc28e41cc6",
+          "priorReaderVerbatimOffsets": [
+            3053
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/18:1"
+        }
+      ]
+    },
+    "Q1.9": {
+      "verse": "34:1",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        192,
+        264
+      ],
+      "sourceArabic": "الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "34:1",
+          "rowID": "34:1",
+          "text": "حمد اُس خدا کے لیے ہے جو آسمانوں اور زمین کی ہر چیز کا مالک ہے",
+          "range": [
+            0,
+            62
+          ],
+          "sha256": "553837cc5f8e4127961f5787722e1f8f30a464fa28b18448adc4c245b978c60b",
+          "parentSHA256": "5c9405017869d8921619c758bfb1ca9a6a152217d594708b77d0c20207244429",
+          "priorReaderVerbatimOffsets": [
+            622
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/34:1"
+        }
+      ]
+    },
+    "Q1.10": {
+      "verse": "34:1",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        283,
+        287
+      ],
+      "sourceArabic": "لَهُ",
+      "selections": [
+        {
+          "kind": "arabic-language-example",
+          "text": "لَهُ",
+          "reference": "34:1"
+        }
+      ]
+    },
+    "H1.1": {
+      "verse": "34:1",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        48,
+        82
+      ],
+      "sourceArabic": "الحمد لله الذي بنعمته تتم الصالحات",
+      "selections": [
+        {
+          "kind": "indirect-hadith",
+          "edition": "project-ur-hadith-meaning",
+          "reference": "Sunan Ibn Mājah 3803",
+          "text": "آپ ﷺ اللہ کی حمد کرتے اور فرماتے کہ اسی کے انعام سے نیک کام مکمل ہوتے ہیں",
+          "sha256": "2e5198137936a9b94f3070a2d744ccb2329e54ce54eaba1af3d16b2791406f77",
+          "arabicText": "الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ",
+          "arabicRange": [
+            316,
+            376
+          ],
+          "arabicWitnessSHA256": "ac2424bca2579a1ddb4ffcfb00f8cd469deed2a2cf602058322f17a7af6ddde3",
+          "sourceUse": "Independently worded indirect Urdu meaning from this Arabic report. Do not wrap the project clause in quotation marks or attribute it to the earlier Urdu edition.",
+          "quoteScopedPublisherNote": ""
+        }
+      ]
+    },
+    "H1.2": {
+      "verse": "34:1",
+      "arabicParagraph": 11,
+      "arabicCodepointRange": [
+        108,
+        128
+      ],
+      "sourceArabic": "الحمد لله على كل حال",
+      "selections": [
+        {
+          "kind": "indirect-hadith",
+          "edition": "project-ur-hadith-meaning",
+          "reference": "Sunan Ibn Mājah 3803",
+          "text": "آپ ﷺ ہر حال میں اللہ کی حمد بیان کرتے",
+          "sha256": "9dec5cf909f230a9f7baeb6b05245e91cf356bbe7c64f2262d715ea09629218c",
+          "arabicText": "الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
+          "arabicRange": [
+            422,
+            457
+          ],
+          "arabicWitnessSHA256": "ac2424bca2579a1ddb4ffcfb00f8cd469deed2a2cf602058322f17a7af6ddde3",
+          "sourceUse": "Independently worded indirect Urdu meaning from this Arabic report. Do not wrap the project clause in quotation marks or attribute it to the earlier Urdu edition.",
+          "quoteScopedPublisherNote": ""
+        }
+      ]
+    },
+    "Q1.11": {
+      "verse": "34:1",
+      "arabicParagraph": 12,
+      "arabicCodepointRange": [
+        44,
+        90
+      ],
+      "sourceArabic": "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "34:1",
+          "rowID": "34:1",
+          "text": "جو آسمانوں اور زمین کی ہر چیز کا مالک ہے",
+          "range": [
+            22,
+            62
+          ],
+          "sha256": "1c4faee224e032e571b9d7e997b5c3aa146b36cdbce436c1c2b6e8ad04cb17bf",
+          "parentSHA256": "5c9405017869d8921619c758bfb1ca9a6a152217d594708b77d0c20207244429",
+          "priorReaderVerbatimOffsets": [
+            644,
+            946
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/34:1"
+        }
+      ]
+    },
+    "Q1.12": {
+      "verse": "34:1",
+      "arabicParagraph": 13,
+      "arabicCodepointRange": [
+        15,
+        46
+      ],
+      "sourceArabic": "وَلَهُ الْحَمْدُ فِي الْآخِرَةِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "34:1",
+          "rowID": "34:1",
+          "text": "اور آخرت میں بھی اسی کے لیے حمد ہے",
+          "range": [
+            63,
+            97
+          ],
+          "sha256": "6394bf7c80ba7ee9d11658355aab84639aac78648d189ada334beed213a123b0",
+          "parentSHA256": "5c9405017869d8921619c758bfb1ca9a6a152217d594708b77d0c20207244429",
+          "priorReaderVerbatimOffsets": [
+            685,
+            4523
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/34:1"
+        }
+      ]
+    },
+    "Q1.13": {
+      "verse": "34:1",
+      "arabicParagraph": 13,
+      "arabicCodepointRange": [
+        154,
+        177
+      ],
+      "sourceArabic": "مَالِكِ يَوْمِ الدِّينِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "1:4",
+          "rowID": "1:4",
+          "text": "روز جزا کا مالک ہے",
+          "range": [
+            0,
+            18
+          ],
+          "sha256": "66914bf87ad8e7b485dceb0121e11ee8f5b67ece07b4e140919a7730b1d22cbb",
+          "parentSHA256": "66914bf87ad8e7b485dceb0121e11ee8f5b67ece07b4e140919a7730b1d22cbb",
+          "priorReaderVerbatimOffsets": [
+            4734
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/1:4"
+        }
+      ]
+    },
+    "Q1.14": {
+      "verse": "34:1",
+      "arabicParagraph": 14,
+      "arabicCodepointRange": [
+        406,
+        458
+      ],
+      "sourceArabic": "ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِعْ عَلَيْهِ صَبْرًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "18:82",
+          "rowID": "18:82",
+          "text": "یہ ہے حقیقت اُن باتوں کی جن پر تم صبر نہ کر سکے",
+          "range": [
+            320,
+            367
+          ],
+          "sha256": "72f203aaa4292313874a45bdab7cb5312c785f723a39fc09b5580892bae55d56",
+          "parentSHA256": "be66dbe2e2d28e205f26975287ac747b6634086fbf831242e2eb6fea9bebb20e",
+          "priorReaderVerbatimOffsets": [
+            5283
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/18:82"
+        }
+      ]
+    },
+    "Q1.15": {
+      "verse": "34:1",
+      "arabicParagraph": 15,
+      "arabicCodepointRange": [
+        160,
+        205
+      ],
+      "sourceArabic": "إِنَّمَا نُمْلِي لَهُمْ لِيَزْدَادُوا إِثْمًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "3:178",
+          "rowID": "3:178",
+          "text": "ہم تو انہیں اس لیے ڈھیل دے رہے ہیں کہ یہ خوب بار گناہ سمیٹ لیں",
+          "range": [
+            76,
+            138
+          ],
+          "sha256": "2fe23f900634d6efb035479de6dad2c51da25e7edf1c72b4a67185bfe0c73c39",
+          "parentSHA256": "5df250d5460dd3a2c6fe1fe9f7ff86a0cc5b7052fc07f6a96a8518eb83dd609c",
+          "priorReaderVerbatimOffsets": [
+            5157
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/3:178"
+        }
+      ]
+    },
+    "Q1.16": {
+      "verse": "34:1",
+      "arabicParagraph": 16,
+      "arabicCodepointRange": [
+        44,
+        90
+      ],
+      "sourceArabic": "يَوْمَ يَدْعُوكُمْ فَتَسْتَجِيبُونَ بِحَمْدِهِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "17:52",
+          "rowID": "17:52",
+          "text": "جس روز وہ تمہیں پکارے گا تو تم اس کی حمد کرتے ہوئے اس کی پکار کے جواب میں نکل آؤ گے",
+          "range": [
+            0,
+            83
+          ],
+          "sha256": "411a733bd361352a7b1ba50d23e318d717b326c5f674c86e5710e4b20a85c3cb",
+          "parentSHA256": "1c2a228a1a3e6d7d1966275ae3b9602c67aeeb62a9924e3410e4015e07b5a982",
+          "priorReaderVerbatimOffsets": [
+            5499
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/17:52"
+        }
+      ]
+    },
+    "H1.3": {
+      "verse": "34:1",
+      "arabicParagraph": 17,
+      "arabicCodepointRange": [
+        392,
+        418
+      ],
+      "sourceArabic": "ولا يهلك على الله إلا هالك",
+      "selections": [
+        {
+          "kind": "indirect-hadith",
+          "edition": "project-ur-hadith-meaning",
+          "reference": "Ṣaḥīḥ Muslim 131b",
+          "text": "اللہ کے ہاں ہلاکت اسی کا انجام ہے جو خود کو ہلاکت میں ڈالتا ہے",
+          "sha256": "bda32044e0b89fb082f9c83996491c2de50af51ba008775048d99b008fc0aba5",
+          "arabicText": "وَلاَ يَهْلِكُ عَلَى اللَّهِ إِلاَّ هَالِكٌ",
+          "arabicRange": [
+            199,
+            242
+          ],
+          "arabicWitnessSHA256": "49ab379666571be6cf5ef4f07b6f68de8183420801538230646a6deaee3a1004",
+          "sourceUse": "Independently worded indirect Urdu meaning from this Arabic report. Do not wrap the project clause in quotation marks or attribute it to the earlier Urdu edition.",
+          "quoteScopedPublisherNote": ""
+        }
+      ]
+    },
+    "Q1.17": {
+      "verse": "34:1",
+      "arabicParagraph": 19,
+      "arabicCodepointRange": [
+        138,
+        166
+      ],
+      "sourceArabic": "وَهُوَ الْحَكِيمُ الْخَبِيرُ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "ur.maududi",
+          "reference": "34:1",
+          "rowID": "34:1",
+          "text": "وہ دانا اور باخبر ہے",
+          "range": [
+            98,
+            118
+          ],
+          "sha256": "cd52c449b46f5c3212d88cb583dfc2fc730b515b77ec8a7435fb3a1d0960ea2f",
+          "parentSHA256": "5c9405017869d8921619c758bfb1ca9a6a152217d594708b77d0c20207244429",
+          "priorReaderVerbatimOffsets": [
+            720,
+            6325
+          ],
+          "priorGitReaderOffsets": {},
+          "publisherFootnotes": {},
+          "quoteScopedPublisherNote": "",
+          "translator": "Abul A'ala Maududi",
+          "link": "https://tanzil.net/#trans/ur.maududi/34:1"
+        }
+      ]
+    }
+  },
+  "publisherNotes": {
+    "urdu_junagarhi/1:7[1]": "[1] یہ صراط مستقیم کی وضاحت ہے کہ یہ سیدھا راستہ وہ ہے جس پر وہ لوگ چلے، جن پر تیرا انعام ہوا، یہ منعم علیہ گروہ ہے انبیا شہدا صدیقین اور صالحین کا۔ جیسا کہ سورۂ نساء میں ہے: «وَمَنْ يُطِعِ اللَّهَ وَالرَّسُولَ فَأُولَئِكَ مَعَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِمْ مِنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا» (النساء: 69) ”اور جو اللہ اور اس کے رسول (صلى الله عليه وسلم) کی اطاعت کرتے ہیں، وہ قیامت کے روز ان لوگوں کے ساتھ ہوں گے جن پر اللہ نے انعام کیا، یعنی انبیا، صدیقین، شہدا، اور صالحین، اور ان لوگوں کی رفاقت بہت ہی خوب ہے۔“ اس آیت میں یہ بھی وضاحت کردی گئی ہے کہ انعام یافتہ لوگوں کا یہ راستہ اطاعت الٰہی اور اطاعت رسول (صلى الله عليه وسلم) ہی کا راستہ ہے، نہ کہ کوئی اور راستہ۔",
+    "urdu_junagarhi/6:1[1]": "[1] ظلمات سے رات کی تاریکی اور نور سے دن کی روشنی یا کفر کی تاریکی اور ایمان کی روشنی مراد ہے۔ نور کے مقابلے میں ظلمات کو جمع ذکر کیا گیا ہے، اس لئے کہ ظلمات کے اسباب بھی بہت سے ہیں اور اس کی انواع بھی متعدد ہیں اور نور کا ذکر بطور جنس ہے جو اپنی تمام انواع کو شامل ہے۔ (فتح القدیر) یہ بھی ہوسکتا ہے کہ چونکہ ہدایت اور ایمان کا راستہ ایک ہی ہے، چار یا پانچ یا متعدد نہیں ہیں، اس لئے نور کو واحد ذکر کیا گیا ہے۔"
+  },
+  "sourceNotes": [
+    "قرآنی اقتباسات: [محمد جوناگڑھی کا اردو ترجمہ، قرآن انسائیکلوپیڈیا](https://quranenc.com/ur/browse/urdu_junagarhi/34)۔",
+    "[ابوالاعلیٰ مودودی کا اردو ترجمہ](https://tanzil.net/#trans/ur.maududi/34:1) اور اس کا [تنزیل پر اندراج](https://tanzil.net/trans/)۔",
+    "[سنن ابن ماجہ، 3803](https://sunnah.com/ibnmajah:3803) میں دونوں موقعوں پر کہے گئے کلمات اور [صحیح مسلم، 131ب](https://sunnah.com/muslim:131b) کا آخری فقرہ عربی روایت کی بنیاد پر مفہوماً بیان کیے گئے ہیں۔ ابن ماجہ کی روایت کو [شیخ البانی](https://mohaddis.com/View/Ibn-Majah/T2/3803) نے حسن کہا ہے، جبکہ دارالسلام کے نسخے میں اسے ضعیف کہا گیا ہے۔",
+    "urdu_junagarhi/1:7[1] [1] یہ صراط مستقیم کی وضاحت ہے کہ یہ سیدھا راستہ وہ ہے جس پر وہ لوگ چلے، جن پر تیرا انعام ہوا، یہ منعم علیہ گروہ ہے انبیا شہدا صدیقین اور صالحین کا۔ جیسا کہ سورۂ نساء میں ہے: «وَمَنْ يُطِعِ اللَّهَ وَالرَّسُولَ فَأُولَئِكَ مَعَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِمْ مِنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا» (النساء: 69) ”اور جو اللہ اور اس کے رسول (صلى الله عليه وسلم) کی اطاعت کرتے ہیں، وہ قیامت کے روز ان لوگوں کے ساتھ ہوں گے جن پر اللہ نے انعام کیا، یعنی انبیا، صدیقین، شہدا، اور صالحین، اور ان لوگوں کی رفاقت بہت ہی خوب ہے۔“ اس آیت میں یہ بھی وضاحت کردی گئی ہے کہ انعام یافتہ لوگوں کا یہ راستہ اطاعت الٰہی اور اطاعت رسول (صلى الله عليه وسلم) ہی کا راستہ ہے، نہ کہ کوئی اور راستہ۔",
+    "urdu_junagarhi/6:1[1] [1] ظلمات سے رات کی تاریکی اور نور سے دن کی روشنی یا کفر کی تاریکی اور ایمان کی روشنی مراد ہے۔ نور کے مقابلے میں ظلمات کو جمع ذکر کیا گیا ہے، اس لئے کہ ظلمات کے اسباب بھی بہت سے ہیں اور اس کی انواع بھی متعدد ہیں اور نور کا ذکر بطور جنس ہے جو اپنی تمام انواع کو شامل ہے۔ (فتح القدیر) یہ بھی ہوسکتا ہے کہ چونکہ ہدایت اور ایمان کا راستہ ایک ہی ہے، چار یا پانچ یا متعدد نہیں ہیں، اس لئے نور کو واحد ذکر کیا گیا ہے۔"
+  ],
+  "indirectHadith": [
+    {
+      "reference": "Muslim 131a",
+      "paragraph": 17,
+      "recordIndex": 337,
+      "arabicNumber": "131.01",
+      "arabicTextSHA256": "4e7d427579cbbdff3b18fce89b36754091809d2f71fc42be70c1d7b5c8aa44bd",
+      "scope": "Crediting intentions and deeds; the destruction coda belongs to 131b."
+    },
+    {
+      "reference": "Bukhari 4712",
+      "paragraph": 18,
+      "recordIndex": 4727,
+      "arabicNumber": "4712",
+      "arabicTextSHA256": "239dabf8ec5c8784e37555298a3ccef792aeb979d276d21d76d37cb2e76415b7",
+      "scope": "Prostration beneath the Throne, divinely taught words of praise, permission to intercede. The commencement of judgment is the author’s contextual explanation."
+    },
+    {
+      "reference": "Bukhari 3207",
+      "paragraph": 21,
+      "recordIndex": 3218,
+      "arabicNumber": "3207",
+      "arabicTextSHA256": "648a91f0453bd1e929a80f89be8890a0a4f2d8f7581da8f81efd109412601b2e",
+      "scope": "The Miʿrāj prayers and counsel of Moses informed by his experience with the Children of Israel."
+    }
+  ]
+}
