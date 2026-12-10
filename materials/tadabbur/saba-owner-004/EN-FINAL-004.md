@@ -1,0 +1,9 @@
+# Reflecting on Surah Sabaʾ
+
+## 34:4
+
+After confirming that the Hour will come, Allah explains the wisdom of its coming. He says, “so that He may reward those who believe and do righteous deeds”. Allah’s wisdom entails that those who devoted their efforts to obeying Him and persevered in that obedience do not receive the same recompense as those who turned away from obeying Him. People recognize this distinction in worldly matters. They do not regard a diligent student as equal to one who neglected their studies. How, then, could anyone think that someone who spent their life praying, fasting, and persevering in obedience to Allah would be equal in the Hereafter to someone who turned away from obeying Him?
+
+Though Allah describes these people as believers who do righteous deeds, He mentions forgiveness before generous provision. He says, “it is they who will have forgiveness and a generous provision.” However hard a believer strives in worshipping Allah, His blessings are so great that the believer can never thank Him enough for them. So however many righteous deeds they do, they should remain aware of their shortcomings and their need for their Lord’s forgiveness.
+
+One explanation is that generous provision comes to its recipient without toil or hardship. In this life, when someone craves a particular food, they may need to go out to look for it, wait for it to be prepared, and pay for it. They may not have enough money to buy it. In Paradise, no sooner does a person desire something than they find it. Allah says, “there will be all that souls desire and eyes delight in” (43:71). It has also been said that part of the generosity of this provision is that it never comes to an end. The people of Paradise need make no effort to obtain it and have no fear that it will run out.
