@@ -654,3 +654,43 @@ The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](h
 ## Uzbek · Fāṭir 35:36–37
 
 - [Final reader](UZ-FINAL-036-037.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-036-037.json) · [Independent review](UZ-INDEPENDENT-REVIEW-036-037.json)
+
+## Thai · Fāṭir 35:28–30
+
+- [Final reader](TH-FINAL-028-030.md) · [Quotation bindings](TH-QUOTE-BINDINGS-028-030.json) · [Independent review](TH-INDEPENDENT-REVIEW-028-030.json)
+
+## Thai · Fāṭir 35:31–32
+
+- [Final reader](TH-FINAL-031-032.md) · [Quotation bindings](TH-QUOTE-BINDINGS-031-032.json) · [Independent review](TH-INDEPENDENT-REVIEW-031-032.json)
+
+## Thai · Fāṭir 35:33–35
+
+- [Final reader](TH-FINAL-033-035.md) · [Quotation bindings](TH-QUOTE-BINDINGS-033-035.json) · [Independent review](TH-INDEPENDENT-REVIEW-033-035.json)
+
+## Thai · Fāṭir 35:36–37
+
+- [Final reader](TH-FINAL-036-037.md) · [Quotation bindings](TH-QUOTE-BINDINGS-036-037.json) · [Independent review](TH-INDEPENDENT-REVIEW-036-037.json)
+
+## Thai · Fāṭir 35:38–41
+
+- [Final reader](TH-FINAL-038-041.md) · [Quotation bindings](TH-QUOTE-BINDINGS-038-041.json) · [Independent review](TH-INDEPENDENT-REVIEW-038-041.json)
+
+## Thai · Fāṭir 35:42–42
+
+- [Final reader](TH-FINAL-042-042.md) · [Quotation bindings](TH-QUOTE-BINDINGS-042-042.json) · [Independent review](TH-INDEPENDENT-REVIEW-042-042.json)
+
+## Uzbek · Fāṭir 35:38–41
+
+- [Final reader](UZ-FINAL-038-041.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-038-041.json) · [Independent review](UZ-INDEPENDENT-REVIEW-038-041.json)
+
+## Uzbek · Fāṭir 35:42–42
+
+- [Final reader](UZ-FINAL-042-042.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-042-042.json) · [Independent review](UZ-INDEPENDENT-REVIEW-042-042.json)
+
+## Uzbek · Fāṭir 35:43–43
+
+- [Final reader](UZ-FINAL-043-043.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-043-043.json) · [Independent review](UZ-INDEPENDENT-REVIEW-043-043.json)
+
+## Uzbek · Fāṭir 35:44–45
+
+- [Final reader](UZ-FINAL-044-045.md) · [Quotation bindings](UZ-QUOTE-BINDINGS-044-045.json) · [Independent review](UZ-INDEPENDENT-REVIEW-044-045.json)

@@ -1,0 +1,25 @@
+{
+  "decision": "AGREE",
+  "locale": "uz",
+  "scope": "Uzbek Fāṭir 35:38–41",
+  "reviewer": {
+    "role": "Independent Arabic–Uzbek and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "9a6fb0cbd2bba1c1ea5f6650e408ce79c963ed2aefd0bb7171c0d98d98173cc7",
+  "bindingsSHA256": "c72d000ac2f405de108adc5501fe09b4fa903315349db7d0efe95415cdfdad5d",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:38": 2,
+    "35:39": 9,
+    "35:40": 8,
+    "35:41": 7
+  },
+  "boundOccurrences": 35,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Paired and read all 26 paragraphs, verifying the two attachments of the temporal clause in 40:10, distinction between rational and revealed evidence, and control of the heavens and earth. Checked all three requested prose repairs."
+  }
+}
