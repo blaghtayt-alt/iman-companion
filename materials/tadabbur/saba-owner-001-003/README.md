@@ -113,3 +113,9 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 
 - [34:2 final reader](FIL-FINAL-002.md) · [quotation bindings](FIL-QUOTE-BINDINGS-002.json) · [independent review](FIL-REVIEW-002.json)
 - [34:3 final reader](FIL-FINAL-003.md) · [quotation bindings](FIL-QUOTE-BINDINGS-003.json) · [independent review](FIL-REVIEW-003.json)
+
+## Persian · Sabaʾ 34:1
+
+- [Final Persian reader](FA-FINAL-001.md)
+- [Exact quotation bindings](FA-QUOTE-BINDINGS-001.json)
+- [Independent bilingual and standalone Persian review](FA-REVIEW-001.json)
