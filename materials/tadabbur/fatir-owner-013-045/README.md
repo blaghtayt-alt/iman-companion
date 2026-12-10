@@ -85,3 +85,7 @@ German verses 28–45, Spanish verses 24–45, Japanese verses 14–45 and the o
 ### Spanish verses 24–27
 
 [Spanish reader](ES-FINAL-024-027.md) · [Quotation bindings](ES-QUOTE-BINDINGS-024-027.json) · [Independent review](ES-REVIEW-024-027.json)
+
+### Spanish verses 28–32
+
+[Spanish reader](ES-FINAL-028-032.md) · [Quotation bindings](ES-QUOTE-BINDINGS-028-032.json) · [Independent review](ES-REVIEW-028-032.json)
