@@ -1,0 +1,23 @@
+{
+  "decision": "AGREE",
+  "locale": "bn",
+  "scope": "Bengali Fāṭir 35:34–35",
+  "reviewer": {
+    "role": "Independent Arabic–Bengali and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "03590ff949c477ea61a8e5e3e0b29123d48c3906389cbd332d9f6bbbcf998fc9",
+  "bindingsSHA256": "be923b876dff0b92fb234cf6c98a90b315ad6287eeb506ed840fc5dadc33fcc8",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:34": 11,
+    "35:35": 8
+  },
+  "boundOccurrences": 23,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified the sorrow analogy, the sūrah linkage, all three direct hadith speakers and both exhaustion readings. The illustration after 4:100 is kept separate from the verse."
+  }
+}
