@@ -1,0 +1,28 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and standalone Indonesian AI reviewer"
+  },
+  "decision": "AGREE",
+  "scope": "Indonesian Fāṭir 35:24–27",
+  "scopeLimits": "Linguistic and source-binding review of the exact files. Installation and publication are checked separately.",
+  "readerSHA256": "4da6e4515a8fbe35934638fd595729eb02c054d7c3eb09a24efc3e17339c8b26",
+  "bindingsSHA256": "73a821fc5a9dcd2b8d463326c86fa0d6e78b2415d7e1ea914830c19377da9e17",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "quranSourceSelectionsSHA256": "d375557d92cee8019a2d0aa2dfed3b0528c13cd4753da549b746467363704803",
+  "hadithSourceWitnessesSHA256": "104c771deca849013ae533cc50cd538ae2c1bec9d1ac425eed6a015dfb78ec51",
+  "paragraphsByAyah": {
+    "35:24": 2,
+    "35:25": 5,
+    "35:26": 4,
+    "35:27": 5
+  },
+  "checks": {
+    "quotePlacements": 21,
+    "indirectReportCount": 1,
+    "bilingual": "Compared each Indonesian paragraph with the owner Arabic. Verified reasoning, attribution, qualifications and cited examples.",
+    "targetOnly": "Read the Indonesian continuously on its own and confirmed the agreed wording adjustment in the final document.",
+    "sourceBinding": "Verified Arabic code point slices, indexed quote placement within the intended translated paragraph, and the saved archive selections and text hashes.",
+    "specific": "Distinguished Qur’anic Arabic prepositions from Indonesian wording. Kept Kemenag publisher notes, HadeethEnc 4246 and 4233 exact, and the owner’s al-Ḥijr report indirect."
+  }
+}

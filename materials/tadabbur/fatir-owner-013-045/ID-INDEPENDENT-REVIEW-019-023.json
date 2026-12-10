@@ -1,0 +1,29 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and standalone Indonesian AI reviewer"
+  },
+  "decision": "AGREE",
+  "scope": "Indonesian Fāṭir 35:19–23",
+  "scopeLimits": "Linguistic and source-binding review of the exact files. Installation and publication are checked separately.",
+  "readerSHA256": "44b40a1d401497bab8849be6eb9fe35e81ff84e612fa383b7508f0cfc4086ba1",
+  "bindingsSHA256": "fc5e50db55cfec1e5145356d4365fdef507e22b34f1ad7841abbc0a2ec3cc236",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "quranSourceSelectionsSHA256": "a83ebdcaef82b4f843a89e6f2046a054f9b6fa7fce65b58ee63d363e0f7d800f",
+  "hadithSourceWitnessesSHA256": "0f2e139c789d822a890ebd117baa04450a35b4c8e77210176304bc95b9ff4eb1",
+  "paragraphsByAyah": {
+    "35:19": 4,
+    "35:20": 3,
+    "35:21": 5,
+    "35:22": 4,
+    "35:23": 3
+  },
+  "checks": {
+    "quotePlacements": 16,
+    "indirectReportCount": 2,
+    "bilingual": "Compared each Indonesian paragraph with the owner Arabic. Verified reasoning, attribution, qualifications and cited examples.",
+    "targetOnly": "Read the Indonesian continuously on its own and confirmed the agreed wording adjustment in the final document.",
+    "sourceBinding": "Verified Arabic code point slices, indexed quote placement within the intended translated paragraph, and the saved archive selections and text hashes.",
+    "specific": "Distinguished active efforts to do good from mere willingness. Preserved 35:22 note [710], the Darul Haq mosquito-wing wording and both indirect report pairs."
+  }
+}

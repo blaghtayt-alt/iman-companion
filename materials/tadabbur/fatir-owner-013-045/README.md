@@ -176,3 +176,11 @@ Japanese commentary for 35:13–45 is complete.
 ## Russian · Fāṭir 35:31–37
 
 - [Final reader](RU-FINAL-031-037.md) · [Quotation bindings](RU-QUOTE-BINDINGS-031-037.json) · [Independent review](RU-INDEPENDENT-REVIEW-031-037.json)
+
+## Indonesian · Fāṭir 35:19–23
+
+- [Final reader](ID-FINAL-019-023.md) · [Quotation bindings](ID-QUOTE-BINDINGS-019-023.json) · [Independent review](ID-INDEPENDENT-REVIEW-019-023.json)
+
+## Indonesian · Fāṭir 35:24–27
+
+- [Final reader](ID-FINAL-024-027.md) · [Quotation bindings](ID-QUOTE-BINDINGS-024-027.json) · [Independent review](ID-INDEPENDENT-REVIEW-024-027.json)
