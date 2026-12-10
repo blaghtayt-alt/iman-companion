@@ -1,0 +1,33 @@
+{
+  "decision": "AGREE",
+  "reviewer": "Independent AI translator-reviewer, separate from the commentary author",
+  "model": "gpt-6.2-astra",
+  "reasoning": "xhigh",
+  "sourceArabicMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "sourceArabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "scope": "Spanish Tadabbur, Fāṭir 35:24–27",
+  "readerSHA256": "0321d600ff2152e0938fd83e4cb01ecf1aee0f33741c24c7700ff2145a9b4f04",
+  "bindingsSHA256": "20e1746ab1d893dc8a25e50f7ec11b2791087c226d1e97e21a0b2a495457e612",
+  "paragraphsByAyah": {
+    "24": 2,
+    "25": 5,
+    "26": 4,
+    "27": 5
+  },
+  "reviewedArabicParagraphs": 16,
+  "quotationAndLinguisticMarkers": 21,
+  "bilingualReview": {
+    "24": "The Prophet is identified as the bearer of good news and warning; the explanation holds together divine justice, the sending of messengers and the significance of knowing what to avoid.",
+    "25": "The comparison of bāʾ in the Arabic of 35:25 and 3:184, the three categories of evidence, and the distinction between intellectual objections, suffering and resistance to changing one’s behavior are correctly conveyed.",
+    "26": "Ṯumma is explicitly identified as Arabic and Entonces as the published Spanish rendering. The rhetorical question in Arabic and the Spanish publisher’s exclamation are distinguished. The postponement of punishment, the narrative of Jabbāb and the al-Ḥijr incident are preserved.",
+    "27": "The two explanations of natural diversity and the transition from the common origin of the fruits to differing responses to revelation remain distinct. The three types of ground and the closing contrast between learning/teaching and refusing guidance are faithful."
+  },
+  "standaloneSpanish": "Read the complete four Spanish sections in order, including the published footnotes and credits. The speakers, textual explanations and source of the original Spanish rendering are clear.",
+  "sourceChecks": {
+    "quran": "19 exact selections independently matched to García v1.0.2-csv.1 or Noor Latin American Spanish v1.0.1-csv.1, including both attached publisher notes (9:115 [327] and 30:22 [1]). Exact wording used in earlier Spanish material was reused where applicable.",
+    "publishedHadith": "The five-word quotation from Jabbāb matches the earlier Spanish excerpt and the frozen HadeethEnc row 4246, v1.23.0. The surrounding narrative remains indirect.",
+    "projectHadith": "The newly rendered Spanish simile is explicitly attributed to the Arabic of al-Bukhari 79, with Muslim 2282 identified as parallel. Verified abundant rainfall, each of the three different soils, the beneficial uses for drinking/giving water/cultivation, and the closing comparison to the source.",
+    "indirect": "The al-Ḥijr account remains rendered indirectly with the specific owner citations al-Bukhari 4419 and Muslim 2980."
+  }
+}
