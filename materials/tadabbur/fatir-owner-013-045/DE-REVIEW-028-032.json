@@ -1,0 +1,34 @@
+{
+  "decision": "AGREE",
+  "scope": "German Tadabbur, Fāṭir 35:28–32",
+  "reviewer": "Independent AI translator-reviewer, separate from the commentary author",
+  "model": "gpt-6.2-astra",
+  "reasoning": "xhigh",
+  "readerSHA256": "641c313476ef38b9a00eb9f5a2933233a5e727c85f8cd4353513df6618cdf1e1",
+  "bindingsSHA256": "3b7d1185411bc1ba1b2c72b88ea73ddc49f0867cad89e9fda335877471904fe2",
+  "sourceArabicMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "sourceArabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsByAyah": {
+    "28": 9,
+    "29": 11,
+    "30": 7,
+    "31": 3,
+    "32": 10
+  },
+  "reviewedArabicParagraphs": 40,
+  "quotationAndLinguisticMarkers": 57,
+  "bilingualReview": {
+    "28": "Both possible pauses, the subject/object relationship in the Arabic, the report ascribed to Ibn ʿAbbās, and contrasting responses to knowledge and revelation are preserved. The Arabic recitation sign and kaḏālika are clearly identified as such.",
+    "29": "Arabic verb forms are distinguished from their German equivalents. The role of sustained recitation, prayer and spending, the two journeys, sincerity and the repeated fruits of reading are present. The direction of the favor in paragraph seven is correct. Abū ʿUbayd’s first-person report is explicitly presented as a project rendering; both occurrences of min warāʾ retain the shared image, avoiding an unsupported claim to assist in every transaction or to exceed all other commerce.",
+    "30": "Reward given in full and increased, forgiveness for shortcomings, the agricultural and livestock senses of šakūr, charity, and the descriptions of Paradise are all present. The charity report is indirect. The Musa dialogue is a labelled project rendering of the same Muslim report: the king is one among the kings of this world, the two responses are identical, and the final award and desires are present.",
+    "31": "The pronoun huwa is correctly isolated as an Arabic grammatical example. The Quran as truth and criterion, the relationship to previous revelation and the choice of messengers are retained.",
+    "32": "The giver and recipients of the inheritance, the three contrasted groups and the two distinct interpretations of who enters Paradise are clear. The active and passive expressions for nearness are distinguished. Dhikr, Allah’s assistance and the alternative interpretations of the final demonstrative remain intact."
+  },
+  "standaloneGerman": "Read the five sections as continuous German. The selected clause wording, reported and direct speech, editorial ellipses, speaker changes, grammatical examples, quotations within quotations, parenthetical references and source notes are intelligible. Corrected publisher credit and links match the edition.",
+  "sourceChecks": {
+    "quran": "45 Quran quotation markers verified against exact source slices from german_rwwad v1.0.16-csv.1. The remaining Q marker is the Arabic pronoun huwa. Q30-05 and Q32-02 retain visible ellipses for discontinuous selections. All final code-point ranges and quotation hashes were checked.",
+    "otherMarkers": "One Mushaf pause sign, five verbatim German hadith excerpts (three HadeethEnc v1.58.0 and two from the CC BY 4.0 German Hadithsammlung translation), and five explicitly labelled project-rendered speech excerpts. The prior second-person Abu Ubayd parallel and a differently ordered Tirmidhi dialogue were not used as source texts. The Sahih Muslim 189b Arabic witness contains the same reply twice in the owner's selection.",
+    "limitations": "This is an independent AI review of the German text, its selected Arabic witnesses and its attribution. It is not a new evaluation of hadith transmission authenticity or a human scholar's certification."
+  }
+}
