@@ -1,0 +1,23 @@
+{
+  "decision": "AGREE",
+  "locale": "bn",
+  "scope": "Bengali Fāṭir 35:29–30",
+  "reviewer": {
+    "role": "Independent Arabic–Bengali and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "8de7e321b7de5ddca105a97ef9063f384e8b1a6076bb5a189419f3e4f47ca87a",
+  "bindingsSHA256": "1792cc451213d5add4dbcbfed93fa0167d7c69644d5cc76403de26fadacb1870",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:29": 11,
+    "35:30": 7
+  },
+  "boundOccurrences": 26,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Checked 18 full paragraphs, the Arabic tense argument, the distinct reports, repeated printed wording and the exact silver-vessel excerpt."
+  }
+}

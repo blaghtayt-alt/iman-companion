@@ -354,3 +354,39 @@ The Russian 35:31–37 quotation binding and review reflect a corrected publishe
 ### Source link correction
 
 The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](https://sunnah.com/muslim:189b) in its quotation bindings.
+
+## Malay · Fāṭir 35:42–42
+
+- [Final reader](MS-FINAL-042-042.md) · [Quotation bindings](MS-QUOTE-BINDINGS-042-042.json) · [Independent review](MS-INDEPENDENT-REVIEW-042-042.json)
+
+## Malay · Fāṭir 35:43–43
+
+- [Final reader](MS-FINAL-043-043.md) · [Quotation bindings](MS-QUOTE-BINDINGS-043-043.json) · [Independent review](MS-INDEPENDENT-REVIEW-043-043.json)
+
+## Malay · Fāṭir 35:44–45
+
+- [Final reader](MS-FINAL-044-045.md) · [Quotation bindings](MS-QUOTE-BINDINGS-044-045.json) · [Independent review](MS-INDEPENDENT-REVIEW-044-045.json)
+
+## Bengali · Fāṭir 35:19–23
+
+- [Final reader](BN-FINAL-019-023.md) · [Quotation bindings](BN-QUOTE-BINDINGS-019-023.json) · [Independent review](BN-INDEPENDENT-REVIEW-019-023.json)
+
+## Bengali · Fāṭir 35:24–26
+
+- [Final reader](BN-FINAL-024-026.md) · [Quotation bindings](BN-QUOTE-BINDINGS-024-026.json) · [Independent review](BN-INDEPENDENT-REVIEW-024-026.json)
+
+## Bengali · Fāṭir 35:27–28
+
+- [Final reader](BN-FINAL-027-028.md) · [Quotation bindings](BN-QUOTE-BINDINGS-027-028.json) · [Independent review](BN-INDEPENDENT-REVIEW-027-028.json)
+
+## Vietnamese · Fāṭir 35:13–14
+
+- [Final reader](VI-FINAL-013-014.md) · [Quotation bindings](VI-QUOTE-BINDINGS-013-014.json) · [Independent review](VI-INDEPENDENT-REVIEW-013-014.json)
+
+## Bengali · Fāṭir 35:29–30
+
+- [Final reader](BN-FINAL-029-030.md) · [Quotation bindings](BN-QUOTE-BINDINGS-029-030.json) · [Independent review](BN-INDEPENDENT-REVIEW-029-030.json)
+
+## Hindi · Fāṭir 35:31–32
+
+- [Final reader](HI-FINAL-031-032.md) · [Quotation bindings](HI-QUOTE-BINDINGS-031-032.json) · [Independent review](HI-INDEPENDENT-REVIEW-031-032.json)

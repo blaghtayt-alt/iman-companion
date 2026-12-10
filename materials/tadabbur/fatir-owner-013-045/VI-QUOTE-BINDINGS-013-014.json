@@ -1,0 +1,582 @@
+{
+  "scope": "Vietnamese Fāṭir 35:13–14",
+  "readerSHA256": "907ef48bb8de18c16a2adede5835cc375b90e7984645db96f157cfdf5e315c1a",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "sourceNotes": [
+    "Phần trích Qur’an dùng bản dịch tiếng Việt của Trung tâm Dịch thuật Rowwad (QuranEnc, 1.0.10), riêng câu 35:13 và hai câu 88:3–4 dùng sách Bản dịch Kinh Quran, Goodword Books / CPS International, ấn bản đầu năm 2026, tr. 395 và 542.",
+    "Lời Thiên Sứ ﷺ ví mình với viên gạch (Al-Bukhari 3535) được trích từ Islam: Tổng quan ngắn gọn về Islam như được mô tả trong Kinh Qur’an và Sunnah, tr. 28 của bản PDF trên IslamHouse. Muslim 2286 cũng thuật lại điều này.",
+    "Lời của Heraclius với Abu Sufyan (Al-Bukhari 2804) và lời vị Nabi nói với mặt trời (Al-Bukhari 3124) do dự án dịch nghĩa từ tiếng Ả Rập."
+  ],
+  "editions": {
+    "vietnamese_rwwad": {
+      "title": "Vietnamese Translation - Rowwad Translation Center",
+      "edition": "1.0.10",
+      "archiveSHA256": "99c24c1391df33b5ef33494ecd80e5274a998662ef23c7f4cd31787c1df143ea",
+      "archiveURL": "https://quranenc.com/downloads/csv/vietnamese_rwwad_v1.0.10-csv.1.csv",
+      "publisherMetadata": "Translation Info:\n#---------------------------\n# Translation of the meanings of the Noble Qur'an\n# Language: Vietnamese\n# Translation ID: vietnamese_rwwad\n# Source: https://quranenc.com\n# URL: https://quranenc.com/en/browse/vietnamese_rwwad\n# Last update: 2026-11-10 22:31:11 (v1.0.10-csv.1)\n# Check for updates: https://quranenc.com/check/vietnamese_rwwad/v1.0.10-csv.1\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------"
+    },
+    "Goodword-Vietnamese-2026": {
+      "title": "Bản dịch Kinh Quran, Goodword Books / CPS International, first edition 2026",
+      "sourceURL": "https://cpsglobal.org/sites/default/files/2026-05/Quran-Vietnamese.pdf",
+      "archiveSHA256": "34b9a158b28264ed7f9838593272d07cbfe9beb6bc64767376720787a3318208",
+      "layout": "Only PDF line wrapping is normalized in display; exact source selection and offsets retained."
+    },
+    "project-vi-arabic": {
+      "title": "Bản dịch nghĩa của dự án, đối chiếu nguyên văn tiếng Ả Rập."
+    },
+    "islamhouse-vi-islam-overview": {
+      "title": "Islam: Tổng quan ngắn gọn về Islam như được mô tả trong Kinh Qur’an và Sunnah",
+      "sourceURL": "https://d1.islamhouse.com/data/vi/ih_books/single/vi-tong-quan-ngan-gon-ve-islam.pdf",
+      "archiveSHA256": "984cf75da404b7d3bbdf7d174e2ec4e6a8ec85da2533b9eca87340a9e881f272"
+    }
+  },
+  "occurrences": {
+    "Q13-01": {
+      "verse": "35:13",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        111,
+        178
+      ],
+      "sourceArabic": "يُولِجُ اللَّيْلَ فِي النَّهَارِ وَيُولِجُ النَّهَارَ فِي اللَّيْلِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:13",
+          "edition": "Goodword-Vietnamese-2026",
+          "text": "Ngài khiến đêm đi vào ngày và Ngài khiến ngày đi vào đêm.",
+          "sha256": "cbb0ff1e2b081c392f6ca05ffe8225ba28d0b0c07d7c14868df70ca111271a8d",
+          "parentSHA256": "ad9f48d385d763698da73ff0853758303b3fe6aacf556ae0a3928f269ea7f868",
+          "range": [
+            0,
+            57
+          ],
+          "sourceURL": "https://cpsglobal.org/sites/default/files/2026-05/Quran-Vietnamese.pdf",
+          "printPage": 395,
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Ngài khiến đêm đi vào ngày và Ngài khiến ngày đi vào đêm.»"
+    },
+    "Q13-02": {
+      "verse": "35:13",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        391,
+        497
+      ],
+      "sourceArabic": "فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ فَبُهِتَ الَّذِي كَفَرَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "2:258",
+          "edition": "vietnamese_rwwad",
+          "text": "“Quả thật, Allah là Đấng làm cho mặt trời mọc lên ở hướng đông, vậy bệ hạ hãy làm cho nó mọc lên ở hướng tây xem nào.” Thế là kẻ vô đức tin đã bối rối (vì đuối lý).",
+          "sha256": "7ec962442af829769461e79efac052915b24ca9041607f2b8b1a847faa91074a",
+          "parentSHA256": "3f33261689a9968929ef3f933889b7ed6f612c6178f97e9dd9820d80e0c0e93e",
+          "range": [
+            297,
+            461
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/2#258",
+          "rowID": "265",
+          "publisherFootnotes": "[1] Vua Nimrud sau khi khẳng định với Thiên Sứ Ibrahim rằng hắn cũng làm cho sống và làm cho chết thì hắn liền ra lệnh quân lính của hắn mang hai tù nhân ra trình diện trước mặt hắn, rồi hắn ra lệnh giết chết một người và tha mạng cho một người còn lại.",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«“Quả thật, Allah là Đấng làm cho mặt trời mọc lên ở hướng đông, vậy bệ hạ hãy làm cho nó mọc lên ở hướng tây xem nào.” Thế là kẻ vô đức tin đã bối rối (vì đuối lý).»"
+    },
+    "Q13-03": {
+      "verse": "35:13",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        147,
+        196
+      ],
+      "sourceArabic": "وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "3:140",
+          "edition": "vietnamese_rwwad",
+          "text": "Đó là những ngày (được và mất) mà TA (Allah) xoay chuyển giữa nhân loại",
+          "sha256": "31c1c76aece1eeacdf4c08f652ec15cb371cc68dc5dd3cff90457c2fc009fca1",
+          "parentSHA256": "e26fbd89e571e6408da9d073d2ccbf85aba2c81a73fd20881bb97c7ea5263c3f",
+          "range": [
+            120,
+            191
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/3#140",
+          "rowID": "433",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Đó là những ngày (được và mất) mà TA (Allah) xoay chuyển giữa nhân loại»"
+    },
+    "S13-01": {
+      "verse": "35:13",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        333,
+        371
+      ],
+      "sourceArabic": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
+      "selections": [
+        {
+          "kind": "project-rendering",
+          "reference": "al-Bukhārī 2804",
+          "edition": "project-vi-arabic",
+          "text": "Các vị Sứ Giả cũng vậy: họ phải trải qua thử thách, rồi kết cục tốt đẹp thuộc về họ.",
+          "sha256": "feac8cb21a9699a6329eb1c2f7970c15aadcb2233efb23771e2ba767731641cc",
+          "sourceArabic": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
+          "arabicWitnesses": [
+            {
+              "reference": "al-Bukhārī 2804",
+              "arabicnumber": 2804,
+              "recordID": 2804,
+              "recordIndex": 2815,
+              "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+              "arabicTextSHA256": "76490f46a7f1ea6c98979a6efbec998bdac65ebdba5bc31a729a4610565e4c7c",
+              "arabicSourceURL": "https://sunnah.com/bukhari:2804"
+            }
+          ],
+          "sourceURL": "https://sunnah.com/bukhari:2804"
+        }
+      ],
+      "display": "«Các vị Sứ Giả cũng vậy: họ phải trải qua thử thách, rồi kết cục tốt đẹp thuộc về họ.»"
+    },
+    "S13-02": {
+      "verse": "35:13",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        185,
+        215
+      ],
+      "sourceArabic": "فأنا اللبنة، وأنا خاتم النبيين",
+      "selections": [
+        {
+          "kind": "published-hadith",
+          "reference": "Al-Bukhari 3535",
+          "edition": "islamhouse-vi-islam-overview",
+          "text": "Ta chính là viên gạch đó và Ta chính là vị Nabi cuối cùng.",
+          "sha256": "6dee694c8155ba1d19fd88e39f69fe905983cf0fcbb88306b4a6b5483299e8e0",
+          "parentSHA256": "7926cd41faa868f03b1c845fabdbd0b8000f334cf3119a8049819bfd32f6ae71",
+          "range": [
+            396,
+            454
+          ],
+          "sourceURL": "https://d1.islamhouse.com/data/vi/ih_books/single/vi-tong-quan-ngan-gon-ve-islam.pdf",
+          "pdfPage": 28,
+          "arabicWitnesses": [
+            {
+              "reference": "al-Bukhārī 3535",
+              "arabicnumber": 3535,
+              "recordID": 3535,
+              "recordIndex": 3546,
+              "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+              "arabicTextSHA256": "a96732037e2f1730c8d516e8f8dbf88dd131065a461bce16c18da2a8d97978ab",
+              "arabicSourceURL": "https://sunnah.com/bukhari:3535"
+            },
+            {
+              "reference": "Muslim 2286c",
+              "arabicnumber": "2286.03",
+              "recordID": 5961,
+              "recordIndex": 5960,
+              "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+              "arabicTextSHA256": "87b816de4016c07b3ce50301f5aea25fdbd629954a469d3ec55ef4d62474bc70",
+              "arabicSourceURL": "https://sunnah.com/muslim:2286c"
+            }
+          ]
+        }
+      ],
+      "display": "«Ta chính là viên gạch đó và Ta chính là vị Nabi cuối cùng.»"
+    },
+    "Q13-04": {
+      "verse": "35:13",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        15,
+        78
+      ],
+      "sourceArabic": "وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ كُلٌّ يَجْرِي لِأَجَلٍ مُسَمًّى",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:13",
+          "edition": "Goodword-Vietnamese-2026",
+          "text": "Ngài đã buộc mặt trời và mặt trăng phục tùng, mỗi bên chạy trong một thời hạn đã được ấn định.",
+          "sha256": "f53b174fad5fc7c35125a5c2f2b46e73cd57f3bd37fc658ec09bdf8ec4271eae",
+          "parentSHA256": "ad9f48d385d763698da73ff0853758303b3fe6aacf556ae0a3928f269ea7f868",
+          "range": [
+            60,
+            156
+          ],
+          "sourceURL": "https://cpsglobal.org/sites/default/files/2026-05/Quran-Vietnamese.pdf",
+          "printPage": 395,
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": "",
+          "rawExact": "Ngài đã buộc mặt trời và mặt trăng phục tùng, mỗi bên chạy trong \r\nmột thời hạn đã được ấn định.",
+          "rawSHA256": "5a950639e865c6ce7e4169d4b48c18efc3f9e6aa0741b65bc5522a66a8688577",
+          "normalizedParentSHA256": "a46aeabe4e164abe7360d66cf5c5dd4275008e3e0e27ea246fe897ad701785f3",
+          "displayRangeWithinNormalizedParent": [
+            58,
+            152
+          ]
+        }
+      ],
+      "display": "«Ngài đã buộc mặt trời và mặt trăng phục tùng, mỗi bên chạy trong một thời hạn đã được ấn định.»"
+    },
+    "S13-03": {
+      "verse": "35:13",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        107,
+        128
+      ],
+      "sourceArabic": "إنك مأمورة وأنا مأمور",
+      "selections": [
+        {
+          "kind": "project-rendering",
+          "reference": "al-Bukhārī 3124",
+          "edition": "project-vi-arabic",
+          "text": "Ngươi được truyền lệnh, và ta cũng được truyền lệnh.",
+          "sha256": "6bf1d8956cb9ed1a33cd6f9c3a5ce9cd8e16975ada6af7d1771be8a2997d5139",
+          "sourceArabic": "إنك مأمورة وأنا مأمور",
+          "arabicWitnesses": [
+            {
+              "reference": "al-Bukhārī 3124",
+              "arabicnumber": 3124,
+              "recordID": 3124,
+              "recordIndex": 3135,
+              "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+              "arabicTextSHA256": "73bc0c3885a971cb8b7b6c3e6b6148d20e3ac2b93128307f11e62d15773d1bc6",
+              "arabicSourceURL": "https://sunnah.com/bukhari:3124"
+            }
+          ],
+          "sourceURL": "https://sunnah.com/bukhari:3124"
+        }
+      ],
+      "display": "«Ngươi được truyền lệnh, và ta cũng được truyền lệnh.»"
+    },
+    "Q13-05": {
+      "verse": "35:13",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        357,
+        479
+      ],
+      "sourceArabic": "وَتَرَى الشَّمْسَ إِذَا طَلَعَتْ تَزَاوَرُ عَنْ كَهْفِهِمْ ذَاتَ الْيَمِينِ وَإِذَا غَرَبَتْ تَقْرِضُهُمْ ذَاتَ الشِّمَالِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "18:17",
+          "edition": "vietnamese_rwwad",
+          "text": "Và Ngươi (Muhammad) thấy mặt trời khi nó mọc thì nó mọc lệch về phía bên phải cái hang của họ rồi khi nó lặn thì nó đi ngang qua họ về phía bên trái",
+          "sha256": "dcb422e29c0b7acc164542529db399cd1a0cdfe1dbedc3ba8cfb16d30cc68119",
+          "parentSHA256": "5fa7da133707183fa2e50549646561b65ef2e17c6b11a89ee82746284c77bc26",
+          "range": [
+            0,
+            148
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/18#17",
+          "rowID": "2157",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Và Ngươi (Muhammad) thấy mặt trời khi nó mọc thì nó mọc lệch về phía bên phải cái hang của họ rồi khi nó lặn thì nó đi ngang qua họ về phía bên trái»"
+    },
+    "Q13-06": {
+      "verse": "35:13",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        59,
+        167
+      ],
+      "sourceArabic": "ذَٰلِكُمُ اللَّهُ رَبُّكُمْ لَهُ الْمُلْكُ وَالَّذِينَ تَدْعُونَ مِنْ دُونِهِ مَا يَمْلِكُونَ مِنْ قِطْمِيرٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:13",
+          "edition": "Goodword-Vietnamese-2026",
+          "text": "Thượng Đế, Chúa của các ngươi là như vậy: Của Ngài là vương quốc. Những người các ngươi kêu cầu ngoài Ngài không sở hữu dù chỉ là vỏ của một hạt chà là;",
+          "sha256": "34ba9ad40c6d252d4493801a5376ce8d83a8acbdab1c2e2dfa9a287b2233efc3",
+          "parentSHA256": "ad9f48d385d763698da73ff0853758303b3fe6aacf556ae0a3928f269ea7f868",
+          "range": [
+            157,
+            313
+          ],
+          "sourceURL": "https://cpsglobal.org/sites/default/files/2026-05/Quran-Vietnamese.pdf",
+          "printPage": 395,
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": "",
+          "rawExact": "Thượng Đế, Chúa của các ngươi là \r\nnhư vậy: Của Ngài là vương quốc. Những người các ngươi kêu cầu \r\nngoài Ngài không sở hữu dù chỉ là vỏ của một hạt chà là;",
+          "rawSHA256": "be52072be84409c13d7d466f212bec3d4a7c19c612c11bd177fbfbfc9ee734be",
+          "normalizedParentSHA256": "a46aeabe4e164abe7360d66cf5c5dd4275008e3e0e27ea246fe897ad701785f3",
+          "displayRangeWithinNormalizedParent": [
+            153,
+            305
+          ]
+        }
+      ],
+      "display": "«Thượng Đế, Chúa của các ngươi là như vậy: Của Ngài là vương quốc. Những người các ngươi kêu cầu ngoài Ngài không sở hữu dù chỉ là vỏ của một hạt chà là;»"
+    },
+    "Q14-01": {
+      "verse": "35:14",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        109,
+        192
+      ],
+      "sourceArabic": "إِنْ تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:14",
+          "edition": "vietnamese_rwwad",
+          "text": "Nếu các ngươi cầu nguyện chúng (các thần linh ngoài Allah) thì chúng sẽ không nghe được lời cầu nguyện của các ngươi, và cho dù chúng có nghe được đi chăng nữa thì chúng cũng không thể đáp lại lời cầu nguyện của các ngươi được.",
+          "sha256": "8f18b7b18fb86a74f94c56e0799ec7966fe1f7ef9b48adf1bc9f9346e7540b9f",
+          "parentSHA256": "979914c38dd055da8f3fd0d238e72275c9b3ee1b3baf5ae686a49704d00db733",
+          "range": [
+            0,
+            227
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/35#14",
+          "rowID": "3674",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Nếu các ngươi cầu nguyện chúng (các thần linh ngoài Allah) thì chúng sẽ không nghe được lời cầu nguyện của các ngươi, và cho dù chúng có nghe được đi chăng nữa thì chúng cũng không thể đáp lại lời cầu nguyện của các ngươi được.»"
+    },
+    "Q14-02": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        123,
+        169
+      ],
+      "sourceArabic": "وَيَوْمَ الْقِيَامَةِ يَكْفُرُونَ بِشِرْكِكُمْ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:14",
+          "edition": "vietnamese_rwwad",
+          "text": "Vào Ngày Phán Xét, chúng sẽ phủ nhận việc các ngươi tổ hợp (chúng với Allah).",
+          "sha256": "4cd0fa7ebeb7b489518bc34322a9d9da3232d7f5ee8d0e43fd4073d2dbfff015",
+          "parentSHA256": "979914c38dd055da8f3fd0d238e72275c9b3ee1b3baf5ae686a49704d00db733",
+          "range": [
+            228,
+            305
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/35#14",
+          "rowID": "3674",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Vào Ngày Phán Xét, chúng sẽ phủ nhận việc các ngươi tổ hợp (chúng với Allah).»"
+    },
+    "Q14-03": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        358,
+        437
+      ],
+      "sourceArabic": "أَأَنْتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ إِلَٰهَيْنِ مِنْ دُونِ اللَّهِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "5:116",
+          "edition": "vietnamese_rwwad",
+          "text": "phải chăng nhà Ngươi đã bảo thiên hạ ‘các người hãy tôn vinh Ta và mẹ của Ta như hai thượng đế thay vì Allah’ đúng không?",
+          "sha256": "ec0462de7a6c3a8bca66966418701bc9aa1f05f5bb9178607b41d7940370fc03",
+          "parentSHA256": "17da2776d1a1b3de5dcb976352853964c652bbd69f0c6483a3b2c78065680302",
+          "range": [
+            86,
+            207
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/5#116",
+          "rowID": "785",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«phải chăng nhà Ngươi đã bảo thiên hạ ‘các người hãy tôn vinh Ta và mẹ của Ta như hai thượng đế thay vì Allah’ đúng không?»"
+    },
+    "Q14-04": {
+      "verse": "35:14",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        465,
+        528
+      ],
+      "sourceArabic": "سُبْحَانَكَ مَا يَكُونُ لِي أَنْ أَقُولَ مَا لَيْسَ لِي بِحَقٍّ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "5:116",
+          "edition": "vietnamese_rwwad",
+          "text": "Thật vinh quang và tối cao thay Ngài, làm sao bề tôi dám nói ra điều mà bề tôi không có thẩm quyền.",
+          "sha256": "c21c12a268ef723e88de81469c28add7165d72e195947d8a01baadd9a58831fc",
+          "parentSHA256": "17da2776d1a1b3de5dcb976352853964c652bbd69f0c6483a3b2c78065680302",
+          "range": [
+            221,
+            320
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/5#116",
+          "rowID": "785",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Thật vinh quang và tối cao thay Ngài, làm sao bề tôi dám nói ra điều mà bề tôi không có thẩm quyền.»"
+    },
+    "Q14-05": {
+      "verse": "35:14",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        36,
+        88
+      ],
+      "sourceArabic": "أَفَمَنْ زُيِّنَ لَهُ سُوءُ عَمَلِهِ فَرَآهُ حَسَنًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:8",
+          "edition": "vietnamese_rwwad",
+          "text": "Lẽ nào một kẻ coi hành động tội lỗi của y đẹp mắt đối với y và y cho đó là điều tốt",
+          "sha256": "4563291db805cf850713336dee857282109ee0809de919b90d36adc766b96e0c",
+          "parentSHA256": "d724a77bdbdb5b493e5eea63f3164a9436c35195cf688562830f5fa9f90ea7ac",
+          "range": [
+            0,
+            83
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/35#8",
+          "rowID": "3668",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Lẽ nào một kẻ coi hành động tội lỗi của y đẹp mắt đối với y và y cho đó là điều tốt»"
+    },
+    "Q14-06": {
+      "verse": "35:14",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        198,
+        245
+      ],
+      "sourceArabic": "عَامِلَةٌ نَاصِبَةٌ ۝ تَصْلَىٰ نَارًا حَامِيَةً",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "88:3",
+          "edition": "Goodword-Vietnamese-2026",
+          "text": "lao động, mệt mỏi,",
+          "sha256": "646aede732fda7207a14be0e2109fc4e27de936d6ee5dbd10d4d3c2ba44d3b11",
+          "parentSHA256": "646aede732fda7207a14be0e2109fc4e27de936d6ee5dbd10d4d3c2ba44d3b11",
+          "range": [
+            0,
+            18
+          ],
+          "sourceURL": "https://cpsglobal.org/sites/default/files/2026-05/Quran-Vietnamese.pdf",
+          "printPage": 542,
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        },
+        {
+          "kind": "published-quran",
+          "reference": "88:4",
+          "edition": "Goodword-Vietnamese-2026",
+          "text": "họ sẽ vào một Lửa đang cháy",
+          "sha256": "b5a9534a763ee944f8b41a2ac027e1414a7d63279d2a9514b32f74a4a348fcb8",
+          "parentSHA256": "6adf6b0f29f344eb0f0e06dabf2b86e101926e3d1c8ab8247a44259c3600f288",
+          "range": [
+            0,
+            29
+          ],
+          "sourceURL": "https://cpsglobal.org/sites/default/files/2026-05/Quran-Vietnamese.pdf",
+          "printPage": 542,
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": "",
+          "rawExact": "họ sẽ vào một \r\nLửa đang cháy",
+          "rawSHA256": "6adf6b0f29f344eb0f0e06dabf2b86e101926e3d1c8ab8247a44259c3600f288",
+          "normalizedParentSHA256": "b5a9534a763ee944f8b41a2ac027e1414a7d63279d2a9514b32f74a4a348fcb8",
+          "displayRangeWithinNormalizedParent": [
+            0,
+            27
+          ]
+        }
+      ],
+      "display": "«lao động, mệt mỏi,» «họ sẽ vào một Lửa đang cháy»"
+    },
+    "Q14-07": {
+      "verse": "35:14",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        140,
+        172
+      ],
+      "sourceArabic": "وَلَا يُنَبِّئُكَ مِثْلُ خَبِيرٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "reference": "35:14",
+          "edition": "vietnamese_rwwad",
+          "text": "Và không ai có thể nói cho Ngươi (hỡi Thiên Sứ) biết sự thật giống như (Allah), Đấng Thông Toàn cả.",
+          "sha256": "f9f49615f075dea116824b0cc72a5905bdd291192408ba88806383b72ff928f2",
+          "parentSHA256": "979914c38dd055da8f3fd0d238e72275c9b3ee1b3baf5ae686a49704d00db733",
+          "range": [
+            306,
+            405
+          ],
+          "sourceURL": "https://quranenc.com/en/browse/vietnamese_rwwad/35#14",
+          "rowID": "3674",
+          "publisherFootnotes": "",
+          "quoteScopedPublisherNote": ""
+        }
+      ],
+      "display": "«Và không ai có thể nói cho Ngươi (hỡi Thiên Sứ) biết sự thật giống như (Allah), Đấng Thông Toàn cả.»"
+    }
+  },
+  "indirectHadith": [
+    {
+      "reference": "al-Bukhārī 3199 and Muslim 159",
+      "paragraph": 5,
+      "notes": "Narration from Abū Dharr about prostration and asking permission. Keep indirect; no extra explanation of the unseen mechanism.",
+      "witnesses": [
+        {
+          "reference": "al-Bukhārī 3199",
+          "arabicnumber": 3199,
+          "recordID": 3199,
+          "recordIndex": 3210,
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "c690485faead17c81aff1fe4a43847655cf0f10a32e153a2e1bf7479af1d0301",
+          "arabicSourceURL": "https://sunnah.com/bukhari:3199"
+        },
+        {
+          "reference": "Muslim 159a",
+          "arabicnumber": "159.01",
+          "recordID": 399,
+          "recordIndex": 398,
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "85fbe031dea649e2544f5fa308fe690428c45cc578fdc769446a144547e5f690",
+          "arabicSourceURL": "https://sunnah.com/muslim:159a"
+        }
+      ],
+      "verse": "35:13"
+    },
+    {
+      "paragraph": 3,
+      "reference": "Ibn Kathīr, Musnad al-Fārūq 2/620",
+      "type": "historical report about ʿUmar, with the owner’s qualified attribution",
+      "note": "He reportedly wept on seeing a monk and recalled 88:3–4. Do not treat this as a prophetic hadith, or as a verdict about an individual.",
+      "verse": "35:14"
+    }
+  ]
+}

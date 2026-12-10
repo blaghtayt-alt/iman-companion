@@ -1,0 +1,903 @@
+{
+  "scope": "Bengali Fāṭir 35:29–30",
+  "readerSHA256": "8de7e321b7de5ddca105a97ef9063f384e8b1a6076bb5a189419f3e4f47ca87a",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "editions": {
+    "HadeethEnc-bn-1.56.0": {
+      "edition": "HadeethEnc Bengali",
+      "version": "1.56.0",
+      "archiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+      "sourceURL": "https://hadeethenc.com/bn",
+      "versionCheckURL": "https://hadeethenc.com/en/check/bn/v1.56.0",
+      "sourceHeader": "#---------------------------\n# Translated Prophetic Hadiths\n# Language: বাংলা\n# Source: https://hadeethenc.com/bn\n# Last update: 2026-06-12 05:38:36 (v1.56.0)\n# Check for updates: https://hadeethenc.com/en/check/bn/v1.56.0\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\n#---------------------------"
+    },
+    "bengali_rwwad": {
+      "edition": "bengali_rwwad",
+      "version": "1.1.3",
+      "translator": "Ruwwad Translation Center",
+      "archiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+      "archiveURL": "https://quranenc.com/downloads/sqlite/bengali_rwwad.sqlite",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/bn/browse/bengali_rwwad",
+      "terms": "https://quranenc.com/en/home"
+    },
+    "bengali_zakaria": {
+      "edition": "bengali_zakaria",
+      "version": "1.1.1",
+      "translator": "Bengali Translation – Abu Bakr Muhammad Zakaria",
+      "archiveSHA256": "6f299172121914ff5e11252608b34bb7ecfb9585cc46449beea134a68b3c4e20",
+      "archiveURL": "https://quranenc.com/downloads/csv/bengali_zakaria_v1.1.1-csv.1.csv",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/bn/browse/bengali_zakaria",
+      "terms": "https://quranenc.com/en/home"
+    }
+  },
+  "sourceNotes": [
+    "কুরআনের উদ্ধৃতিতে [রুওয়াদ অনুবাদ কেন্দ্রের বাংলা সংস্করণ ১.১.৩](https://quranenc.com/bn/browse/bengali_rwwad/35/29) অনুসরণ করা হয়েছে। ৯১:২ ও ৭৬:১৫-এর উদ্ধৃত অংশগুলো [ড. আবু বকর মুহাম্মাদ যাকারিয়ার বাংলা সংস্করণ ১.১.১](https://quranenc.com/bn/browse/bengali_zakaria/76/15) থেকে নেওয়া। উদ্ধৃতির পাশে সংখ্যাগুলো অনুবাদকের টীকা নির্দেশ করে।",
+    "[সহীহ মুসলিম ২৮২২](https://sunnah.com/muslim:2822)-এর হাদীস ও [আবু উবায়দের ফাযায়িলুল কুরআনের বর্ণনা](https://dorar.net/h/ciDm3MFa/osoul) এখানে আরবি থেকে অর্থানুবাদ করা হয়েছে। আবু উবায়দের বর্ণনায় শেষ পর্যন্ত বক্তা কুরআন।",
+    "[মুস্তাদরাকের হাদীস](https://hadeethenc.com/bn/browse/hadith/65020), [মুসলিম ১৮৯-এর সংলাপ](https://hadeethenc.com/bn/browse/hadith/10405) ও [তিরমিযী ২৯১০-এর অংশটি](https://hadeethenc.com/bn/browse/hadith/6275) হাদীস এনসাইক্লোপিডিয়ার বাংলা সংস্করণ ১.৫৬.০ থেকে নেওয়া। শেষ উদ্ধৃতিতে “এর এর” বাংলা সংস্করণের মুদ্রিত পুনরুক্তি।",
+    "91:2 [১] অর্থাৎ শপথ চন্দ্রের যখন তা সূর্যের অনুসরণ করে, সূর্যের পর আসে। এর অর্থ এই হতে পারে যে, যখন চন্দ্র সূর্যাস্তের পরপরেই উদিত হয়। মাসের মধ্যভাগে এরূপ হয়। তখন চন্দ্র প্রায় পরিপূর্ণ অবস্থায় থাকে। [কুরতুবী]",
+    "76:15 [১] পবিত্র কুরআনের অন্যত্র বলা হয়েছে যে, “তাদের সামনে সবসময় স্বর্ণপাত্ৰসমূহ পরিবেশিত হতে থাকবে।” [সূরা আয-যুখরুফ ৭১] এ থেকে জানা গেল যে, সেখানে কোনো সময় স্বর্ণপাত্র এবং কোনো সময় রৌপ্য পাত্ৰ ব্যবহার করা হবে।",
+    "76:17 (১) অন্মুয বর্ণনা মতে, যেমন জাহিদ রহ. বলেন: এখানে ‘যানজাবীল’ বলে জান্নাতের একটি ঝর্ণাধারাকে বুঝানো হয়েছে, যা থেকে নৈকট্যবানরা পান করবেন।"
+  ],
+  "occurrences": {
+    "Q29-01": {
+      "verse": "35:29",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        109,
+        228
+      ],
+      "sourceArabic": "إِنَّ الَّذِينَ يَتْلُونَ كِتَابَ اللَّهِ وَأَقَامُوا الصَّلَاةَ وَأَنْفَقُوا مِمَّا رَزَقْنَاهُمْ سِرًّا وَعَلَانِيَةً",
+      "display": "«নিশ্চয় যারা আল্লাহর কিতাব তিলাওয়াত করে, সালাত কায়েম করে এবং আমরা তাদেরকে যে রিযিক দিয়েছি তা থেকে গোপনে ও প্রকাশ্যে ব্যয় করে»",
+      "selections": [
+        {
+          "text": "নিশ্চয় যারা আল্লাহর কিতাব তিলাওয়াত করে, সালাত কায়েম করে এবং আমরা তাদেরকে যে রিযিক দিয়েছি তা থেকে গোপনে ও প্রকাশ্যে ব্যয় করে",
+          "sha256": "fa9c9d13814aec39b0cce3a19e811e00cdc3999abfd6ee5d5f63f176fc872d71",
+          "range": [
+            0,
+            123
+          ],
+          "reference": "35:29",
+          "parentSHA256": "80b5781a3de899dc7992f5cdf1a8814128009bce54fcdf0a02bb8c8f56b21f69",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3689",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/29",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            76968
+          ]
+        }
+      ]
+    },
+    "Q29-02": {
+      "verse": "35:29",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        10,
+        19
+      ],
+      "sourceArabic": "يَتْلُونَ",
+      "display": "«তিলাওয়াত করে»",
+      "selections": [
+        {
+          "text": "তিলাওয়াত করে",
+          "sha256": "0181cffb9d214e31c9925fa9241f7d37869476083fac0a283f87fb1bff8c6943",
+          "range": [
+            26,
+            38
+          ],
+          "reference": "35:29",
+          "parentSHA256": "80b5781a3de899dc7992f5cdf1a8814128009bce54fcdf0a02bb8c8f56b21f69",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3689",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/29",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            76994,
+            77426
+          ]
+        }
+      ]
+    },
+    "Q29-03": {
+      "verse": "35:29",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        55,
+        64
+      ],
+      "sourceArabic": "أَقَامُوا",
+      "display": "«কায়েম করে»",
+      "selections": [
+        {
+          "text": "কায়েম করে",
+          "sha256": "812a0760198e25bcc250213baac4a43f3a78c0a08c8f8e44ca1eb27da2e1a308",
+          "range": [
+            46,
+            55
+          ],
+          "reference": "35:29",
+          "parentSHA256": "80b5781a3de899dc7992f5cdf1a8814128009bce54fcdf0a02bb8c8f56b21f69",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3689",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/29",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            54120,
+            55717,
+            77014,
+            77509
+          ]
+        }
+      ]
+    },
+    "Q29-04": {
+      "verse": "35:29",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        68,
+        78
+      ],
+      "sourceArabic": "أَنْفَقُوا",
+      "display": "«ব্যয় করে»",
+      "selections": [
+        {
+          "text": "ব্যয় করে",
+          "sha256": "57ff0f09a40586b2c7796a0b404053c7e96ef99b1922b848d16187d2390b2d02",
+          "range": [
+            115,
+            123
+          ],
+          "reference": "35:29",
+          "parentSHA256": "80b5781a3de899dc7992f5cdf1a8814128009bce54fcdf0a02bb8c8f56b21f69",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3689",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/29",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            77083,
+            77578
+          ]
+        }
+      ]
+    },
+    "Q29-05": {
+      "verse": "35:29",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        54,
+        80
+      ],
+      "sourceArabic": "وَالْقَمَرِ إِذَا تَلَاهَا",
+      "display": "«শপথ চাঁদের, যখন তা সূর্যের পর আবির্ভূত হয় [১] ,»",
+      "selections": [
+        {
+          "text": "শপথ চাঁদের, যখন তা সূর্যের পর আবির্ভূত হয় [১] ,",
+          "sha256": "ae80dfda19d6b25d86a88ad16f678ff387fea0a52c5bc989ca5c7e2aa7bb43a8",
+          "range": [
+            0,
+            48
+          ],
+          "reference": "91:2",
+          "parentSHA256": "ae80dfda19d6b25d86a88ad16f678ff387fea0a52c5bc989ca5c7e2aa7bb43a8",
+          "kind": "published-quran",
+          "edition": "bengali_zakaria",
+          "rowID": "6045",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_zakaria/91/2",
+          "parentArchiveSHA256": "6f299172121914ff5e11252608b34bb7ecfb9585cc46449beea134a68b3c4e20",
+          "publisherFootnotes": {
+            "১": "[১] অর্থাৎ শপথ চন্দ্রের যখন তা সূর্যের অনুসরণ করে, সূর্যের পর আসে। এর অর্থ এই হতে পারে যে, যখন চন্দ্র সূর্যাস্তের পরপরেই উদিত হয়। মাসের মধ্যভাগে এরূপ হয়। তখন চন্দ্র প্রায় পরিপূর্ণ অবস্থায় থাকে। [কুরতুবী]"
+          },
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "S29-01": {
+      "verse": "35:29",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        118,
+        163
+      ],
+      "sourceArabic": "حُفَّت الجنة بالمكاره، وحُفَّت النار بالشهوات",
+      "display": "«জান্নাতকে ঘিরে রাখা হয়েছে এমন সব বিষয় দিয়ে যা মানুষের কাছে কষ্টকর, আর জাহান্নামকে ঘিরে রাখা হয়েছে মন যা কামনা করে তা দিয়ে।»",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "জান্নাতকে ঘিরে রাখা হয়েছে এমন সব বিষয় দিয়ে যা মানুষের কাছে কষ্টকর, আর জাহান্নামকে ঘিরে রাখা হয়েছে মন যা কামনা করে তা দিয়ে।",
+          "sha256": "7994df6bc863e5b0c1a0ad7d641686c5ad90e77c5299cd7db8c8a6696f60b146",
+          "reference": "মুসলিম ২৮২২",
+          "originalURL": "https://sunnah.com/muslim:2822",
+          "arabicWitnesses": [
+            {
+              "reference": "Müslim 2822",
+              "sourceURL": "https://sunnah.com/muslim:2822",
+              "sourceArabic": "حُفَّت الجنة بالمكاره، وحُفَّت النار بالشهوات",
+              "recordIndex": 7129,
+              "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+              "arabicTextSHA256": "e5c7b0117e86df22184e90f9a7be6aff698a3393923677d37c1a5b327d684c81"
+            }
+          ],
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q29-06": {
+      "verse": "35:29",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        253,
+        364
+      ],
+      "sourceArabic": "إِنْ تَكُونُوا تَأْلَمُونَ فَإِنَّهُمْ يَأْلَمُونَ كَمَا تَأْلَمُونَ وَتَرْجُونَ مِنَ اللَّهِ مَا لَا يَرْجُونَ",
+      "display": "«যদি তোমরা যন্ত্রণা ভোগ করে থাকো, তবে তারাও তো তোমাদের মতো যন্ত্রণা পাচ্ছে। আর তোমরা আল্লাহর নিকট থেকে যা আশা করছো, তারা তো তা আশা করছে না।»",
+      "selections": [
+        {
+          "text": "যদি তোমরা যন্ত্রণা ভোগ করে থাকো, তবে তারাও তো তোমাদের মতো যন্ত্রণা পাচ্ছে। আর তোমরা আল্লাহর নিকট থেকে যা আশা করছো, তারা তো তা আশা করছে না।",
+          "sha256": "b440714ab9cc0547df15a2fbfed6ba3b3ee0628007f40f96828e305f32532be7",
+          "range": [
+            73,
+            211
+          ],
+          "reference": "4:104",
+          "parentSHA256": "7f262667652a72aa7b4491f5d5a17539ed89344cf9d72d8537a3a7324b8d1c6f",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "597",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/4/104",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            78704
+          ]
+        }
+      ]
+    },
+    "Q29-07": {
+      "verse": "35:29",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        381,
+        490
+      ],
+      "sourceArabic": "رِجَالٌ لَا تُلْهِيهِمْ تِجَارَةٌ وَلَا بَيْعٌ عَنْ ذِكْرِ اللَّهِ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ",
+      "display": "«কিছু লোক এমন আছে, যাদেরকে ব্যবসা-বাণিজ্য ও ক্রয়-বিক্রয় আল্লাহর যিকর, সালাত কায়েম ও যাকাত প্রদান থেকে বিরত রাখতে পারেনা।»",
+      "selections": [
+        {
+          "text": "কিছু লোক এমন আছে, যাদেরকে ব্যবসা-বাণিজ্য ও ক্রয়-বিক্রয় আল্লাহর যিকর, সালাত কায়েম ও যাকাত প্রদান থেকে বিরত রাখতে পারেনা।",
+          "sha256": "d2dea00ebd085a28f168aab66789a0114fd30062546f4214298488e496eb0968",
+          "range": [
+            0,
+            119
+          ],
+          "reference": "24:37",
+          "parentSHA256": "919c25667270ecfece63a57f3a3e0be4e43ca8742e3309762ac86569da8f1949",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "2828",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/24/37",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q29-08": {
+      "verse": "35:29",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        17,
+        37
+      ],
+      "sourceArabic": "مِمَّا رَزَقْنَاهُمْ",
+      "display": "«আমরা তাদেরকে যে রিযিক দিয়েছি তা থেকে»",
+      "selections": [
+        {
+          "text": "আমরা তাদেরকে যে রিযিক দিয়েছি তা থেকে",
+          "sha256": "9c80aa3d3e7bbf6ab8f17d7321562443e4018903e4085672dce313c9671af2a5",
+          "range": [
+            60,
+            96
+          ],
+          "reference": "35:29",
+          "parentSHA256": "80b5781a3de899dc7992f5cdf1a8814128009bce54fcdf0a02bb8c8f56b21f69",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3689",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/29",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            77028,
+            77523,
+            79210
+          ]
+        }
+      ]
+    },
+    "Q29-09": {
+      "verse": "35:29",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        35,
+        67
+      ],
+      "sourceArabic": "يَرْجُونَ تِجَارَةً لَنْ تَبُورَ",
+      "display": "«তারা এমন এক ব্যবসার আশা করে যা কখনো লোকসানগ্রস্ত হবে না।»",
+      "selections": [
+        {
+          "text": "তারা এমন এক ব্যবসার আশা করে যা কখনো লোকসানগ্রস্ত হবে না।",
+          "sha256": "82c7acdf511d1e191c46ccc1f8741037a66ef3e30d3c0457ecb905a9dd313c55",
+          "range": [
+            125,
+            181
+          ],
+          "reference": "35:29",
+          "parentSHA256": "80b5781a3de899dc7992f5cdf1a8814128009bce54fcdf0a02bb8c8f56b21f69",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3689",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/29",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            29134,
+            77093,
+            79462
+          ]
+        }
+      ]
+    },
+    "S29-02": {
+      "verse": "35:29",
+      "arabicParagraph": 8,
+      "arabicCodepointRange": [
+        158,
+        266
+      ],
+      "sourceArabic": "أنا صاحبك القرآن الذي أظمأتك في الهواجر، وأسهرت ليلك، إن كل تاجر من وراء تجارته، وإني اليوم من وراء كل تجارة",
+      "display": "«আমি তোমার সঙ্গী কুরআন। আমিই তোমাকে দুপুরের তীব্র গরমে পিপাসার্ত রেখেছি, রাতে জাগিয়ে রেখেছি। প্রত্যেক ব্যবসায়ী তার ব্যবসার ফলের অপেক্ষায় থাকে, আর আজ সব ব্যবসার পেছনে আছি আমি।»",
+      "selections": [
+        {
+          "kind": "project-hadith-rendering",
+          "text": "আমি তোমার সঙ্গী কুরআন। আমিই তোমাকে দুপুরের তীব্র গরমে পিপাসার্ত রেখেছি, রাতে জাগিয়ে রেখেছি। প্রত্যেক ব্যবসায়ী তার ব্যবসার ফলের অপেক্ষায় থাকে, আর আজ সব ব্যবসার পেছনে আছি আমি।",
+          "sha256": "ba1b163d654baf622863c4a1b0ab786e2943ae5efedec8f2d5364d8eae199bc2",
+          "reference": "আবু উবায়দ, ফাযায়িলুল কুরআন, পৃ. ৮৪–৮৫",
+          "originalURL": "https://dorar.net/h/ciDm3MFa/osoul",
+          "arabicWitnesses": [
+            {
+              "arabicText": "أَنَا صَاحِبُكَ الْقُرْآنُ الَّذِي أَظْمَأْتُكَ فِي الْهَوَاجِرِ، وَأَسْهَرْتُ لَيْلَكَ، إِنَّ كُلَّ تَاجِرٍ مِنْ وَرَاءِ تِجَارَتِهِ، وَإِنِّي الْيَوْمَ مِنْ وَرَاءِ كُلِّ تِجَارَةِ",
+              "arabicSourceURL": "https://dorar.net/h/ciDm3MFa/osoul",
+              "arabicSelectedRange": [
+                792,
+                974
+              ],
+              "arabicSelectionSHA256": "8989c0a9142a47f7159daa254a26894e0c20c136ef470b113a576c7c6417fa47",
+              "qualifiedArabicParentSHA256": "12b89c0109103417228557193389960685532313b0f0fa61f55fbf6577121a85"
+            }
+          ],
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "S29-03": {
+      "verse": "35:29",
+      "arabicParagraph": 9,
+      "arabicCodepointRange": [
+        112,
+        208
+      ],
+      "sourceArabic": "إن الإيمان ليَخلَق في جوف أحدكم كما يَخلَق الثوب الخَلَق، فاسألوا الله أن يجدد الإيمان في قلوبكم",
+      "display": "«তোমাদের প্রতিটি ব্যক্তির মধ্যে ঈমান পুরাতন হতে থাকে, যেভাবে কাপড় পুরাতন হতে থাকে, সুতরাং আল্লাহর কাছে তোমরা দু‘আ করতে থাক, যেন তিনি তোমাদের অন্তরে ঈমানকে নবায়ন করে দেন।»",
+      "selections": [
+        {
+          "text": "তোমাদের প্রতিটি ব্যক্তির মধ্যে ঈমান পুরাতন হতে থাকে, যেভাবে কাপড় পুরাতন হতে থাকে, সুতরাং আল্লাহর কাছে তোমরা দু‘আ করতে থাক, যেন তিনি তোমাদের অন্তরে ঈমানকে নবায়ন করে দেন।",
+          "sha256": "eabb62d59bb49ef30e504c725ac121b8d6c21e7b431dc1be20b6f81a88d9dec6",
+          "range": [
+            130,
+            298
+          ],
+          "reference": "হাকিম, আল-মুস্তাদরাক ৫",
+          "parentSHA256": "ff2e71cabc4a4157827b9fd82a6953ba1ea38593f0da63da88754855bdc7b234",
+          "kind": "published-hadith",
+          "edition": "HadeethEnc-bn-1.56.0",
+          "rowID": "65020",
+          "sourceURL": "https://hadeethenc.com/bn/browse/hadith/65020",
+          "publisherGrade": "[সহীহ]",
+          "pairedArabicParentSHA256": "9a5adbbd8239e0213ed814877383def12f4e33b0fc08dee6d2b3872a205f6a0e",
+          "parentArchiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            80013
+          ]
+        }
+      ]
+    },
+    "Q30-01": {
+      "verse": "35:30",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        62,
+        117
+      ],
+      "sourceArabic": "لِيُوَفِّيَهُمْ أُجُورَهُمْ وَيَزِيدَهُمْ مِنْ فَضْلِهِ",
+      "display": "«যাতে আল্লাহ তাদেরকে তাদের (আমলের) পূর্ণ প্রতিফল দান করেন এবং নিজ অনুগ্রহে তাদেরকে আরো বাড়িয়ে দেন।»",
+      "selections": [
+        {
+          "text": "যাতে আল্লাহ তাদেরকে তাদের (আমলের) পূর্ণ প্রতিফল দান করেন এবং নিজ অনুগ্রহে তাদেরকে আরো বাড়িয়ে দেন।",
+          "sha256": "034c2777d86145bdddc752f96b94cd08e33d1bfec8d45b467039798f8b8c6228",
+          "range": [
+            0,
+            97
+          ],
+          "reference": "35:30",
+          "parentSHA256": "38d63f0d4dbfb42fc84b4c152822df09dcde2e5d1d26441c589b9377d63256b3",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3690",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/30",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            81124,
+            81374
+          ]
+        }
+      ]
+    },
+    "Q30-02": {
+      "verse": "35:30",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        32,
+        55
+      ],
+      "sourceArabic": "إِنَّهُ غَفُورٌ شَكُورٌ",
+      "display": "«নিশ্চয় তিনি অতি ক্ষমাশীল, অসীম গুণগ্রাহী।»",
+      "selections": [
+        {
+          "text": "নিশ্চয় তিনি অতি ক্ষমাশীল, অসীম গুণগ্রাহী।",
+          "sha256": "879cbf00e7f3bb7e9f8f6b229af1981e9354d8007fe86c630912c5ef5e42f066",
+          "range": [
+            98,
+            139
+          ],
+          "reference": "35:30",
+          "parentSHA256": "38d63f0d4dbfb42fc84b4c152822df09dcde2e5d1d26441c589b9377d63256b3",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "3690",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/35/30",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            81222,
+            81750
+          ]
+        }
+      ]
+    },
+    "S30-01": {
+      "verse": "35:30",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        216,
+        263
+      ],
+      "sourceArabic": "أترضى أن يكون لك مثل مُلك مَلِك من ملوك الدنيا؟",
+      "display": "«তুমি কি এতে সন্তুষ্ট যে, পৃথিবীর রাজাদের মধ্যে কোন রাজার মত তোমার রাজত্ব হবে?»",
+      "selections": [
+        {
+          "text": "তুমি কি এতে সন্তুষ্ট যে, পৃথিবীর রাজাদের মধ্যে কোন রাজার মত তোমার রাজত্ব হবে?",
+          "sha256": "5952c7798879d35a1364287713cfb5b9f0b54ec0e27acc9a3ddcaf82ed7c7a9b",
+          "range": [
+            512,
+            589
+          ],
+          "reference": "মুসলিম ১৮৯",
+          "parentSHA256": "163eb40128b589dddd2ce4ad53c068ecc80ea09b2f8dbbc6b43adf964b9a143d",
+          "kind": "published-hadith",
+          "edition": "HadeethEnc-bn-1.56.0",
+          "rowID": "10405",
+          "sourceURL": "https://hadeethenc.com/bn/browse/hadith/10405",
+          "publisherGrade": "[সহীহ]",
+          "pairedArabicParentSHA256": "dce3cd6457a3e2751224c6a3cae53af339da4190251c39a0b1508213c769a4dd",
+          "parentArchiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "S30-02": {
+      "verse": "35:30",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        273,
+        282
+      ],
+      "sourceArabic": "رضيت ربِّ",
+      "display": "«হে রব! আমি এতেই সন্তুষ্ট।»",
+      "selections": [
+        {
+          "text": "হে রব! আমি এতেই সন্তুষ্ট।",
+          "sha256": "7936496935cec6b49b204e330a4d9336d7df83d2aa18e27f280bf6fbb7c3fea0",
+          "range": [
+            601,
+            626
+          ],
+          "reference": "মুসলিম ১৮৯",
+          "parentSHA256": "163eb40128b589dddd2ce4ad53c068ecc80ea09b2f8dbbc6b43adf964b9a143d",
+          "kind": "published-hadith",
+          "edition": "HadeethEnc-bn-1.56.0",
+          "rowID": "10405",
+          "sourceURL": "https://hadeethenc.com/bn/browse/hadith/10405",
+          "publisherGrade": "[সহীহ]",
+          "pairedArabicParentSHA256": "dce3cd6457a3e2751224c6a3cae53af339da4190251c39a0b1508213c769a4dd",
+          "parentArchiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "S30-03": {
+      "verse": "35:30",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        335,
+        344
+      ],
+      "sourceArabic": "رضيت ربِّ",
+      "display": "«হে আমার রব! আমি (ওতেই) সন্তুষ্ট।»",
+      "selections": [
+        {
+          "text": "হে আমার রব! আমি (ওতেই) সন্তুষ্ট।",
+          "sha256": "99cc78c98a7f205ae77bdf00b1a7b8e9ae27380e7afbc6dad61c43b06b12373a",
+          "range": [
+            783,
+            815
+          ],
+          "reference": "মুসলিম ১৮৯",
+          "parentSHA256": "163eb40128b589dddd2ce4ad53c068ecc80ea09b2f8dbbc6b43adf964b9a143d",
+          "kind": "published-hadith",
+          "edition": "HadeethEnc-bn-1.56.0",
+          "rowID": "10405",
+          "sourceURL": "https://hadeethenc.com/bn/browse/hadith/10405",
+          "publisherGrade": "[সহীহ]",
+          "pairedArabicParentSHA256": "dce3cd6457a3e2751224c6a3cae53af339da4190251c39a0b1508213c769a4dd",
+          "parentArchiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "S30-04": {
+      "verse": "35:30",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        360,
+        408
+      ],
+      "sourceArabic": "هذا لك وعشرة أمثاله، ولك ما اشتهت نفسك ولذت عينك",
+      "display": "«তোমার জন্য এটা এবং এর দশগুণ (রাজত্ব তোমাকে দেওয়া হল)। এ ছাড়াও তোমার জন্য রইল সে সব বস্তু, যা তোমার অন্তর কামনা করবে এবং তোমার চক্ষু তৃপ্তি উপভোগ করবে।»",
+      "selections": [
+        {
+          "text": "তোমার জন্য এটা এবং এর দশগুণ (রাজত্ব তোমাকে দেওয়া হল)। এ ছাড়াও তোমার জন্য রইল সে সব বস্তু, যা তোমার অন্তর কামনা করবে এবং তোমার চক্ষু তৃপ্তি উপভোগ করবে।",
+          "sha256": "88e51dac7ff033600c7f38cbe31dc61354d21923d52c633fb7b498c62a8bfc31",
+          "range": [
+            836,
+            986
+          ],
+          "reference": "মুসলিম ১৮৯",
+          "parentSHA256": "163eb40128b589dddd2ce4ad53c068ecc80ea09b2f8dbbc6b43adf964b9a143d",
+          "kind": "published-hadith",
+          "edition": "HadeethEnc-bn-1.56.0",
+          "rowID": "10405",
+          "sourceURL": "https://hadeethenc.com/bn/browse/hadith/10405",
+          "publisherGrade": "[সহীহ]",
+          "pairedArabicParentSHA256": "dce3cd6457a3e2751224c6a3cae53af339da4190251c39a0b1508213c769a4dd",
+          "parentArchiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "S30-05": {
+      "verse": "35:30",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        70,
+        168
+      ],
+      "sourceArabic": "مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا",
+      "display": "«যে ব্যক্তি আল্লাহর কিতাবের একটি হরফ পাঠ করবে তার জন্য এর এর কারণে একটি সাওয়াব আছে। আর সাওয়াবটি তার দশ গুণ বৃদ্ধি পায়।»",
+      "selections": [
+        {
+          "text": "যে ব্যক্তি আল্লাহর কিতাবের একটি হরফ পাঠ করবে তার জন্য এর এর কারণে একটি সাওয়াব আছে। আর সাওয়াবটি তার দশ গুণ বৃদ্ধি পায়।",
+          "sha256": "f310bdc78e4d75b0e8e82f0874cb14ac772300bca564745703b1dd4674430135",
+          "range": [
+            119,
+            239
+          ],
+          "reference": "তিরমিযী ২৯১০",
+          "parentSHA256": "6e55410f6800e5ee136a57693877b821814dcf6ba8fa5de4c5c364ff08a2d6ec",
+          "kind": "published-hadith",
+          "edition": "HadeethEnc-bn-1.56.0",
+          "rowID": "6275",
+          "sourceURL": "https://hadeethenc.com/bn/browse/hadith/6275",
+          "publisherGrade": "[হাসান]",
+          "pairedArabicParentSHA256": "e22cd69ce1b7904bce3d8dea62ddaf2125a796da55c7057a066bac09d2c979a1",
+          "parentArchiveSHA256": "f593d5a5707f6b39f43431db9263100a7032b8dd1775c17b4e7fde201e4864c4",
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q30-03": {
+      "verse": "35:30",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        165,
+        237
+      ],
+      "sourceArabic": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
+      "display": "«তারা খাদ্যের প্রতি (নিজেদের প্রয়োজন ও) আসক্তি থাকা সত্ত্বেও মিসকীন, ইয়াতীম ও বন্দীকে খাদ্য দান করে।»",
+      "selections": [
+        {
+          "text": "তারা খাদ্যের প্রতি (নিজেদের প্রয়োজন ও) আসক্তি থাকা সত্ত্বেও মিসকীন, ইয়াতীম ও বন্দীকে খাদ্য দান করে।",
+          "sha256": "9d1ee17d909c63d0f0e1cd12a29a1611d106699a84d99de6b0b4fc76acf14dda",
+          "range": [
+            0,
+            99
+          ],
+          "reference": "76:8",
+          "parentSHA256": "9d1ee17d909c63d0f0e1cd12a29a1611d106699a84d99de6b0b4fc76acf14dda",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "5599",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/76/8",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q30-04": {
+      "verse": "35:30",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        321,
+        403
+      ],
+      "sourceArabic": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ لَا نُرِيدُ مِنْكُمْ جَزَاءً وَلَا شُكُورًا",
+      "display": "«আমরা তো আল্লাহর সন্তুষ্টির উদ্দেশ্যে তোমাদেরকে খাদ্য দান করি। আমরা তোমাদের থেকে কোন প্রতিদান চাই না এবং কোন কৃতজ্ঞতাও না।»",
+      "selections": [
+        {
+          "text": "আমরা তো আল্লাহর সন্তুষ্টির উদ্দেশ্যে তোমাদেরকে খাদ্য দান করি। আমরা তোমাদের থেকে কোন প্রতিদান চাই না এবং কোন কৃতজ্ঞতাও না।",
+          "sha256": "4dbbebac7278016ca4a46e5fd39a8c1f4651490fd93e6b991c68e6363f48a48b",
+          "range": [
+            11,
+            132
+          ],
+          "reference": "76:9",
+          "parentSHA256": "a837d417525011c83c9ad0a2817b848451a00a91e09f21352227360718eee759",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "5600",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/76/9",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            83187
+          ]
+        }
+      ]
+    },
+    "Q30-05": {
+      "verse": "35:30",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        69,
+        112
+      ],
+      "sourceArabic": "وَيُطَافُ عَلَيْهِمْ بِآنِيَةٍ مِنْ فِضَّةٍ",
+      "display": "«আর তাদের উপর ঘুরে ঘুরে পরিবেশন করা হবে রৌপ্যপাত্ৰে [১]»",
+      "selections": [
+        {
+          "text": "আর তাদের উপর ঘুরে ঘুরে পরিবেশন করা হবে রৌপ্যপাত্ৰে [১]",
+          "sha256": "cd5cf84af1c3b908e86061c945ee5b7e592d16e910777e4b048702259ef4a1c7",
+          "range": [
+            0,
+            54
+          ],
+          "reference": "76:15",
+          "parentSHA256": "36aae57c0476f8f3ddac21d27b1fd5b5012e8a10356825570f1618b42118bf35",
+          "kind": "published-quran",
+          "edition": "bengali_zakaria",
+          "rowID": "5606",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_zakaria/76/15",
+          "parentArchiveSHA256": "6f299172121914ff5e11252608b34bb7ecfb9585cc46449beea134a68b3c4e20",
+          "publisherFootnotes": {
+            "১": "[১] পবিত্র কুরআনের অন্যত্র বলা হয়েছে যে, “তাদের সামনে সবসময় স্বর্ণপাত্ৰসমূহ পরিবেশিত হতে থাকবে।” [সূরা আয-যুখরুফ ৭১] এ থেকে জানা গেল যে, সেখানে কোনো সময় স্বর্ণপাত্র এবং কোনো সময় রৌপ্য পাত্ৰ ব্যবহার করা হবে।"
+          },
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q30-06": {
+      "verse": "35:30",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        136,
+        193
+      ],
+      "sourceArabic": "وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنْجَبِيلًا",
+      "display": "«সেখানে তাদেরকে এমন এক পানপাত্র পান করানো হবে, যার মিশ্রণ হবে আদা।(১)»",
+      "selections": [
+        {
+          "text": "সেখানে তাদেরকে এমন এক পানপাত্র পান করানো হবে, যার মিশ্রণ হবে আদা।(১)",
+          "sha256": "c96fd05cba6c8285bfc26eb73b005a9a62fa9c2168c16acab61a89b3fadfcc26",
+          "range": [
+            0,
+            68
+          ],
+          "reference": "76:17",
+          "parentSHA256": "c96fd05cba6c8285bfc26eb73b005a9a62fa9c2168c16acab61a89b3fadfcc26",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "5608",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/76/17",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {
+            "১": "(১) অন্মুয বর্ণনা মতে, যেমন জাহিদ রহ. বলেন: এখানে ‘যানজাবীল’ বলে জান্নাতের একটি ঝর্ণাধারাকে বুঝানো হয়েছে, যা থেকে নৈকট্যবানরা পান করবেন।"
+          },
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q30-07": {
+      "verse": "35:30",
+      "arabicParagraph": 6,
+      "arabicCodepointRange": [
+        217,
+        260
+      ],
+      "sourceArabic": "وَيَطُوفُ عَلَيْهِمْ وِلْدَانٌ مُخَلَّدُونَ",
+      "display": "«আর তাদের চারপাশে ঘুরাফেরা করবে চিরকিশোরেরা»",
+      "selections": [
+        {
+          "text": "আর তাদের চারপাশে ঘুরাফেরা করবে চিরকিশোরেরা",
+          "sha256": "8aa9c3e5496d6c33eeda67807bfce1086f9498ab91906682315381f49b8eeca3",
+          "range": [
+            0,
+            42
+          ],
+          "reference": "76:19",
+          "parentSHA256": "7e79ecee0d0e7fe808777fcd5b8582ab1d80c6658ace385d6176f457d6dbd014",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "5610",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/76/19",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    },
+    "Q30-08": {
+      "verse": "35:30",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        59,
+        98
+      ],
+      "sourceArabic": "وَسَقَاهُمْ رَبُّهُمْ شَرَابًا طَهُورًا",
+      "display": "«এবং তাদের রব তাদেরকে পান করাবেন পবিত্র পানীয়।»",
+      "selections": [
+        {
+          "text": "এবং তাদের রব তাদেরকে পান করাবেন পবিত্র পানীয়।",
+          "sha256": "afbb7dff22fc7cbcb07afba498d9af610003fd7b7b37b73126bf827efb5148ab",
+          "range": [
+            113,
+            158
+          ],
+          "reference": "76:21",
+          "parentSHA256": "637c78fd4671ce90983fb4856f250368dc715f4f645d888a653a7dcc354308b1",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "5612",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/76/21",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": [
+            83459
+          ]
+        }
+      ]
+    },
+    "Q30-09": {
+      "verse": "35:30",
+      "arabicParagraph": 7,
+      "arabicCodepointRange": [
+        344,
+        389
+      ],
+      "sourceArabic": "لِلَّذِينَ أَحْسَنُوا الْحُسْنَىٰ وَزِيَادَةٌ",
+      "display": "«যারা ইহসানের সাথে আমল করে তাদের জন্য আছে জান্নাত এবং আরো বেশি (আল্লাহর দর্শন)।»",
+      "selections": [
+        {
+          "text": "যারা ইহসানের সাথে আমল করে তাদের জন্য আছে জান্নাত এবং আরো বেশি (আল্লাহর দর্শন)।",
+          "sha256": "b5f873e15b7f5c57c8ab8b231ad7b02b991a95b2a650597dfbe87c193bf0e14b",
+          "range": [
+            0,
+            78
+          ],
+          "reference": "10:26",
+          "parentSHA256": "05fe51ecda9f6ba826dd3d4828f8965785512f55e37c9edc51884659c3b913e6",
+          "kind": "published-quran",
+          "edition": "bengali_rwwad",
+          "rowID": "1390",
+          "sourceURL": "https://quranenc.com/bn/browse/bengali_rwwad/10/26",
+          "parentArchiveSHA256": "a2ec7dcf492f2539a8579ef040f4ad89f9795985c69365f9685c5aebb54ee983",
+          "publisherFootnotes": {},
+          "previousFinalMatches": [],
+          "previousWorkingReaderOffsets": []
+        }
+      ]
+    }
+  },
+  "indirectHadith": [
+    {
+      "paragraph": 2,
+      "reference": "Bukhārī 1410; Muslim 1014",
+      "scope": "Allah accepts charity from lawful/wholesome earnings and brings it to grow until it is like a mountain. This paragraph is an indirect account.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:1410",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "55ed1a38072c24d1e02215c2dfe0c99906337f4e4379bd4564ef33c9f5f9f76c",
+          "archiveRecordNumber": 1410,
+          "arabicNumber": 1410,
+          "arabicSourceURL": "https://sunnah.com/bukhari:1410"
+        },
+        {
+          "sourceURL": "https://sunnah.com/muslim:1014a",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "6c8645aa3a6045eb418d8d254fb4664e5eeb5be462f3b26737a28ee95b9c1f0a",
+          "archiveRecordNumber": 2342,
+          "arabicNumber": "1014.01",
+          "arabicSourceURL": "https://sunnah.com/muslim:1014a"
+        }
+      ],
+      "verse": "35:30"
+    }
+  ]
+}
