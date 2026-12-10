@@ -161,3 +161,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Vietnamese · Sabaʾ 34:1
 
 - [34:1 final reader](VI-FINAL-001.md) · [quotation bindings](VI-QUOTE-BINDINGS-001.json) · [independent review](VI-REVIEW-001.json)
+
+## Uzbek · Sabaʾ 34:1
+
+- [34:1 final reader](UZ-FINAL-001.md) · [quotation bindings](UZ-QUOTE-BINDINGS-001.json) · [independent review](UZ-REVIEW-001.json)
