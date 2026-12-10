@@ -155,3 +155,8 @@ For ʿabd (servant), use しもべ in original commentary. If 僕 is retained in
 - [Final reader](JA-FINAL-042-045.md) · [Quotation bindings](JA-QUOTE-BINDINGS-042-045.json) · [Independent review](JA-INDEPENDENT-REVIEW-042-045.json)
 
 Japanese commentary for 35:13–45 is complete.
+
+## Turkish · Fāṭir 35:13–23
+
+- [35:13–18 final reader](TR-FINAL-013-018.md) · [Quotation bindings](TR-QUOTE-BINDINGS-013-018.json) · [Independent review](TR-REVIEW-013-018.json)
+- [35:19–23 final reader](TR-FINAL-019-023.md) · [Quotation bindings](TR-QUOTE-BINDINGS-019-023.json) · [Independent review](TR-REVIEW-019-023.json)

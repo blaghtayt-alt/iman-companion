@@ -1,0 +1,851 @@
+{
+  "scope": "Turkish Fāṭir 35:19–23",
+  "readerSHA256": "527d6c8f466026a34738d54701d7428238d23f708a1b82e613d59bbae2c41811",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "sourceNotes": [
+    "Kur’an alıntılarında [Rowwad Çeviri Merkezi’nin Türkçe meali](https://quranenc.com/tr/browse/turkish_rwwad/35) (QuranEnc, 1.0.4) ve [Dr. Ali Özek ve arkadaşlarının meali](https://quranenc.com/tr/browse/turkish_shahin/2/221) (1.0.0) kullanılmıştır.",
+    "Yayımlanmış Türkçe hadis alıntıları [HadeethEnc](https://hadeethenc.com/tr) v1.71.0 sürümündendir.",
+    "Üç toprak türü (Buhârî 79, Müslim 2282) ve peygamberlerin kendilerine uyanlarla gösterilmesi (Buhârî 5705, Müslim 220) rivayetleri dolaylı olarak aktarılmıştır.",
+    "Abese 80:9’un yayımlanmış Türkçe metnindeki «korkuğu» yazımı korunmuştur. Burada «korktuğu» anlamındadır."
+  ],
+  "editions": {
+    "turkish_rwwad": {
+      "edition": "turkish_rwwad",
+      "archiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+      "archiveURL": "https://quranenc.com/downloads/csv/turkish_rwwad_v1.0.4-csv.1.csv",
+      "version": "1.0.4",
+      "translator": "Rowwad Translation Center",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/en/browse/turkish_rwwad"
+    },
+    "turkish_shahin": {
+      "edition": "turkish_shahin",
+      "archiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+      "archiveURL": "https://quranenc.com/downloads/csv/turkish_shahin_v1.0.0-csv.1.csv",
+      "version": "1.0.0",
+      "translator": "Dr. Ali Özek ve arkadaşları",
+      "publisher": "QuranEnc",
+      "online": "https://quranenc.com/en/browse/turkish_shahin",
+      "format": "SQLite verified same published edition",
+      "csvArchiveSHA256": "76fadcffdd6de4a3b1dfaca11070cc67986645e7e78a1dc465702f0b3ebe5efe"
+    },
+    "hadeethenc_tr_v1.71.0": {
+      "edition": "HadeethEnc Türkçe",
+      "version": "1.71.0",
+      "archiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+      "updated": "2026-09-20 09:37:41",
+      "sourceURL": "https://hadeethenc.com/tr",
+      "versionCheckURL": "https://hadeethenc.com/en/check/tr/v1.71.0",
+      "conditionsURL": "https://hadeethenc.com/en",
+      "sourceCredit": "Hadis tercümeleri: HadeethEnc, Türkçe, sürüm 1.71.0 (20.09.2026).",
+      "scope": "Retain exact attributed excerpt and its version; render separate project meaning where a different interpretive wording is necessary."
+    }
+  },
+  "occurrences": {
+    "Q19-01": {
+      "verse": "35:19",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        51,
+        79
+      ],
+      "sourceArabic": "وَمَا يَسْتَوِي الْبَحْرَانِ",
+      "selections": [
+        {
+          "text": "İki deniz birbirine eşit olmaz.",
+          "range": [
+            0,
+            31
+          ],
+          "parentSHA256": "f605dafcb83ffe5d16744977b220ea6c4a3aca9e68d527c3283fd232aff148dc",
+          "sha256": "4e8ee03d18d61e32ef21318d59da64f44977446850262de39e2d55df0866b599",
+          "edition": "turkish_rwwad",
+          "reference": "35:12",
+          "rowID": "3672",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:12",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/12",
+          "priorReleasedGitMatches": [
+            {
+              "path": "materials/tadabbur/fatir-owner-final-012/reader-tr.md",
+              "fileSHA256": "5f9e4d4e1251716399d2fd4aef93287a1570104547eed5e313d92d49f65d89d5",
+              "normalizedLFCodepointOffsets": [
+                9,
+                627
+              ]
+            }
+          ],
+          "previousPrivateNormalizedLFOffsets": [
+            31415
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/12",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İki deniz birbirine eşit olmaz.”"
+    },
+    "Q19-02": {
+      "verse": "35:19",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        110,
+        150
+      ],
+      "sourceArabic": "وَمَا يَسْتَوِي الْأَعْمَىٰ وَالْبَصِيرُ",
+      "selections": [
+        {
+          "text": "Körle gören bir değildir.",
+          "range": [
+            0,
+            25
+          ],
+          "parentSHA256": "edb7c7a528cdd0715d1d2c882082de1707f0c2cc45ed90476548b5908bbc244a",
+          "sha256": "edb7c7a528cdd0715d1d2c882082de1707f0c2cc45ed90476548b5908bbc244a",
+          "edition": "turkish_rwwad",
+          "reference": "35:19",
+          "rowID": "3679",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:19",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/19",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            51879,
+            52041
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/19",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Körle gören bir değildir.”"
+    },
+    "Q19-03": {
+      "verse": "35:19",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        275,
+        293
+      ],
+      "sourceArabic": "نُورٌ عَلَىٰ نُورٍ",
+      "selections": [
+        {
+          "text": "nûr üstüne nûrdur.",
+          "range": [
+            331,
+            349
+          ],
+          "parentSHA256": "8b6632c9111a18dba1f1fb2cab7432d22241067d9d421ecb484ae1dc03b406c3",
+          "sha256": "4340b6ac6a50d4fc87ca3f5225dff2033a7991f4901ad4c0bd38eb8718710c58",
+          "edition": "turkish_rwwad",
+          "reference": "24:35",
+          "rowID": "2826",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/24:35",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/24/35",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/24/35",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“nûr üstüne nûrdur.”"
+    },
+    "Q19-04": {
+      "verse": "35:19",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        405,
+        438
+      ],
+      "sourceArabic": "ظُلُمَاتٌ بَعْضُهَا فَوْقَ بَعْضٍ",
+      "selections": [
+        {
+          "text": "Birbiri üstünde karanlıklar.",
+          "range": [
+            148,
+            176
+          ],
+          "parentSHA256": "64fe03a716d76ba69fef0aa928988304a3e76ea27e889a79d8ff5a9d49e9903d",
+          "sha256": "6448797ff6eeb58796af880a2c73ac8d4915248295439e77ac31e27be36c097f",
+          "edition": "turkish_rwwad",
+          "reference": "24:40",
+          "rowID": "2831",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/24:40",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/24/40",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            53913
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/24/40",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Birbiri üstünde karanlıklar.”"
+    },
+    "Q20-01": {
+      "verse": "35:20",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        95,
+        128
+      ],
+      "sourceArabic": "وَلَا الظُّلُمَاتُ وَلَا النُّورُ",
+      "selections": [
+        {
+          "text": "Ve karanlık ile aydınlık da bir değildir.",
+          "range": [
+            0,
+            41
+          ],
+          "parentSHA256": "2ceb87dae74ac675e7206194a578ccbe8cb2b1aeb6780939da09b95762b70204",
+          "sha256": "2ceb87dae74ac675e7206194a578ccbe8cb2b1aeb6780939da09b95762b70204",
+          "edition": "turkish_rwwad",
+          "reference": "35:20",
+          "rowID": "3680",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:20",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/20",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            53371,
+            53535
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/20",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Ve karanlık ile aydınlık da bir değildir.”"
+    },
+    "Q20-02": {
+      "verse": "35:20",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        371,
+        420
+      ],
+      "sourceArabic": "لَنْ نُؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً",
+      "selections": [
+        {
+          "text": "Allah’ı apaçık görmedikçe sana inanmayacağız.",
+          "range": [
+            10,
+            55
+          ],
+          "parentSHA256": "1b84b8a61db7c976912ed64295c9dd693fa8af45e724ba9a0ac6020b7effaa02",
+          "sha256": "10397928eb267fb25f3cdc2d2a94e43ab9b6c2aeac97c980b9e34d0fdacc9b8d",
+          "edition": "turkish_rwwad",
+          "reference": "2:55",
+          "rowID": "62",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/2:55",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/2/55",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            54267
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/2/55",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Allah’ı apaçık görmedikçe sana inanmayacağız.”"
+    },
+    "Q21-01": {
+      "verse": "35:21",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        99,
+        130
+      ],
+      "sourceArabic": "وَلَا الظِّلُّ وَلَا الْحَرُورُ",
+      "selections": [
+        {
+          "text": "Ve gölge ile sıcaklık da bir değildir.",
+          "range": [
+            0,
+            38
+          ],
+          "parentSHA256": "8bcf1725f1b61c5ee0d7efc2492cad413a78f8f6129643e59d533d3cca47deba",
+          "sha256": "8bcf1725f1b61c5ee0d7efc2492cad413a78f8f6129643e59d533d3cca47deba",
+          "edition": "turkish_rwwad",
+          "reference": "35:21",
+          "rowID": "3681",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:21",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/21",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            54982,
+            55076
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/21",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Ve gölge ile sıcaklık da bir değildir.”"
+    },
+    "Q21-02": {
+      "verse": "35:21",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        385,
+        487
+      ],
+      "sourceArabic": "أَفَمَنْ يَمْشِي مُكِبًّا عَلَىٰ وَجْهِهِ أَهْدَىٰ أَمَّنْ يَمْشِي سَوِيًّا عَلَىٰ صِرَاطٍ مُسْتَقِيمٍ",
+      "selections": [
+        {
+          "text": "O halde, yüzüstü kapanarak yürüyen mi daha çok hidâyete erendir, yoksa dosdoğru bir yol üzerinde dimdik yürüyen kimse mi?",
+          "range": [
+            0,
+            121
+          ],
+          "parentSHA256": "874f1399c68cd05402065df204fb3310489a01920ff2d0d7a771640269f6283a",
+          "sha256": "874f1399c68cd05402065df204fb3310489a01920ff2d0d7a771640269f6283a",
+          "edition": "turkish_rwwad",
+          "reference": "67:22",
+          "rowID": "5263",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/67:22",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/67/22",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/67/22",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“O halde, yüzüstü kapanarak yürüyen mi daha çok hidâyete erendir, yoksa dosdoğru bir yol üzerinde dimdik yürüyen kimse mi?”"
+    },
+    "S21-01": {
+      "verse": "35:21",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        176,
+        243
+      ],
+      "sourceArabic": "لو كانت الدنيا تعدل عند الله جناح بعوضة ما سقى كافرًا منها شربة ماء",
+      "selections": [
+        {
+          "text": "Dünyanın Allah katında bir sivrisinek kanadı kadar değeri olsaydı, ondan kafire bir yudum su dahi içirmezdi.",
+          "range": [
+            133,
+            241
+          ],
+          "parentSHA256": "3698de0f80dd79157c8eff5af8f88ac1748da515f51247b3e6961eae5662c615",
+          "sha256": "c73c7499f8f9d422f8bc866d81612a63d71e208cf30218242146e5d2dced467b",
+          "edition": "hadeethenc_tr_v1.71.0",
+          "rowID": "3695",
+          "parentPointer": "row:3695/hadith_text",
+          "parentArchiveSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a",
+          "pairedArabicParentSHA256": "850dfbdf57bfba782db6ca51107400ce890bfb1138d7fbb7d032df0ebb6cc2a2",
+          "sourceURL": "https://hadeethenc.com/tr/browse/hadith/3695",
+          "publisherGrade": "[Sahih Hadis]",
+          "arabicGrade": "صحيح",
+          "sourceAttribution": "[Tirmizî rivayet etmiştir]",
+          "quoteScopedPublisherNote": "",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            55647
+          ],
+          "kind": "published-hadith",
+          "publisher": "HadeethEnc",
+          "originalURL": "https://hadeethenc.com/tr/browse/hadith/3695",
+          "reference": "Tirmizî 2320"
+        }
+      ],
+      "display": "“Dünyanın Allah katında bir sivrisinek kanadı kadar değeri olsaydı, ondan kafire bir yudum su dahi içirmezdi.”"
+    },
+    "Q21-03": {
+      "verse": "35:21",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        75,
+        141
+      ],
+      "sourceArabic": "وَلَأَمَةٌ مُؤْمِنَةٌ خَيْرٌ مِنْ مُشْرِكَةٍ وَلَوْ أَعْجَبَتْكُمْ",
+      "selections": [
+        {
+          "text": "Beğenseniz bile, müşrik bir kadından, mü'min bir câriye kesinlikle daha hayırlıdır.",
+          "range": [
+            45,
+            128
+          ],
+          "parentSHA256": "f77c8d38a4cd16bf4d9c0ded241b4359b848e82aeeb4f12d83f8d026453b4492",
+          "sha256": "2deee580f6d6143cbbd5ffa8435b35a1dfdc6414e2136a5cec7449a3adcd2359",
+          "edition": "turkish_shahin",
+          "reference": "2:221",
+          "rowID": "228",
+          "parentArchiveSHA256": "1bad8f575b1bc9d1da69198b2668cb74f148456c2d9e15b7a900858561b38bfb",
+          "parentPointer": "translations/2:221",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_shahin/2/221",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            55945
+          ],
+          "kind": "published-quran",
+          "translator": "Dr. Ali Özek ve arkadaşları",
+          "link": "https://quranenc.com/tr/browse/turkish_shahin/2/221",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Beğenseniz bile, müşrik bir kadından, mü'min bir câriye kesinlikle daha hayırlıdır.”"
+    },
+    "Q21-04": {
+      "verse": "35:21",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        353,
+        500
+      ],
+      "sourceArabic": "إِنَّا جَعَلْنَا مَا عَلَى الْأَرْضِ زِينَةً لَهَا لِنَبْلُوَهُمْ أَيُّهُمْ أَحْسَنُ عَمَلًا ۝ وَإِنَّا لَجَاعِلُونَ مَا عَلَيْهَا صَعِيدًا جُرُزًا",
+      "selections": [
+        {
+          "text": "İnsanların hangisi daha güzel amel işleyecek diye imtihan etmek için yeryüzünde bulunanları, oranın süsü yaptık.",
+          "range": [
+            0,
+            112
+          ],
+          "parentSHA256": "6db1bb8cd2f04876d6351a6c8e9e85025f9d2e8734722f08a3a8350dc59d5876",
+          "sha256": "6db1bb8cd2f04876d6351a6c8e9e85025f9d2e8734722f08a3a8350dc59d5876",
+          "edition": "turkish_rwwad",
+          "reference": "18:7",
+          "rowID": "2147",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/18:7",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/18/7",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/18/7",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Bununla beraber Biz bunun üstünde olan şeyleri elbet kupkuru bir toprak yaparız.",
+          "range": [
+            0,
+            80
+          ],
+          "parentSHA256": "8291b6ac55f219b645518819ffe3955f71f28a03aab367bca734df0a7ad6b1c6",
+          "sha256": "8291b6ac55f219b645518819ffe3955f71f28a03aab367bca734df0a7ad6b1c6",
+          "edition": "turkish_rwwad",
+          "reference": "18:8",
+          "rowID": "2148",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/18:8",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/18/8",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            56222
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/18/8",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“İnsanların hangisi daha güzel amel işleyecek diye imtihan etmek için yeryüzünde bulunanları, oranın süsü yaptık.” “Bununla beraber Biz bunun üstünde olan şeyleri elbet kupkuru bir toprak yaparız.”"
+    },
+    "Q22-01": {
+      "verse": "35:22",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        61,
+        108
+      ],
+      "sourceArabic": "وَمَا يَسْتَوِي الْأَحْيَاءُ وَلَا الْأَمْوَاتُ",
+      "selections": [
+        {
+          "text": "Dirilerle ölüler de bir değildir.",
+          "range": [
+            0,
+            33
+          ],
+          "parentSHA256": "c68fea57960cb8f4da110866f2287abf74c4e1a78b10665d44ff2188f8c107de",
+          "sha256": "796f94b406cbf10cc73cf14ab60b29b5bc583b86ae6bd4e3f71a6d4e9a54b064",
+          "edition": "turkish_rwwad",
+          "reference": "35:22",
+          "rowID": "3682",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:22",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/22",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            56757,
+            56911
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/22",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Dirilerle ölüler de bir değildir.”"
+    },
+    "Q22-02": {
+      "verse": "35:22",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        67,
+        146
+      ],
+      "sourceArabic": "إِنَّ اللَّهَ يُسْمِعُ مَنْ يَشَاءُ وَمَا أَنْتَ بِمُسْمِعٍ مَنْ فِي الْقُبُورِ",
+      "selections": [
+        {
+          "text": "Allah dilediğine işittirir. Sen kabirlerde olanlara işittiremezsin.",
+          "range": [
+            34,
+            101
+          ],
+          "parentSHA256": "c68fea57960cb8f4da110866f2287abf74c4e1a78b10665d44ff2188f8c107de",
+          "sha256": "14220cf2ad96b2d46cfc5f4234c818b9198153a839f512f3dfff75dc9a21cdb8",
+          "edition": "turkish_rwwad",
+          "reference": "35:22",
+          "rowID": "3682",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:22",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/22",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            56791,
+            57299
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/22",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Allah dilediğine işittirir. Sen kabirlerde olanlara işittiremezsin.”"
+    },
+    "Q22-03": {
+      "verse": "35:22",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        353,
+        516
+      ],
+      "sourceArabic": "أَمَّا مَنِ اسْتَغْنَىٰ ۝ فَأَنْتَ لَهُ تَصَدَّىٰ ۝ وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ ۝ وَأَمَّا مَنْ جَاءَكَ يَسْعَىٰ ۝ وَهُوَ يَخْشَىٰ ۝ فَأَنْتَ عَنْهُ تَلَهَّىٰ",
+      "selections": [
+        {
+          "text": "Kendini muhtaç hissetmeyene gelince;",
+          "range": [
+            0,
+            36
+          ],
+          "parentSHA256": "7c32ecc60c308a7dd980ff542e0746f9c51616a504b01582e59a552d94897b01",
+          "sha256": "7c32ecc60c308a7dd980ff542e0746f9c51616a504b01582e59a552d94897b01",
+          "edition": "turkish_rwwad",
+          "reference": "80:5",
+          "rowID": "5763",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/80:5",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/80/5",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/80/5",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Sen, ona yöneliyorsun.",
+          "range": [
+            0,
+            22
+          ],
+          "parentSHA256": "fb4466f2055b645ded8dbf6509b24878bdcedfe2ed831969d3a6a7c95284131c",
+          "sha256": "fb4466f2055b645ded8dbf6509b24878bdcedfe2ed831969d3a6a7c95284131c",
+          "edition": "turkish_rwwad",
+          "reference": "80:6",
+          "rowID": "5764",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/80:6",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/80/6",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/80/6",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "(İstemiyorsa) arınmamasından sen sorumlu değilsin!",
+          "range": [
+            0,
+            50
+          ],
+          "parentSHA256": "189970647c29750682380cdf6eab97a81acfd61dfcc692753fc20a1e490790c7",
+          "sha256": "189970647c29750682380cdf6eab97a81acfd61dfcc692753fc20a1e490790c7",
+          "edition": "turkish_rwwad",
+          "reference": "80:7",
+          "rowID": "5765",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/80:7",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/80/7",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            51461
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/80/7",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Fakat koşup sana gelen kimse;",
+          "range": [
+            0,
+            29
+          ],
+          "parentSHA256": "efec0825c6c151f2b7ce5767f8f3ffc20cf201eac761e784626ed45988ab927d",
+          "sha256": "efec0825c6c151f2b7ce5767f8f3ffc20cf201eac761e784626ed45988ab927d",
+          "edition": "turkish_rwwad",
+          "reference": "80:8",
+          "rowID": "5766",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/80:8",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/80/8",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/80/8",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "(Allah'tan) korkuğu halde;",
+          "range": [
+            0,
+            26
+          ],
+          "parentSHA256": "ba88de1ec5692028b608869afc2c75249b727b09288385c2aaee67eb131fa543",
+          "sha256": "ba88de1ec5692028b608869afc2c75249b727b09288385c2aaee67eb131fa543",
+          "edition": "turkish_rwwad",
+          "reference": "80:9",
+          "rowID": "5767",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/80:9",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/80/9",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/80/9",
+          "publisherFootnotes": {}
+        },
+        {
+          "text": "Sen onu bırakıp oyalanıyorsun.",
+          "range": [
+            0,
+            30
+          ],
+          "parentSHA256": "4a484ac70cf1cee52ccc256e9107d5904bafde94cd407ea83363d6ba4de54f0f",
+          "sha256": "4a484ac70cf1cee52ccc256e9107d5904bafde94cd407ea83363d6ba4de54f0f",
+          "edition": "turkish_rwwad",
+          "reference": "80:10",
+          "rowID": "5768",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/80:10",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/80/10",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/80/10",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Kendini muhtaç hissetmeyene gelince; Sen, ona yöneliyorsun. (İstemiyorsa) arınmamasından sen sorumlu değilsin! Fakat koşup sana gelen kimse; (Allah'tan) korkuğu halde; Sen onu bırakıp oyalanıyorsun.”"
+    },
+    "Q23-01": {
+      "verse": "35:23",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        91,
+        117
+      ],
+      "sourceArabic": "إِنْ أَنْتَ إِلَّا نَذِيرٌ",
+      "selections": [
+        {
+          "text": "Sen sadece bir uyarıcısın.",
+          "range": [
+            0,
+            26
+          ],
+          "parentSHA256": "6fb0bf00afff4d1a11d6496098551f548b1635b88868d9ec7a2a5a205153a9a5",
+          "sha256": "6fb0bf00afff4d1a11d6496098551f548b1635b88868d9ec7a2a5a205153a9a5",
+          "edition": "turkish_rwwad",
+          "reference": "35:23",
+          "rowID": "3683",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/35:23",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/35/23",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [
+            58979,
+            59008
+          ],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/35/23",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Sen sadece bir uyarıcısın.”"
+    },
+    "Q23-02": {
+      "verse": "35:23",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        228,
+        303
+      ],
+      "sourceArabic": "إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ",
+      "selections": [
+        {
+          "text": "Şüphesiz sen, sevdiklerine hidayet edemezsin. Fakat Allah, dilediğine hidayet eder.",
+          "range": [
+            0,
+            83
+          ],
+          "parentSHA256": "84f6510b225e535a5ab188394d2ecb6062c337a144213c8f0ba3127df7d44dee",
+          "sha256": "524adb52688afbfca7526cd8c8a88b019d87fe6503b38abc7906de3693d6cc8a",
+          "edition": "turkish_rwwad",
+          "reference": "28:56",
+          "rowID": "3308",
+          "parentArchiveSHA256": "bacef45dea37e88b0f99ef192f6419bc19f04cd243eead143cf7e0f7bcb624cf",
+          "parentPointer": "translations/28:56",
+          "quoteScopedPublisherNote": "",
+          "sourceURL": "https://quranenc.com/tr/browse/turkish_rwwad/28/56",
+          "priorReleasedGitMatches": [],
+          "previousPrivateNormalizedLFOffsets": [],
+          "kind": "published-quran",
+          "translator": "Rowwad Çeviri Merkezi",
+          "link": "https://quranenc.com/tr/browse/turkish_rwwad/28/56",
+          "publisherFootnotes": {}
+        }
+      ],
+      "display": "“Şüphesiz sen, sevdiklerine hidayet edemezsin. Fakat Allah, dilediğine hidayet eder.”"
+    }
+  },
+  "indirectHadith": [
+    {
+      "paragraph": 2,
+      "reference": "Bukhārī 79; Muslim 2282",
+      "scope": "One rainfall benefits different types of land differently: one absorbs water and grows vegetation, another retains water for others, and the last neither holds water nor grows plants. Use an indirect account, separate from the verse quotations.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:79",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "3f3e0249cc4bb3dc77984a5ab550c0234592f3948ebffc628f15bc2daea21415",
+          "archiveRecordNumber": 79,
+          "arabicNumber": 79,
+          "arabicSourceURL": "https://sunnah.com/bukhari:79"
+        },
+        {
+          "sourceURL": "https://sunnah.com/muslim:2282",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "c742e0a0a690ee15e0fb814bc43bce9ca640cdfda9c2f2af36bad4cdb6d464e4",
+          "archiveRecordNumber": 5953,
+          "arabicNumber": "2282",
+          "arabicSourceURL": "https://sunnah.com/muslim:2282"
+        }
+      ],
+      "previousTurkishIndirect": {
+        "text": "Güzel bir toprak suyu alır, bol ot ve bitki çıkarır. Başka bir toprak suyu tutar, insanlar içme, sulama ve ekmede yararlanır. Bir diğeri ne suyu tutar ne de ot bitirir.",
+        "sha256": "6514d582b3fff9bdbbcf897190313d23f17868f7aedc8d24afc0cde2c634a7d0",
+        "priorReleasedGitMatches": [],
+        "previousPrivateNormalizedLFOffsets": [
+          57606
+        ],
+        "status": "Prior private project paraphrase only, never present it as the verbatim sayings of the Prophet."
+      },
+      "parallelTurkishPublisher": {
+        "edition": "HadeethEnc Turkish v1.71.0",
+        "nativeSourceID": "4233",
+        "url": "https://hadeethenc.com/tr/browse/hadith/4233",
+        "translationParentSHA256": "76502bbb8a3eecc66a489707fcf2dcb6eb49e72f3a277ec07914476bbb8a6f22",
+        "arabicParentSHA256": "2ac18bf3d3c712fb83e9daadd04b0853d19b9651757582ea5878dbdd961c963c",
+        "sourceWorkbookSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a"
+      },
+      "verse": "35:22"
+    },
+    {
+      "paragraph": 3,
+      "reference": "Bukhārī 5705; Muslim 220",
+      "scope": "The accounts about the nations shown to the Prophet include a prophet with a small following and a prophet with none. Keep the distinction between faithfully warning and receiving a response.",
+      "witnesses": [
+        {
+          "sourceURL": "https://sunnah.com/bukhari:5705",
+          "archiveSHA256": "f6a896ea9db5dd3cb654612935f7dd9196559f34f38020c60ffcf79bf298d9ea",
+          "arabicTextSHA256": "2aeafff0accdc8073fb0943e5e5ab72f63156faf6eae58a166854c6dff9ac4ca",
+          "archiveRecordNumber": 5705,
+          "arabicNumber": 5705,
+          "arabicSourceURL": "https://sunnah.com/bukhari:5705"
+        },
+        {
+          "sourceURL": "https://sunnah.com/muslim:220",
+          "archiveSHA256": "8edb44c2d8b86aaf7da074318938483d39b58bd13b3416e98fb7374578075071",
+          "arabicTextSHA256": "5fc4c017b3615c18f443923d8a129d8019ada3fed4a9914e6cf5bdefc7fcd1e1",
+          "archiveRecordNumber": 527,
+          "arabicNumber": "220.01",
+          "arabicSourceURL": "https://sunnah.com/muslim:220"
+        }
+      ],
+      "previousTurkishIndirect": {
+        "text": "Ümmetler kendisine gösterildiğinde Peygamber ﷺ yanında küçük bir topluluk olan, hatta hiç kimse olmayan peygamberleri haber vermiştir",
+        "sha256": "c0ff9b7ad346528ca918317df2aa438c88d73295b085909832491426475fe751",
+        "priorReleasedGitMatches": [],
+        "previousPrivateNormalizedLFOffsets": [
+          59330
+        ],
+        "status": "Prior private project paraphrase only, never present it as the verbatim sayings of the Prophet."
+      },
+      "parallelTurkishPublisher": {
+        "edition": "HadeethEnc Turkish v1.71.0",
+        "nativeSourceID": "3396",
+        "url": "https://hadeethenc.com/tr/browse/hadith/3396",
+        "translationParentSHA256": "3941d410aac42cfd086855efc831b10dbc6a04fcd28724d5d6281a2eb6ab9902",
+        "arabicParentSHA256": "73aae539915a5ef5405dc1a03ef9b05f0aea0491daf49f2f9ca10936205c80e8",
+        "sourceWorkbookSHA256": "570b45e200dcc7d6f9345e13c429bd2ab03f743fb6254a77fd3de7c56aee595a"
+      },
+      "verse": "35:23"
+    }
+  ]
+}

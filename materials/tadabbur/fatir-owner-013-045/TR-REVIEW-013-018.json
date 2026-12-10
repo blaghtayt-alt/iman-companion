@@ -1,0 +1,41 @@
+{
+  "scope": "Turkish, Fāṭir 35:13–18",
+  "reviewer": "Independent AI reviewer (Astra, xhigh)",
+  "decision": "AGREE",
+  "readerSHA256": "8923152b1430658104526642eeb6bc7ee2f44c80c33ce51f8f8a9b97dcc5232f",
+  "bindingsSHA256": "ac43992375bae5164c640a3ebe9c853bfb1e0284a7221ae46c83c6dbe7c87e91",
+  "ownerSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "arabicComparison": {
+    "paragraphs": [
+      7,
+      4,
+      9,
+      4,
+      2,
+      5
+    ],
+    "count": 31,
+    "findings": [
+      "Ibrāhīm’s challenge and the narrative response are distinct. The earlier Turkish summaries retain indirect speech for Heraclius and the last brick. An earlier prophet addresses the sun.",
+      "Jesus answers Allah. The reported incident concerning ʿUmar and a monk retains its attribution; the account gives no verdict on an individual’s fate.",
+      "The hypothetical indefinite plural and the definite Quranic expression are distinguished. The Arabic divine names el-Hamîd and el-Ganî, the worshipper’s dependence, and Allah’s accepting worship despite needing none of it remain clear.",
+      "Zaynab’s question and the Prophet’s reply are distinguished from the subsequent report concerning plague and unfamiliar illnesses. The visitor’s unfounded suspicion regarding Ayyūb is identifiable.",
+      "The linguistic explanation of vizr and vâzire is anchored in Arabic. Following someone in sin does not mean that they bear one’s burden."
+    ]
+  },
+  "standaloneTurkish": "Reread the Turkish prose, speakers, quoted or paraphrased wording and source credits separately. The revised wording addresses the identified meaning, grammar and quotation-boundary issues.",
+  "sourceVerification": {
+    "ownerOccurrences": 52,
+    "publishedQuranSelections": 39,
+    "publishedTurkishHadithSelections": 10,
+    "priorProjectIndirectOccurrences": 2,
+    "newArabicBasedHadithMeanings": 3,
+    "hypotheticalWordings": 1,
+    "method": "Checked Turkish substrings, Unicode code-point bounds, source/archive row hashes and their corresponding Arabic and Turkish paragraphs. Matched previous indirect formulations to the earlier Turkish project text and verified the named Arabic witnesses.",
+    "QuranEnc": "Each of the 19 distinct official Turkish verse routes returned HTTP 200 and displayed the relevant frozen Turkish text. The visible Ali Özek credit identifies turkish_shahin 1.0.0 for 2:258 and 5:116; the other Quran excerpts come from Rowwad 1.0.4.",
+    "HadeethEnc": "Seven distinct Turkish articles returned HTTP 200 and displayed all ten selected expressions. The three independently phrased hadith meanings are identified separately.",
+    "indirectReports": "The 35:13 sun report, 35:14 account of ʿUmar, 35:15 Frequented House and 35:16 Ibn Mājah 4019 were checked in their respective contexts."
+  },
+  "remainingIssues": []
+}
