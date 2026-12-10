@@ -1,5 +1,7 @@
 # Tadabbur on Surah Sabaʾ, 34:1–3
 
-The [Arabic source](OWNER-ARABIC.md) preserves the 42 submitted commentary paragraphs in verse order. The [source record](SOURCE-INTAKE.json) identifies each supplied passage by hash.
+The [Arabic source](OWNER-ARABIC.md) contains 42 commentary paragraphs. The [source record](SOURCE-INTAKE.json) records the owner’s correction to five consecutive verses in 34:46–50.
 
-This is a separate source revision from the [earlier Arabic reader](../ar/extended/034.md). Translation and independent review are in progress. This branch provides source files for future integration.
+The [English translation](EN-FINAL-001-003.md) passed [independent review](EN-INDEPENDENT-REVIEW.md). See the [quotation bindings](EN-QUOTE-BINDINGS.json) and [source notes](EN-SOURCE-NOTES.md) for the verbatim published excerpts, verse-scoped footnotes, and hadith variants.
+
+This is a separate source revision from the [earlier Arabic reader](../ar/extended/034.md). This branch provides source files for future integration.
