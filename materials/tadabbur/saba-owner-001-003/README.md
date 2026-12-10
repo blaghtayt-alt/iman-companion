@@ -91,3 +91,9 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 
 - [34:2 final reader](PT-FINAL-002.md) · [quotation bindings](PT-QUOTE-BINDINGS-002.json) · [independent review](PT-REVIEW-002.json)
 - [34:3 final reader](PT-FINAL-003.md) · [quotation bindings](PT-QUOTE-BINDINGS-003.json) · [independent review](PT-REVIEW-003.json)
+
+## Bengali · Sabaʾ 34:1
+
+- [Final Bengali reader](BN-FINAL-001.md)
+- [Exact quotation bindings](BN-QUOTE-BINDINGS-001.json)
+- [Independent bilingual and standalone Bengali review](BN-REVIEW-001.json)
