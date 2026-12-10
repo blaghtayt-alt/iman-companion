@@ -1,7 +1,7 @@
 {
   "scope": "French commentary draft, all seven paragraphs for 35:13",
   "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
-  "draftSHA256": "3197a443a10fa01bd182c140371ddb481c691b79e4d0fc421f330d73bfd35fa7",
+  "draftSHA256": "32565d744ee0e8b4aefbeae29534726402f8dd57465c9b225858087febb11e01",
   "priorCommit": "32e2d85ee62d8f319d9f26dd59e29b69ce6601c1",
   "priorReaderPath": "materials/tadabbur/fr/extended/035.json",
   "priorReaderSHA256": "79e87c0ca10b44b4da5fa37038b553054e7b15c68e31d63bf2f45d61a66bd4c1",
@@ -62,71 +62,139 @@
       "text": "Voilà pour vous Allah, votre Seigneur, à Qui revient la royauté, cependant que ceux que vous invoquez en dehors de Lui ne possèdent même pas la fine membrane d’un noyau de datte."
     }
   },
-  "unresolved": {
+  "unresolved": {},
+  "independentReview": "pending",
+  "supplementalPublisherScopes": {
+    "Q13-01": {
+      "reference": "35:13",
+      "edition": "french_montada",
+      "sourceUrl": "https://quranenc.com/api/v1/translation/aya/french_montada/35/13",
+      "sourceRowSHA256": "a0cbbc0af24360c6e878c81a614040b16013226f2062cb093392bbb0b272558d",
+      "publisherParentSHA256": "06261ab72da0ffb93f343e8175fd1d0700c62803e1db2a53834f680e773791fd",
+      "rowId": "3673",
+      "selections": [
+        {
+          "characters": [
+            4,
+            66
+          ],
+          "textSHA256": "8c132fae77cbee9e988af9ec0ac783a97a239947c35cc55d1f6a80caf54568e7",
+          "text": "Il fait pénétrer la nuit dans le jour et le jour dans la nuit."
+        }
+      ]
+    },
     "Q13-02": {
-      "id": "Q13-02",
-      "paragraph": 1,
-      "range": [
-        391,
-        497
-      ],
-      "arabic": "فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ فَبُهِتَ الَّذِي كَفَرَ",
-      "adjacentSourceCitation": "[البقرة: ٢٥٨]",
-      "arabicMatches": [],
-      "arabicMatchCount": 0
+      "reference": "2:258",
+      "edition": "french_montada",
+      "sourceUrl": "https://quranenc.com/api/v1/translation/aya/french_montada/2/258",
+      "sourceRowSHA256": "1d42c44dd7f46b446eea3ac339dbb37e0e78347d8d0731417f0956e381f7b0a0",
+      "publisherParentSHA256": "f7afb871984bc839bed319d667e63e9db1edc97688723c33bf86b67a31f8a9d2",
+      "rowId": "265",
+      "selections": [
+        {
+          "characters": [
+            299,
+            372
+          ],
+          "textSHA256": "382b325e63327c5b786ee026fde0b196a90b015d9a4db84971bf7f41d4e42210",
+          "text": "Allah fait venir le soleil par l’Est, fais-le donc se lever par l’Ouest !"
+        },
+        {
+          "characters": [
+            375,
+            406
+          ],
+          "textSHA256": "48fb41af4fd5315e4dca1c65c98af6668ac9194c03ded3b5c75a0e1dfd5fedbe",
+          "text": "Le mécréant en resta stupéfait."
+        }
+      ]
     },
     "Q13-03": {
-      "id": "Q13-03",
-      "paragraph": 2,
-      "range": [
-        147,
-        196
-      ],
-      "arabic": "وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ",
-      "adjacentSourceCitation": "[آل عمران: ١٤٠]",
-      "arabicMatches": [
+      "reference": "3:140",
+      "edition": "french_montada",
+      "sourceUrl": "https://quranenc.com/api/v1/translation/aya/french_montada/3/140",
+      "sourceRowSHA256": "85d3f49e5a8c33f55a712398dd2d2fb7fee111beb633992e76123dd1dd74f43a",
+      "publisherParentSHA256": "1f9f380dcd156b61ac9867e4946a215d62f571eda08195da79317646c2704fec",
+      "rowId": "433",
+      "selections": [
         {
-          "reference": "3:140",
-          "wordRange": [
-            8,
-            13
+          "characters": [
+            186,
+            282
           ],
-          "full": false
+          "textSHA256": "9a1f2df848f804bcff4d9db6809af774f4145c3a7c296f435b3cf666ef46b8ca",
+          "text": "C’est ainsi que Nous faisons alterner les jours heureux et les jours malheureux entre les hommes"
         }
-      ],
-      "arabicMatchCount": 1,
-      "selectedArabicMatch": {
-        "reference": "3:140",
-        "wordRange": [
-          8,
-          13
-        ],
-        "full": false
-      },
-      "selectionBasis": "unique lexical match"
+      ]
     },
-    "S13-01": {
-      "id": "S13-01",
-      "paragraph": 2,
-      "range": [
-        333,
-        371
-      ],
-      "arabic": "فكذلك الرسل تُبتلى ثم تكون لهم العاقبة",
-      "adjacentSourceCitation": "[البخاري: ٢٨٠٤]",
-      "kind": "narration citation lead"
+    "Q13-04": {
+      "reference": "35:13",
+      "edition": "french_montada",
+      "sourceUrl": "https://quranenc.com/api/v1/translation/aya/french_montada/35/13",
+      "sourceRowSHA256": "a0cbbc0af24360c6e878c81a614040b16013226f2062cb093392bbb0b272558d",
+      "publisherParentSHA256": "06261ab72da0ffb93f343e8175fd1d0700c62803e1db2a53834f680e773791fd",
+      "rowId": "3673",
+      "selections": [
+        {
+          "characters": [
+            67,
+            158
+          ],
+          "textSHA256": "79b6a854bebe91a1881fbe53ac8d7d6a7e12e99eec9985823b87d712f88df8dd",
+          "text": "Il a soumis le soleil et la lune qui courent, chacun de son côté, vers un terme déjà nommé."
+        }
+      ]
     },
-    "S13-02": {
-      "id": "S13-02",
-      "paragraph": 4,
-      "range": [
-        185,
-        215
-      ],
-      "arabic": "فأنا اللبنة، وأنا خاتم النبيين",
-      "adjacentSourceCitation": "[البخاري: ٣٥٣٥، مسلم: ٢٢٨٦]",
-      "kind": "narration citation lead"
+    "Q13-05": {
+      "reference": "18:17",
+      "edition": "french_rashid",
+      "sourceUrl": "https://quranenc.com/api/v1/translation/aya/french_rashid/18/17",
+      "sourceRowSHA256": "12322003887dae437095e61e7c796bb968753ba24f2d86ab7b900110c502426a",
+      "publisherParentSHA256": "bcc92e9ac6ceb6664a78991cfe00bb83c79eb164a9d4e1de14b44eadb1b726d0",
+      "rowId": "2157",
+      "selections": [
+        {
+          "characters": [
+            0,
+            110
+          ],
+          "textSHA256": "ad5470c0cad5ba2a5f5248d7a62ced392e47823af6b1d03e37faed0397aef689",
+          "text": "On voyait le soleil, à son lever, s’écarter à droite de la caverne et, à son coucher, s’écarter vers la gauche"
+        }
+      ]
+    },
+    "Q13-06": {
+      "reference": "35:13",
+      "edition": "french_montada",
+      "sourceUrl": "https://quranenc.com/api/v1/translation/aya/french_montada/35/13",
+      "sourceRowSHA256": "a0cbbc0af24360c6e878c81a614040b16013226f2062cb093392bbb0b272558d",
+      "publisherParentSHA256": "06261ab72da0ffb93f343e8175fd1d0700c62803e1db2a53834f680e773791fd",
+      "rowId": "3673",
+      "selections": [
+        {
+          "characters": [
+            159,
+            337
+          ],
+          "textSHA256": "06fb4c8920a6953262710a62b3fb5323e6b2b9b1b9a5428f56d622f574869b55",
+          "text": "Voilà pour vous Allah, votre Seigneur, à Qui revient la royauté, cependant que ceux que vous invoquez en dehors de Lui ne possèdent même pas la fine membrane d’un noyau de datte."
+        }
+      ]
     }
   },
-  "independentReview": "pending"
+  "reviewRequestedNarrationWordings": {
+    "S13-01": {
+      "kind": "traduction du sens, à partir du passage arabe et du compte rendu du lecteur français précédent",
+      "speaker": "Héraclius",
+      "reference": "al-Bukhârî 2804",
+      "text": "Les messagers sont ainsi mis à l’épreuve, mais ils finissent par l’emporter."
+    },
+    "S13-02": {
+      "kind": "traduction du sens, à partir du passage arabe et du compte rendu du lecteur français précédent",
+      "speaker": "le Prophète ﷺ",
+      "reference": "al-Bukhârî 3535, récit parallèle dans Muslim 2286",
+      "text": "Je suis donc cette brique et je suis le sceau des prophètes."
+    }
+  },
+  "reviewStatus": "exact resulting bytes pending independent recheck"
 }

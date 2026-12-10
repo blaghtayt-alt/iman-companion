@@ -13,6 +13,6 @@ The [Arabic source](OWNER-ARABIC.md) preserves the supplied wording and paragrap
 
 The English commentary draft covers all 220 source paragraphs. The bindings record 237 exact published Qur’an excerpt occurrences, previously used English narration wording, and 16 narration excerpts retained in Arabic pending exact wording. Three Qur’an spans discussed as Arabic grammar use the Arabic terms alongside the bound English parent. Independent review is pending.
 
-The [Arabic quotation index](QUOTE-INDEX.json) locates each occurrence in the submitted Arabic. The [translation references](TRANSLATION-REFERENCES.json) link all 19 target languages to prior edition bindings and identify the verse references for later translation. The [French draft for verse 13](FR-DRAFT-013.md) has begun, with [five reused excerpts and four passages to check](FR-QUOTE-BINDINGS-013.json). French verses 14–45 and the other 17 target languages remain pending.
+The [Arabic quotation index](QUOTE-INDEX.json) locates each occurrence in the submitted Arabic. The [translation references](TRANSLATION-REFERENCES.json) link all 19 target languages to prior edition bindings and identify the verse references for later translation. [French verse 13](FR-FINAL-013.md) passed two independent reviews on the exact revised text. See the [first review](FR-REVIEW-013.json), [second review](FR-SECOND-REVIEW-013.json) and [quotation bindings](FR-QUOTE-BINDINGS-013.json). French verses 14–45 and the other 17 target languages remain pending.
 
 This material is staged on GitHub for later app integration.

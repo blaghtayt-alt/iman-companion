@@ -1,0 +1,98 @@
+{
+  "locale": "fr",
+  "surah": 35,
+  "firstAyah": 13,
+  "lastAyah": 13,
+  "reviewer": "Independent Codex gpt-6.2-astra AI reviewer. No human or scholarly sign-off claimed.",
+  "languageDecision": "AGREE",
+  "reading1": "All seven paragraphs compared to the actual Arabic, including modality, sun/day imagery, speakers, the brick analogy, and supplication.",
+  "reading2": "Read entire finished French title, credit line, and seven paragraphs without adjacent Arabic. Agents, transitions, negation and distinctions between quotes and commentary are clear.",
+  "targetSHA256": "32565d744ee0e8b4aefbeae29534726402f8dd57465c9b225858087febb11e01",
+  "targetFileAtReview": "review-candidates\\FR-DRAFT-013.md",
+  "bindingFileSHA256": "cdd2580b42e89a437b329d2f8e22fc79fd961608c26f6495d68a4a050b012795",
+  "ownerArabicSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "sourceDocxSHA256": "0b7dabdb8884bf49da1242ae22ab1e54fd5e822bcd2d4755436c04fca1d0a311",
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "sourceSHA256": "4bc2479132516016871403f163a3f3aba438d5ad9687f2c3aec63c2bb4cd6a43",
+      "targetSHA256": "8f5af48dcd48fc7888fbb3fa7c74fc0231fcc1163710e51605926c001327f671",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    },
+    {
+      "paragraph": 2,
+      "sourceSHA256": "4bee5b5059a273b31066bacaca5de4bc655b0207c2223e168dabf96739fe1bb0",
+      "targetSHA256": "7a82fab330ede7796925d8e8f322a7c73afde196393e3ee7af5eb5e8abaa4fc1",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    },
+    {
+      "paragraph": 3,
+      "sourceSHA256": "2852608370f6db2dae6e716f409ae50659dbf02969b54589906d89e7f10aeaee",
+      "targetSHA256": "58c6fe7cffe52c78b17031155b123485581fe837ce242231d920815987cc0300",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    },
+    {
+      "paragraph": 4,
+      "sourceSHA256": "76ae263ce9bbe7d3c94e434a5916ed0c483e01e0059b2166279b7882d45fb1ca",
+      "targetSHA256": "c5c1199c70874af8706fe87116dc74bc71b9e17d3f0e5ce1be84d3b7d4ab1f95",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    },
+    {
+      "paragraph": 5,
+      "sourceSHA256": "67c3d3cd41671c7edc15f1e2473a0541ee93f4fe6deb0e3b03221315086dadf6",
+      "targetSHA256": "d416d48bbe35bee1833470519e4fada077d6dcdf6d33b9d8b39fb0e5a86ede4a",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    },
+    {
+      "paragraph": 6,
+      "sourceSHA256": "593eea3afa81684e0791f85bb21d1fe4a0e7283bacfba7aeaf4433b00f887db2",
+      "targetSHA256": "59046b27275335ac13a30072ee233f76cd4a538da07031510a856db9d37d1920",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    },
+    {
+      "paragraph": 7,
+      "sourceSHA256": "eec9d0ebb10120bbe34e358615fb06cedaacbf7c336876f6d792ea829641789b",
+      "targetSHA256": "2db4fac8d3dcb00ea1b606e9f1eba63305f1249ad47ab15b1a483544c6cc1088",
+      "bilingual": "AGREE",
+      "targetOnly": "AGREE"
+    }
+  ],
+  "quoteDecisions": {
+    "Q13-01/02/03/04/06": {
+      "decision": "AGREE",
+      "edition": "Noor International, french_montada",
+      "verification": "Independently fetched publisher API at each distinct citation, verified hash of exact response, and compared each substring by recorded offsets with its occurrence in the final Markdown. Words spoken by Abraham and narrator 2:258 clearly separated."
+    },
+    "Q13-05": {
+      "decision": "AGREE",
+      "edition": "Rachid Maach, french_rashid",
+      "verification": "Independent publisher response and exact selection verified. Ends at owner’s specified clause, before remainder of verse."
+    },
+    "S13-01": {
+      "decision": "AGREE",
+      "type": "Project rendering explicitly signalled as conveying the meaning.",
+      "speaker": "Héraclius",
+      "source": "https://sunnah.com/bukhari:2804"
+    },
+    "S13-02": {
+      "decision": "AGREE",
+      "type": "Project rendering explicitly signalled as conveying the meaning. Brick and seal images retained, signer is the Prophet ﷺ.",
+      "source": "Bukhari 3535, parallel Muslim 2286; compared with supplied Arabic."
+    },
+    "S13-03": {
+      "decision": "AGREE",
+      "type": "Previously used French reader quotation. Words of the earlier prophet to the sun, not Allah speaking. Scope ends before his prayer.",
+      "source": "https://sunnah.com/bukhari:3124",
+      "identity": "Exact prior project wording is identified; it is not represented here as independently certified wording of a named French hadith publisher."
+    }
+  },
+  "firstRoundFile": "REVIEW-CLOSE.json",
+  "unresolvedTranslationIssues": [],
+  "overall": "APPROVE exact target text for French Fāṭir 35:13 only."
+}
