@@ -19,3 +19,7 @@ This is a separate source revision from the [earlier Arabic reader](../ar/extend
 ## Ayah 4 in all supported languages
 
 The [additional 16 independently reviewed translations](ayah-004-locales/README.md) complete the 19 target languages for this ayah. Arabic, English, French, and German remain linked above.
+
+## Español · 34:3
+
+[Lectura](ES-FINAL-003.md) · [Citas](ES-QUOTE-BINDINGS-003.json) · [Revisión independiente](ES-INDEPENDENT-REVIEW-003.json)
