@@ -1,0 +1,31 @@
+# Sebe suresinin 3. ayeti üzerine düşünmek
+
+## 34:3
+
+Önceki iki ayette Allah’ın hükümranlığının büyüklüğü, ilminin genişliği, hikmet ve merhametinin kusursuzluğu anlatıldı. Şimdi inkârcıların itirazının, Allah’ın surenin başında ahiret hakkında söylediği şu söze yöneldiğini görüyoruz: “Ahirette de hamd O’na mahsustur” (Sebe 34:1). Allah şöyle buyurur: “İnkarcılar: Kıyamet bize gelmeyecek, dediler”. Burada Allah’ın göklerin ve yerin sahibi olmasına yahut her şeyi bilen, hikmet sahibi ve her şeyden haberdar olmasına karşı çıkmadılar. Yaptıklarından hesaba çekilecekleri bir günün geleceğini inkâr ettiler. İnsan, dilediği gibi davranıp yaptıklarından hesap vermemek istediği için de dirilişi inkâr edebilir. Allah şöyle buyurur: “Fakat insanoğlu önündeki zaman içinde de günah işlemeye (bugünden) istekli durur” (Kıyâmet 75:5).
+
+Sebe suresinde *kul* (قُلْ, “de ki”) emri birçok kez tekrarlanır. Surenin sonlarına doğru beş ayet peş peşe bu emirle başlar (34:46–50). Bu, büyüklük taslayanların mallarını ve güçlerini kullanarak şüphe yaymaları ve insanları haktan uzaklaştırmaları hakkında söylenenlerle uyumludur. Bu tutum, Kur’an’da sözü edilen şu davranışın bir örneğidir: “Hayır! Gece gündüz (işiniz) tuzak kurmaktı” (Sebe 34:33). Onlar bâtılı yaymak için nasıl çaba gösteriyorlarsa, ilim sahipleri de hakkı açıklamalı ve ortaya attıkları şüphelere vahyin ışığında cevap vermelidir.
+
+Bu suredeki ilk “de ki” emri, kıyametin geleceğini inkâr edenlere cevap olarak gelir: “De ki: Hayır! […] Rabbim hakkı için o, mutlaka size gelecektir”. Burada “Rabbim hakkı için” denilerek Rab üzerine yemin edilmesine dikkat et. Peygamberin bu yemini üzerinde düşünelim: Nimetleriyle beni yetiştiren ve bana yol göstermek için vahiy indiren Rabbimin hikmet sahibi olduğunu biliyorum. Öyleyse bu dünyada gördüklerimiz işin sonu olamaz. Zalim zulmetmeye devam ederken mazlum onun zulmünden acı çeksin, sonra ikisi de ölsün ve hesap ya da karşılık olmadan her şey bitsin. Bu nasıl olabilir?
+
+Ashâb-ı Uhdûd kıssasında müminlerin başına gelenleri düşündüğümüzde, ateşe atılmalarının hikâyelerinin sonu olamayacağını anlarız. İmanlarında sebat uğruna katlandıkları eziyetin Allah katında karşılığı vardır. Allah aynı kıssanın anlatıldığı surede şöyle buyurur: “İman edip sâlih ameller işleyenlere ise, zemininden ırmaklar akan cennetler vardır. İşte büyük kurtuluş budur” (Bürûc 85:11). Kıyametin geleceğine kesin olarak inanmak, müminin Rabbini, O’nun hikmetini ve adaletini tanımasıyla bağlantılıdır.
+
+İnkârcılara verilen cevap hem yeminle hem de لَتَأْتِيَنَّكُمْ (“o, mutlaka size gelecektir”) ifadesinin Arapça aslındaki tekit lâmı ve tekit nûnu ile pekiştirilmiştir. İnkâr güçlendikçe cevabın daha güçlü bir vurguyla verilmesi yerinde olur. Allah yalnızca kıyametin mutlaka geleceğini söylemekle kalmamış, “o, mutlaka size gelecektir” buyurmuştur. Böylece “Kıyamet bize gelmeyecek” diyerek kıyameti inkâr edenlerin kullandığı fiille onlara doğrudan karşılık vermiştir. Kıyamet bütün yaratılmışlara gelecektir. Buradaki hitap ise özellikle onu inkâr edenleredir ve onların hesaptan kaçamayacaklarını vurgular. Şüphelere cevap verirken de ortaya atılan itirazın içeriğine uygun ve bütün yönlerini ele alan bir cevap vermek gerekir.
+
+Allah ardından kendisini şöyle tanıtır: “Gaybı bilen” […] “Göklerde ve yerde zerre miktarı bir şey bile O’ndan gizli kalmaz. Bundan daha küçük ve daha büyüğü de şüphesiz, apaçık kitaptadır (yazılıdır)”. İnkârcılar Allah’ın kıyamet hakkında bildirdiğini reddediyor ve bakışlarını dünya hayatında gördükleriyle sınırlıyorlardı. Allah, gaybı bildiğini ifade ederek onların duyularıyla kavrayamadığı, ancak Allah’ın bilip kendilerine bildirdiği gerçekler bulunduğunu açıklar. Bunlardan biri kıyametin geleceğidir. Sonra ilminin genişliğini “O’ndan gizli kalmaz” sözüyle bildirir. Yani hiçbir şey O’ndan gizli değildir.
+
+Müfessirler, Allah’ın ilminin burada ayrıntılı biçimde anlatılmasının dirilişi inkâr edenlere nasıl cevap verdiği konusunda iki açıklama yapmışlardır. Bu açıklamalar, inkârın arkasında bulunabilecek iki farklı nedene dayanır.
+
+Bedeninin parçaları toprağa dağıldıktan sonra Allah tarafından yeniden diriltilmeyi akla uzak bulan kimseye ayet şunu açıklar: O parçalar ne kadar küçük ve dağınık olursa olsun, hiçbiri Allah’ın ilminden gizli değildir. Allah onları bir araya getirip o insanı yeniden yaratmaya kadirdir. Hesaptan kurtulmak için dirilişi inkâr eden kişiye ise ayet, Allah’ın o kişinin bütün amellerini sayıp kaydettiğini hatırlatır. İnsanın yaptıklarından, ne kadar küçük olursa olsun veya insanlardan ne kadar gizli kalırsa kalsın, hiçbir şey Allah’a gizli değildir.
+
+Lokmân’ın oğluna söylediği şu söz açıklanırken de bu iki anlam zikredilmiştir: “Yavrucuğum! Yaptığın iş (iyilik veya kötülük), bir hardal tanesi ağırlığında bile olsa ve bu, bir kayanın içinde veya göklerde yahut yerin derinliklerinde bulunsa, yine de Allah onu (senin karşına) getirir. Doğrusu Allah, en ince işleri görüp bilmektedir ve her şeyden haberdardır” (Lokmân 31:16). Bir açıklamaya göre söz konusu olan, insanın iyi ya da kötü bir amelidir. Bu amel başkalarının bilemeyeceği kadar gizli ve küçük olsa bile Allah, kulunu ondan hesaba çekmek için kıyamet günü onu ortaya çıkarır. Diğer açıklamaya göre ise ayet, bir şey ne kadar küçük olursa olsun ve bulunduğu yer ne kadar gizli kalırsa kalsın, Allah’ın onu ortaya çıkarmaya gücünün yettiğini bildirir.
+
+Her iki anlam da kıyameti inkâr edenlere verilen cevaba uygundur. Yeniden diriltilmeyi akla uzak bulan kimseyi Allah’ın yeniden yaratmaya gücü yeter. Hesaptan kurtulmak isteyen kimsenin ise hiçbir ameli Allah’ın ilminden gizli kalmaz.
+
+## Alıntıların kaynakları
+
+- Kıyâmet 75:5, Diyanet İşleri Başkanlığının Kur’an Yolu mealinden, öteki âyetler ise Ali Özek ve arkadaşlarının mealinden alınmıştır.
+- 34:3’te “Gaybı bilen” ifadesi Türkçe mealde yeminin içinde geçer. […] işareti, ayrı ayrı aktarılan bölümler arasında atlanan sözleri gösterir.
+- Lokmân 31:16’daki parantez içi açıklamalar meale aittir. Açıklama metninde âyetin iki yorumu ele alınmıştır.
+- [Ali Özek ve arkadaşlarının meali](https://quranenc.com/en/browse/turkish_shahin/34).
+- [Diyanet İşleri Başkanlığı, Kur’an Yolu meali ve tefsiri](https://kuran.diyanet.gov.tr/tefsir/K%C4%B1y%C3%A2met-suresi/5556/5-6-ayet-tefsiri).

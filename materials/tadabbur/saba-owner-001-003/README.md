@@ -47,3 +47,11 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## 日本語 · 34:1
 
 [第1節](JA-FINAL-001.md) · [出典](JA-QUOTE-BINDINGS-001.json) · [独立確認](JA-REVIEW-001.json)
+
+## Türkçe · 34:2–3
+
+[2. ayet](TR-FINAL-002.md) · [3. ayet](TR-FINAL-003.md) · [2. ayetin alıntı kaynakları](TR-QUOTE-BINDINGS-002.json) · [3. ayetin alıntı kaynakları](TR-QUOTE-BINDINGS-003.json) · [2. ayetin bağımsız incelemesi](TR-REVIEW-002.json) · [3. ayetin bağımsız incelemesi](TR-REVIEW-003.json)
+
+## Bahasa Indonesia · 34:2–3
+
+[Ayat 2](ID-FINAL-002.md) · [Ayat 3](ID-FINAL-003.md) · [Sumber kutipan ayat 2](ID-QUOTE-BINDINGS-002.json) · [Sumber kutipan ayat 3](ID-QUOTE-BINDINGS-003.json) · [Tinjauan ayat 2](ID-REVIEW-002.json) · [Tinjauan ayat 3](ID-REVIEW-003.json)
