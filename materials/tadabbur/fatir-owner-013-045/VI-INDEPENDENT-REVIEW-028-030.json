@@ -1,0 +1,24 @@
+{
+  "decision": "AGREE",
+  "locale": "vi",
+  "scope": "Vietnamese Fāṭir 35:28–30",
+  "reviewer": {
+    "role": "Independent Arabic–Vietnamese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "ef0c7e8359c6673b9d58ea5fbe7bdbb3563051c36809db069cd1084ebd8109ab",
+  "bindingsSHA256": "717401467740d78a13f7dd10a7456e5dfa441a989ab87a2e21fce1201dade3de",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:28": 9,
+    "35:29": 11,
+    "35:30": 7
+  },
+  "boundOccurrences": 39,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified both places for pausing and their grammar, the Qur’an’s first-person speech, the two consecutive utterances of the man in Muslim 189 and the textually bound vessel clause."
+  }
+}

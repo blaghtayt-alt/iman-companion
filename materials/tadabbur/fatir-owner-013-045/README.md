@@ -430,3 +430,31 @@ The unchanged Simplified Chinese Fāṭir 35:30 reader now cites [Muslim 189b](h
 ## Urdu · Fāṭir 35:24–27
 
 - [Final reader](UR-FINAL-024-027.md) · [Quotation bindings](UR-QUOTE-BINDINGS-024-027.json) · [Independent review](UR-INDEPENDENT-REVIEW-024-027.json)
+
+## Bengali · Fāṭir 35:38–40
+
+- [Final reader](BN-FINAL-038-040.md) · [Quotation bindings](BN-QUOTE-BINDINGS-038-040.json) · [Independent review](BN-INDEPENDENT-REVIEW-038-040.json)
+
+## Bengali · Fāṭir 35:41–42
+
+- [Final reader](BN-FINAL-041-042.md) · [Quotation bindings](BN-QUOTE-BINDINGS-041-042.json) · [Independent review](BN-INDEPENDENT-REVIEW-041-042.json)
+
+## Vietnamese · Fāṭir 35:28–30
+
+- [Final reader](VI-FINAL-028-030.md) · [Quotation bindings](VI-QUOTE-BINDINGS-028-030.json) · [Independent review](VI-INDEPENDENT-REVIEW-028-030.json)
+
+## Urdu · Fāṭir 35:28–30
+
+- [Final reader](UR-FINAL-028-030.md) · [Quotation bindings](UR-QUOTE-BINDINGS-028-030.json) · [Independent review](UR-INDEPENDENT-REVIEW-028-030.json)
+
+## Hindi · Fāṭir 35:36–37
+
+- [Final reader](HI-FINAL-036-037.md) · [Quotation bindings](HI-QUOTE-BINDINGS-036-037.json) · [Independent review](HI-INDEPENDENT-REVIEW-036-037.json)
+
+## Urdu · Fāṭir 35:31–32
+
+- [Final reader](UR-FINAL-031-032.md) · [Quotation bindings](UR-QUOTE-BINDINGS-031-032.json) · [Independent review](UR-INDEPENDENT-REVIEW-031-032.json)
+
+## Vietnamese · Fāṭir 35:31–32
+
+- [Final reader](VI-FINAL-031-032.md) · [Quotation bindings](VI-QUOTE-BINDINGS-031-032.json) · [Independent review](VI-INDEPENDENT-REVIEW-031-032.json)

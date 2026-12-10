@@ -1,0 +1,23 @@
+{
+  "decision": "AGREE",
+  "locale": "bn",
+  "scope": "Bengali Fāṭir 35:41–42",
+  "reviewer": {
+    "role": "Independent Arabic–Bengali and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "11d54536371c3f12e08a9f12cbe30fbaa2b4fa1ee270ecd9c73f003ff0fad4d1",
+  "bindingsSHA256": "e1faf40afef34512e57192925c90b710d4b2fa9c876358ed2d7cddbf6f438253",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:41": 7,
+    "35:42": 8
+  },
+  "boundOccurrences": 20,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified both senses of zawāl, Arabic oath emphasis, distinctions between Zayd and Salman, Allah as speaker in the hadith qudsi, and the Abu Ayyub attribution."
+  }
+}
