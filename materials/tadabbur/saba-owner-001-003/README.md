@@ -125,3 +125,8 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 - [Final Filipino reader](FIL-FINAL-001.md)
 - [Exact quotation bindings](FIL-QUOTE-BINDINGS-001.json)
 - [Independent bilingual and standalone Filipino review](FIL-REVIEW-001.json)
+
+## Malay · Sabaʾ 34:2–3
+
+- [34:2 final reader](MS-FINAL-002.md) · [quotation bindings](MS-QUOTE-BINDINGS-002.json) · [independent review](MS-REVIEW-002.json)
+- [34:3 final reader](MS-FINAL-003.md) · [quotation bindings](MS-QUOTE-BINDINGS-003.json) · [independent review](MS-REVIEW-003.json)
