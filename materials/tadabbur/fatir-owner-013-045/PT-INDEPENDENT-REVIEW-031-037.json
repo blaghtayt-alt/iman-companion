@@ -1,0 +1,28 @@
+{
+  "decision": "AGREE",
+  "locale": "pt-BR",
+  "scope": "Brazilian Portuguese Fāṭir 35:31–37",
+  "reviewer": {
+    "role": "Independent Arabic–Brazilian Portuguese and standalone target-language AI reviewer"
+  },
+  "readerSHA256": "c2e13da9e20563782f62470c8919d5fd221a9a3673343b4c0f7ee8321f00a7e7",
+  "bindingsSHA256": "4357d720449a67172ef49887b63914838c8000c73b796c57449d8db02625cf1f",
+  "arabicParagraphsSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "paragraphsReviewed": {
+    "35:31": 3,
+    "35:32": 10,
+    "35:33": 10,
+    "35:34": 11,
+    "35:35": 8,
+    "35:36": 4,
+    "35:37": 10
+  },
+  "boundOccurrences": 73,
+  "checks": {
+    "bilingual": "Compared the entire translation with the corresponding Arabic paragraphs and reviewed qualifications, reasoning, examples and attribution.",
+    "standalone": "Read the target-language text on its own. Rechecked corrections in the exact final bytes.",
+    "bindings": "Verified source passage offsets, intended target paragraph placement, and available single-fragment hashes for each binding.",
+    "specific": "Verified 56 Arabic paragraphs and the standalone Brazilian text. Preserved two distinct Nasr spans in 35:34, four Arabic-derived meanings, prior exact report credit, and separate indirect reports."
+  }
+}
