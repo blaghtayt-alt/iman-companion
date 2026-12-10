@@ -1,0 +1,1586 @@
+{
+  "scope": "fr 34:1–4, independent Arabic–French source selection",
+  "ownerSHA256": {
+    "OWNER-ARABIC.md": "4038278f9e548d1964148e82b5d65f3aa5d7a2d046704bea74af3095503544a9",
+    "OWNER-ARABIC-004.md": "2aec2196141f77305b2d88852542acecd2280ca4f56b3579575d318bfb674cd8"
+  },
+  "prior": {
+    "commit": "32e2d85ee62d8f319d9f26dd59e29b69ce6601c1",
+    "oldReaderPath": "materials/tadabbur/fr/extended/034.md",
+    "readerSHA256": "c6cb6a35677f65a8bd08d36936e69178dc542b1f21acfd1595d4ccdaefd23b0e",
+    "editionsPath": "materials/tadabbur/fr/extended/034.sources.json",
+    "editionsSHA256": "9e5d53fcfe380ee366cb50c1fe9b25cea0e96760231ed58c0584b5fdfd220ee1"
+  },
+  "editions": {
+    "french_rashid": {
+      "id": "french_rashid",
+      "header": "Translation Info:\r\n#---------------------------\r\n# Translation of the meanings of the Noble Qur'an\r\n# Language: French\r\n# Translation ID: french_rashid\r\n# Source: https://quranenc.com\r\n# URL: https://quranenc.com/en/browse/french_rashid\r\n# Last update: 2026-06-21 14:59:03 (v1.0.3-csv.1)\r\n# Check for updates: https://quranenc.com/check/french_rashid/v1.0.3-csv.1\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+      "sha256": "1ac7ffc1711fa1fa4fc77bb690bd4d682bfd119b0f5d30724125e62196e0aff7",
+      "version": "v1.0.3-csv.1",
+      "translator": "Rachid Maach",
+      "publisher": "QuranEnc",
+      "url": "https://quranenc.com/downloads/csv/french_rashid_v1.0.3-csv.1.csv"
+    },
+    "french_montada": {
+      "id": "french_montada",
+      "header": "Translation Info:\r\n#---------------------------\r\n# Translation of the meanings of the Noble Qur'an\r\n# Language: French\r\n# Translation ID: french_montada\r\n# Source: https://quranenc.com\r\n# URL: https://quranenc.com/en/browse/french_montada\r\n# Last update: 2025-06-24 09:16:06 (v1.0.0-csv.1)\r\n# Check for updates: https://quranenc.com/check/french_montada/v1.0.0-csv.1\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+      "sha256": "451f567921cc3b6e99b516fd6e7e7b1c4538587b2854224dc6084cd05ceaf8f6",
+      "version": "v1.0.0-csv.1",
+      "translator": "Noor International – Dr Nabil Rudwan (Forum islamique)",
+      "publisher": "QuranEnc",
+      "url": "https://quranenc.com/downloads/csv/french_montada_v1.0.0-csv.1.csv"
+    },
+    "french_hameedullah": {
+      "id": "french_hameedullah",
+      "header": "Translation Info:\r\n#---------------------------\r\n# Translation of the meanings of the Noble Qur'an\r\n# Language: French\r\n# Translation ID: french_hameedullah\r\n# Source: https://quranenc.com\r\n# URL: https://quranenc.com/en/browse/french_hameedullah\r\n# Last update: 2025-07-02 13:32:31 (v1.0.2-csv.1)\r\n# Check for updates: https://quranenc.com/check/french_hameedullah/v1.0.2-csv.1\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------",
+      "sha256": "cb1ada3e449fa1225d74e1c2d392680f45ac6720cd6a5c648d1c12a475fdc067",
+      "version": "v1.0.2-csv.1",
+      "translator": "Muhammad Hamidullah",
+      "publisher": "QuranEnc",
+      "url": "https://quranenc.com/downloads/csv/french_hameedullah_v1.0.2-csv.1.csv"
+    },
+    "fr-hisn-209": {
+      "title": "La citadelle du musulman",
+      "author": "Said Ibn Ali Ibn Wahf Al-Qahtany",
+      "publisherHost": "IslamHouse",
+      "section": "100, no 209, p. 107 (printed page and PDF page 107)",
+      "sha256": "0d78f4dbdbd69fcb0ae2a987686b68ca37636f4546c999e978fb9b4f13fb08e8",
+      "url": "https://d1.islamhouse.com/data/fr/ih_books/single/fr_Fortress_of_the_Muslim.pdf#page=107",
+      "basis": "Visually read both Arabic and French pairs on the printed page. This is the published French of the two formulas, not the narrator framing of Ibn Mājah; the older reader used indirect paraphrase."
+    },
+    "fra-muslim": {
+      "title": "Ṣaḥīḥ Muslim, Arabic reference 131b / 131.02, French published witness",
+      "edition": "fra-muslim",
+      "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+      "sourceRecordId": 339,
+      "sourceURL": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-muslim/339.json",
+      "archiveSHA256": "d0b326cc1ba281dcc3ec182045de6590998606a84c140b43ac902caba5103a5e",
+      "sourceFrench": "Ce hadith a été rapporté avec une autre chaîne de transmetteurs, avec en plus ces mots : « Allah efface même (le mal commis par un homme) et Allah ne détruit personne sauf celui qui est destiné à la destruction. »",
+      "parallelArabicURL": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim/339.json",
+      "parallelArabic": "وَحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ، عَنِ الْجَعْدِ أَبِي عُثْمَانَ، فِي هَذَا الإِسْنَادِ بِمَعْنَى حَدِيثِ عَبْدِ الْوَارِثِ ‏.‏ وَزَادَ ‏ \"‏ وَمَحَاهَا اللَّهُ وَلاَ يَهْلِكُ عَلَى اللَّهِ إِلاَّ هَالِكٌ ‏\"‏ ‏.‏",
+      "sourceArabicSHA256": "194073b24090c5368e4d14a3f55c9e0ef144c7437bd7e5aa83aa4d2bc54a8ea0",
+      "collectionLink": "https://sunnah.com/muslim:131b"
+    }
+  },
+  "entries": {
+    "Q1.1": {
+      "marker": "Q1.1",
+      "sourcePassage": "34:1.01",
+      "ownerArabic": "كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ",
+      "reference": "25:32",
+      "replacement": "(Si Nous l’avons révélé par fragments), c’est pour en raffermir ton cœur",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "25:32",
+          "text": "(Si Nous l’avons révélé par fragments), c’est pour en raffermir ton cœur",
+          "publisherRow": "2887",
+          "selection": [
+            99,
+            171
+          ],
+          "publisherParent": "french_montada/25:32",
+          "priorFrenchReaderVerbatimOffsets": []
+        }
+      ]
+    },
+    "Q1.2": {
+      "marker": "Q1.2",
+      "sourcePassage": "34:1.02",
+      "ownerArabic": "فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ",
+      "reference": "9:124",
+      "replacement": "Quant à ceux qui ont cru, elle a certes raffermi leur foi, et ils n’en sont que pleins de joie.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "9:124",
+          "text": "Quant à ceux qui ont cru, elle a certes raffermi leur foi, et ils n’en sont que pleins de joie.",
+          "publisherRow": "1359",
+          "selection": [
+            125,
+            220
+          ],
+          "publisherParent": "french_montada/9:124",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              2880,
+              2975
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.3": {
+      "marker": "Q1.3",
+      "sourcePassage": "34:1.03",
+      "ownerArabic": "نَحْنُ أَكْثَرُ أَمْوَالًا وَأَوْلَادًا وَمَا نَحْنُ بِمُعَذَّبِينَ",
+      "reference": "34:35",
+      "replacement": "Nous avons davantage de richesses et d’enfants. Nous ne saurions être châtiés.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:35",
+          "text": "Nous avons davantage de richesses et d’enfants. Nous ne saurions être châtiés.",
+          "publisherRow": "3641",
+          "selection": [
+            15,
+            93
+          ],
+          "publisherParent": "french_rashid/34:35",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              143042,
+              143120
+            ],
+            [
+              208732,
+              208810
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.4": {
+      "marker": "Q1.4",
+      "sourcePassage": "34:1.03",
+      "ownerArabic": "بَلْ مَكْرُ اللَّيْلِ وَالنَّهَارِ",
+      "reference": "34:33",
+      "replacement": "C’était bien vos manigances, tramées nuit et jour",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:33",
+          "text": "C’était bien vos manigances, tramées nuit et jour",
+          "publisherRow": "3639",
+          "selection": [
+            6,
+            55
+          ],
+          "publisherParent": "french_montada/34:33",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              129933,
+              129982
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.5": {
+      "marker": "Q1.5",
+      "sourcePassage": "34:1.06",
+      "ownerArabic": "الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "reference": "1:7",
+      "replacement": "ceux que Tu as comblés de Tes grâces",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "1:7",
+          "text": "ceux que Tu as comblés de Tes grâces",
+          "publisherRow": "7",
+          "selection": [
+            10,
+            46
+          ],
+          "publisherParent": "french_rashid/1:7",
+          "priorFrenchReaderVerbatimOffsets": []
+        }
+      ]
+    },
+    "Q1.6": {
+      "marker": "Q1.6",
+      "sourcePassage": "34:1.06",
+      "ownerArabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "reference": "1:2",
+      "replacement": "Louange à Allah, Seigneur de la Création[2]",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "1:2",
+          "text": "Louange à Allah, Seigneur de la Création[2]",
+          "publisherRow": "2",
+          "selection": [
+            0,
+            43
+          ],
+          "publisherParent": "french_rashid/1:2",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              3393,
+              3436
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.7": {
+      "marker": "Q1.7",
+      "sourcePassage": "34:1.07",
+      "ownerArabic": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ",
+      "reference": "6:1",
+      "replacement": "Louange à Allah qui a créé les cieux et la terre, et formé les ténèbres et la lumière.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "6:1",
+          "text": "Louange à Allah qui a créé les cieux et la terre, et formé les ténèbres et la lumière.",
+          "publisherRow": "790",
+          "selection": [
+            0,
+            86
+          ],
+          "publisherParent": "french_rashid/6:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              3819,
+              3905
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.8": {
+      "marker": "Q1.8",
+      "sourcePassage": "34:1.08",
+      "ownerArabic": "الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا",
+      "reference": "18:1",
+      "replacement": "Louange à Allah Qui a fait descendre (en révélation) le Livre sur Son serviteur et n’y a mis aucun (propos) sinueux.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "18:1",
+          "text": "Louange à Allah Qui a fait descendre (en révélation) le Livre sur Son serviteur et n’y a mis aucun (propos) sinueux.",
+          "publisherRow": "2141",
+          "selection": [
+            3,
+            119
+          ],
+          "publisherParent": "french_montada/18:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              4149,
+              4265
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.9": {
+      "marker": "Q1.9",
+      "sourcePassage": "34:1.09",
+      "ownerArabic": "الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "reference": "34:1",
+      "replacement": "Louange à Allah à qui appartient tout ce qui se trouve dans les cieux et sur la terre",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:1",
+          "text": "Louange à Allah à qui appartient tout ce qui se trouve dans les cieux et sur la terre",
+          "publisherRow": "3607",
+          "selection": [
+            0,
+            85
+          ],
+          "publisherParent": "french_rashid/34:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              1136,
+              1221
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.10": {
+      "marker": "Q1.10",
+      "sourcePassage": "34:1.09",
+      "ownerArabic": "لَهُ",
+      "reference": "34:1",
+      "replacement": "*lahu* (لَهُ, « à Lui »)",
+      "kind": "arabic-language-example",
+      "edition": "Arabic of the owner submission; French lexical gloss, project translation",
+      "remark": "Distinguish the expression under analysis from published Qur’an selections, with the meaning supplied in the commentary."
+    },
+    "Q1.11": {
+      "marker": "Q1.11",
+      "sourcePassage": "34:1.12",
+      "ownerArabic": "لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+      "reference": "34:1",
+      "replacement": "à Qui appartient ce qui est dans les cieux et sur terre",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:1",
+          "text": "à Qui appartient ce qui est dans les cieux et sur terre",
+          "publisherRow": "3607",
+          "selection": [
+            20,
+            75
+          ],
+          "publisherParent": "french_montada/34:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              1596,
+              1651
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.12": {
+      "marker": "Q1.12",
+      "sourcePassage": "34:1.13",
+      "ownerArabic": "وَلَهُ الْحَمْدُ فِي الْآخِرَةِ",
+      "reference": "34:1",
+      "replacement": "À Lui la louange dans l’autre monde.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:1",
+          "text": "À Lui la louange dans l’autre monde.",
+          "publisherRow": "3607",
+          "selection": [
+            77,
+            113
+          ],
+          "publisherParent": "french_montada/34:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              5883,
+              5919
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.13": {
+      "marker": "Q1.13",
+      "sourcePassage": "34:1.13",
+      "ownerArabic": "مَالِكِ يَوْمِ الدِّينِ",
+      "reference": "1:4",
+      "replacement": "Maître souverain du Jour de la rétribution.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "1:4",
+          "text": "Maître souverain du Jour de la rétribution.",
+          "publisherRow": "4",
+          "selection": [
+            0,
+            43
+          ],
+          "publisherParent": "french_rashid/1:4",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              6138,
+              6181
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.14": {
+      "marker": "Q1.14",
+      "sourcePassage": "34:1.14",
+      "ownerArabic": "ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِعْ عَلَيْهِ صَبْرًا",
+      "reference": "18:82",
+      "replacement": "Telle est l’interprétation de ce que tu n’as pu avoir la patience de supporter.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "18:82",
+          "text": "Telle est l’interprétation de ce que tu n’as pu avoir la patience de supporter.",
+          "publisherRow": "2222",
+          "selection": [
+            361,
+            440
+          ],
+          "publisherParent": "french_montada/18:82",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              6883,
+              6962
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.15": {
+      "marker": "Q1.15",
+      "sourcePassage": "34:1.15",
+      "ownerArabic": "إِنَّمَا نُمْلِي لَهُمْ لِيَزْدَادُوا إِثْمًا",
+      "reference": "3:178",
+      "replacement": "Nous ne leur accordons ce sursis que pour qu’ils s’enfoncent plus encore dans le péché.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "3:178",
+          "text": "Nous ne leur accordons ce sursis que pour qu’ils s’enfoncent plus encore dans le péché.",
+          "publisherRow": "471",
+          "selection": [
+            107,
+            194
+          ],
+          "publisherParent": "french_rashid/3:178",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              6684,
+              6771
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.16": {
+      "marker": "Q1.16",
+      "sourcePassage": "34:1.16",
+      "ownerArabic": "يَوْمَ يَدْعُوكُمْ فَتَسْتَجِيبُونَ بِحَمْدِهِ",
+      "reference": "17:52",
+      "replacement": "Le jour où Il vous appellera (à Lui), vous répondrez (à Sa volonté) en célébrant Ses louanges",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "17:52",
+          "text": "Le jour où Il vous appellera (à Lui), vous répondrez (à Sa volonté) en célébrant Ses louanges",
+          "publisherRow": "2081",
+          "selection": [
+            4,
+            97
+          ],
+          "publisherParent": "french_montada/17:52",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              7103,
+              7196
+            ]
+          ]
+        }
+      ]
+    },
+    "Q1.17": {
+      "marker": "Q1.17",
+      "sourcePassage": "34:1.19",
+      "ownerArabic": "وَهُوَ الْحَكِيمُ الْخَبِيرُ",
+      "reference": "34:1",
+      "replacement": "Il est le Sage, l’Informé.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:1",
+          "text": "Il est le Sage, l’Informé.",
+          "publisherRow": "3607",
+          "selection": [
+            114,
+            140
+          ],
+          "publisherParent": "french_montada/34:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              8054,
+              8080
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.1": {
+      "marker": "Q2.1",
+      "sourcePassage": "34:2.01",
+      "ownerArabic": "يَعْلَمُ مَا يَلِجُ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا",
+      "reference": "34:2",
+      "replacement": "Il sait ce qui pénètre dans la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:2",
+          "text": "Il sait ce qui pénètre dans la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte.",
+          "publisherRow": "3608",
+          "selection": [
+            0,
+            97
+          ],
+          "publisherParent": "french_rashid/34:2",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              9265,
+              9362
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.2": {
+      "marker": "Q2.2",
+      "sourcePassage": "34:2.01",
+      "ownerArabic": "مَا",
+      "reference": "34:2",
+      "replacement": "*mā* (مَا, « ce qui »)",
+      "kind": "arabic-language-example",
+      "edition": "Arabic of the owner submission; French lexical gloss, project translation",
+      "remark": "Distinguish the expression under analysis from published Qur’an selections, with the meaning supplied in the commentary."
+    },
+    "Q2.3": {
+      "marker": "Q2.3",
+      "sourcePassage": "34:2.03",
+      "ownerArabic": "لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ",
+      "reference": "34:3",
+      "replacement": "à Qui rien ne peut échapper, fût-ce le poids d’un atome dans les cieux ou sur terre.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "à Qui rien ne peut échapper, fût-ce le poids d’un atome dans les cieux ou sur terre.",
+          "publisherRow": "3609",
+          "selection": [
+            197,
+            281
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13217,
+              13301
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.4": {
+      "marker": "Q2.4",
+      "sourcePassage": "34:2.04",
+      "ownerArabic": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي",
+      "reference": "20:25–27",
+      "replacement": "Veuille, Seigneur, dissiper l’angoisse qui m’oppresse, me faciliter l’accomplissement de ma mission, et me débarrasser de mes difficultés d’élocution",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "20:25",
+          "text": "Veuille, Seigneur, dissiper l’angoisse qui m’oppresse,",
+          "publisherRow": "2373",
+          "selection": [
+            14,
+            68
+          ],
+          "publisherParent": "french_rashid/20:25",
+          "priorFrenchReaderVerbatimOffsets": []
+        },
+        {
+          "ayah": "20:26",
+          "text": "me faciliter l’accomplissement de ma mission,",
+          "publisherRow": "2374",
+          "selection": [
+            0,
+            45
+          ],
+          "publisherParent": "french_rashid/20:26",
+          "priorFrenchReaderVerbatimOffsets": []
+        },
+        {
+          "ayah": "20:27",
+          "text": "et me débarrasser de mes difficultés d’élocution",
+          "publisherRow": "2375",
+          "selection": [
+            0,
+            48
+          ],
+          "publisherParent": "french_rashid/20:27",
+          "priorFrenchReaderVerbatimOffsets": []
+        }
+      ]
+    },
+    "Q2.5": {
+      "marker": "Q2.5",
+      "sourcePassage": "34:2.04",
+      "ownerArabic": "رَبَّنَا إِنَّنَا نَخَافُ أَنْ يَفْرُطَ عَلَيْنَا أَوْ أَنْ يَطْغَىٰ",
+      "reference": "20:45",
+      "replacement": "Nous craignons Seigneur qu’il ne s’empresse de nous châtier ou qu’il nous traite injustement.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "20:45",
+          "text": "Nous craignons Seigneur qu’il ne s’empresse de nous châtier ou qu’il nous traite injustement.",
+          "publisherRow": "2393",
+          "selection": [
+            26,
+            119
+          ],
+          "publisherParent": "french_rashid/20:45",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              11072,
+              11165
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.6": {
+      "marker": "Q2.6",
+      "sourcePassage": "34:2.04",
+      "ownerArabic": "لَا تَخَافَا إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَىٰ",
+      "reference": "20:46",
+      "replacement": "N’ayez aucune crainte. Je suis avec vous, Je vous entends et vous vois.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "20:46",
+          "text": "N’ayez aucune crainte. Je suis avec vous, Je vous entends et vous vois.",
+          "publisherRow": "2394",
+          "selection": [
+            20,
+            91
+          ],
+          "publisherParent": "french_rashid/20:46",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              11249,
+              11320
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.7": {
+      "marker": "Q2.7",
+      "sourcePassage": "34:2.07",
+      "ownerArabic": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِمَا كَسَبُوا مَا تَرَكَ عَلَىٰ ظَهْرِهَا مِنْ دَابَّةٍ",
+      "reference": "35:45",
+      "replacement": "Si Allah devait punir dès à présent les hommes pour leurs agissements, Il ne laisserait aucun être vivant à la surface de la terre.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "35:45",
+          "text": "Si Allah devait punir dès à présent les hommes pour leurs agissements, Il ne laisserait aucun être vivant à la surface de la terre.",
+          "publisherRow": "3705",
+          "selection": [
+            0,
+            131
+          ],
+          "publisherParent": "french_rashid/35:45",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              11851,
+              11982
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.8": {
+      "marker": "Q2.8",
+      "sourcePassage": "34:2.08",
+      "ownerArabic": "إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ",
+      "reference": "35:10",
+      "replacement": "Lui vers qui montent les bonnes paroles[2] et qui élève bien haut les bonnes œuvres",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "35:10",
+          "text": "Lui vers qui montent les bonnes paroles[2] et qui élève bien haut les bonnes œuvres",
+          "publisherRow": "3670",
+          "selection": [
+            81,
+            164
+          ],
+          "publisherParent": "french_rashid/35:10",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              10152,
+              10235
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.9": {
+      "marker": "Q2.9",
+      "sourcePassage": "34:2.09",
+      "ownerArabic": "وَهُوَ الرَّحِيمُ الْغَفُورُ",
+      "reference": "34:2",
+      "replacement": "c’est Lui le Tout Miséricordieux, l’Absoluteur.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:2",
+          "text": "c’est Lui le Tout Miséricordieux, l’Absoluteur.",
+          "publisherRow": "3608",
+          "selection": [
+            102,
+            149
+          ],
+          "publisherParent": "french_montada/34:2",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              12389,
+              12436
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.10": {
+      "marker": "Q2.10",
+      "sourcePassage": "34:2.10",
+      "ownerArabic": "اعْمَلُوا آلَ دَاوُودَ شُكْرًا وَقَلِيلٌ مِنْ عِبَادِيَ الشَّكُورُ",
+      "reference": "34:13",
+      "replacement": "« Accomplissez de bonnes œuvres en signe de gratitude, famille de David ! » Mais bien peu de Mes serviteurs se montrent réellement reconnaissants.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:13",
+          "text": "« Accomplissez de bonnes œuvres en signe de gratitude, famille de David ! » Mais bien peu de Mes serviteurs se montrent réellement reconnaissants.",
+          "publisherRow": "3619",
+          "selection": [
+            182,
+            328
+          ],
+          "publisherParent": "french_rashid/34:13",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              49229,
+              49375
+            ]
+          ]
+        }
+      ]
+    },
+    "Q2.11": {
+      "marker": "Q2.11",
+      "sourcePassage": "34:2.10",
+      "ownerArabic": "كُلُوا مِنْ رِزْقِ رَبِّكُمْ وَاشْكُرُوا لَهُ",
+      "reference": "34:15",
+      "replacement": "Nourrissez-vous de ce que votre Seigneur vous a dispensé en vous montrant reconnaissants.",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:15",
+          "text": "Nourrissez-vous de ce que votre Seigneur vous a dispensé en vous montrant reconnaissants.",
+          "publisherRow": "3621",
+          "selection": [
+            150,
+            239
+          ],
+          "publisherParent": "french_rashid/34:15",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              52640,
+              52729
+            ],
+            [
+              62917,
+              63006
+            ],
+            [
+              66069,
+              66158
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.1": {
+      "marker": "Q3.1",
+      "sourcePassage": "34:3.01",
+      "ownerArabic": "وَلَهُ الْحَمْدُ فِي الْآخِرَةِ",
+      "reference": "34:1",
+      "replacement": "À Lui la louange dans l’autre monde.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:1",
+          "text": "À Lui la louange dans l’autre monde.",
+          "publisherRow": "3607",
+          "selection": [
+            77,
+            113
+          ],
+          "publisherParent": "french_montada/34:1",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              5883,
+              5919
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.2": {
+      "marker": "Q3.2",
+      "sourcePassage": "34:3.01",
+      "ownerArabic": "وَقَالَ الَّذِينَ كَفَرُوا لَا تَأْتِينَا السَّاعَةُ",
+      "reference": "34:3",
+      "replacement": "Ceux qui ont mécru disent : « L’Heure ne viendra pas pour nous. »",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "Ceux qui ont mécru disent : « L’Heure ne viendra pas pour nous. »",
+          "publisherRow": "3609",
+          "selection": [
+            3,
+            68
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13023,
+              13088
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.3": {
+      "marker": "Q3.3",
+      "sourcePassage": "34:3.01",
+      "ownerArabic": "بَلْ يُرِيدُ الْإِنْسَانُ لِيَفْجُرَ أَمَامَهُ",
+      "reference": "75:5",
+      "replacement": "Mais l’homme aspire seulement à continuer à vivre dans le péché[2].",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "75:5",
+          "text": "Mais l’homme aspire seulement à continuer à vivre dans le péché[2].",
+          "publisherRow": "5556",
+          "selection": [
+            0,
+            67
+          ],
+          "publisherParent": "french_rashid/75:5",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13876,
+              13943
+            ],
+            [
+              113755,
+              113822
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.4": {
+      "marker": "Q3.4",
+      "sourcePassage": "34:3.02",
+      "ownerArabic": "قُلْ",
+      "reference": "34:3",
+      "replacement": "*qul* (قُلْ, « dis »)",
+      "kind": "arabic-language-example",
+      "edition": "Arabic of the owner submission; French lexical gloss, project translation",
+      "remark": "Distinguish the expression under analysis from published Qur’an selections, with the meaning supplied in the commentary."
+    },
+    "Q3.5": {
+      "marker": "Q3.5",
+      "sourcePassage": "34:3.02",
+      "ownerArabic": "بَلْ مَكْرُ اللَّيْلِ وَالنَّهَارِ",
+      "reference": "34:33",
+      "replacement": "C’était bien vos manigances, tramées nuit et jour",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:33",
+          "text": "C’était bien vos manigances, tramées nuit et jour",
+          "publisherRow": "3639",
+          "selection": [
+            6,
+            55
+          ],
+          "publisherParent": "french_montada/34:33",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              129933,
+              129982
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.6": {
+      "marker": "Q3.6",
+      "sourcePassage": "34:3.03",
+      "ownerArabic": "قُلْ بَلَىٰ وَرَبِّي لَتَأْتِيَنَّكُمْ",
+      "reference": "34:3",
+      "replacement": "Dis : « Que si, par mon Seigneur ! Vous la verrez certainement venir. »",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "Dis : « Que si, par mon Seigneur ! Vous la verrez certainement venir. »",
+          "publisherRow": "3609",
+          "selection": [
+            69,
+            140
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13089,
+              13160
+            ],
+            [
+              14085,
+              14156
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.7": {
+      "marker": "Q3.7",
+      "sourcePassage": "34:3.03",
+      "ownerArabic": "وَرَبِّي",
+      "reference": "34:3",
+      "replacement": "par mon Seigneur",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "par mon Seigneur",
+          "publisherRow": "3609",
+          "selection": [
+            85,
+            101
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13105,
+              13121
+            ],
+            [
+              14101,
+              14117
+            ],
+            [
+              201691,
+              201707
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.8": {
+      "marker": "Q3.8",
+      "sourcePassage": "34:3.04",
+      "ownerArabic": "إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ جَنَّاتٌ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ ذَٰلِكَ الْفَوْزُ الْكَبِيرُ",
+      "reference": "85:11",
+      "replacement": "Ceux qui ont cru et ont accompli les bonnes œuvres auront des jardins sous lesquels coulent les rivières. Tel est le succès suprême !",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "85:11",
+          "text": "Ceux qui ont cru et ont accompli les bonnes œuvres auront des jardins sous lesquels coulent les rivières. Tel est le succès suprême !",
+          "publisherRow": "5920",
+          "selection": [
+            4,
+            137
+          ],
+          "publisherParent": "french_montada/85:11",
+          "priorFrenchReaderVerbatimOffsets": []
+        }
+      ]
+    },
+    "Q3.9": {
+      "marker": "Q3.9",
+      "sourcePassage": "34:3.05",
+      "ownerArabic": "لَتَأْتِيَنَّكُمْ",
+      "reference": "34:3",
+      "replacement": "*la-taʾtiyannakum* (لَتَأْتِيَنَّكُمْ, « elle viendra assurément à vous »)",
+      "kind": "arabic-language-example",
+      "edition": "Arabic of the owner submission; French lexical gloss, project translation",
+      "remark": "Distinguish the expression under analysis from published Qur’an selections, with the meaning supplied in the commentary."
+    },
+    "Q3.10": {
+      "marker": "Q3.10",
+      "sourcePassage": "34:3.05",
+      "ownerArabic": "لَتَأْتِيَنَّكُمْ",
+      "reference": "34:3",
+      "replacement": "Vous la verrez certainement venir.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "Vous la verrez certainement venir.",
+          "publisherRow": "3609",
+          "selection": [
+            104,
+            138
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13124,
+              13158
+            ],
+            [
+              14120,
+              14154
+            ],
+            [
+              14852,
+              14886
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.11": {
+      "marker": "Q3.11",
+      "sourcePassage": "34:3.05",
+      "ownerArabic": "لَا تَأْتِينَا السَّاعَةُ",
+      "reference": "34:3",
+      "replacement": "L’Heure ne viendra pas pour nous.",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "L’Heure ne viendra pas pour nous.",
+          "publisherRow": "3609",
+          "selection": [
+            33,
+            66
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13053,
+              13086
+            ],
+            [
+              13553,
+              13586
+            ],
+            [
+              27317,
+              27350
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.12": {
+      "marker": "Q3.12",
+      "sourcePassage": "34:3.06",
+      "ownerArabic": "عَالِمِ الْغَيْبِ لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ وَلَا أَصْغَرُ مِنْ ذَٰلِكَ وَلَا أَكْبَرُ إِلَّا فِي كِتَابٍ مُبِينٍ",
+      "reference": "34:3",
+      "replacement": "(Allah est) Celui Qui connaît l’Inconnaissable (ghayb), à Qui rien ne peut échapper, fût-ce le poids d’un atome dans les cieux ou sur terre. Il n’est rien de plus petit ou de plus grand qui ne soit (consigné) dans un Livre explicite",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "34:3",
+          "text": "(Allah est) Celui Qui connaît l’Inconnaissable (ghayb), à Qui rien ne peut échapper, fût-ce le poids d’un atome dans les cieux ou sur terre. Il n’est rien de plus petit ou de plus grand qui ne soit (consigné) dans un Livre explicite",
+          "publisherRow": "3609",
+          "selection": [
+            141,
+            373
+          ],
+          "publisherParent": "french_montada/34:3",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              13161,
+              13393
+            ]
+          ]
+        }
+      ]
+    },
+    "Q3.13": {
+      "marker": "Q3.13",
+      "sourcePassage": "34:3.06",
+      "ownerArabic": "لَا يَعْزُبُ عَنْهُ",
+      "reference": "34:3",
+      "replacement": "*lā yaʿzubu ʿanhu* (لَا يَعْزُبُ عَنْهُ, « rien ne Lui échappe »)",
+      "kind": "arabic-language-example",
+      "edition": "Arabic of the owner submission; French lexical gloss, project translation",
+      "remark": "Distinguish the expression under analysis from published Qur’an selections, with the meaning supplied in the commentary."
+    },
+    "Q3.14": {
+      "marker": "Q3.14",
+      "sourcePassage": "34:3.09",
+      "ownerArabic": "يَا بُنَيَّ إِنَّهَا إِنْ تَكُ مِثْقَالَ حَبَّةٍ مِنْ خَرْدَلٍ فَتَكُنْ فِي صَخْرَةٍ أَوْ فِي السَّمَاوَاتِ أَوْ فِي الْأَرْضِ يَأْتِ بِهَا اللَّهُ إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ",
+      "reference": "31:16",
+      "replacement": "Ô mon enfant, fût-ce le poids d’un grain de moutarde, au fond d’un rocher, ou dans les cieux ou dans la terre, Allah le fera venir . Allah est infiniment Doux et Parfaitement Connaisseur.",
+      "kind": "published-quran",
+      "edition": "french_hameedullah",
+      "selections": [
+        {
+          "ayah": "31:16",
+          "text": "Ô mon enfant, fût-ce le poids d’un grain de moutarde, au fond d’un rocher, ou dans les cieux ou dans la terre, Allah le fera venir . Allah est infiniment Doux et Parfaitement Connaisseur.",
+          "publisherRow": "3485",
+          "selection": [
+            1,
+            188
+          ],
+          "publisherParent": "french_hameedullah/31:16",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              15959,
+              16146
+            ]
+          ]
+        }
+      ]
+    },
+    "Q4.1": {
+      "marker": "Q4.1",
+      "sourcePassage": "34:4.01",
+      "ownerArabic": "لِيَجْزِيَ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+      "reference": "34:4",
+      "replacement": "Ceux qui auront cru et accompli de bonnes œuvres seront ainsi récompensés",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:4",
+          "text": "Ceux qui auront cru et accompli de bonnes œuvres seront ainsi récompensés",
+          "publisherRow": "3610",
+          "selection": [
+            0,
+            73
+          ],
+          "publisherParent": "french_rashid/34:4",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              16693,
+              16766
+            ]
+          ]
+        }
+      ]
+    },
+    "Q4.2": {
+      "marker": "Q4.2",
+      "sourcePassage": "34:4.02",
+      "ownerArabic": "أُولَٰئِكَ لَهُمْ مَغْفِرَةٌ وَرِزْقٌ كَرِيمٌ",
+      "reference": "34:4",
+      "replacement": "et obtiendront Son pardon et un don généreux",
+      "kind": "published-quran",
+      "edition": "french_rashid",
+      "selections": [
+        {
+          "ayah": "34:4",
+          "text": "et obtiendront Son pardon et un don généreux",
+          "publisherRow": "3610",
+          "selection": [
+            74,
+            118
+          ],
+          "publisherParent": "french_rashid/34:4",
+          "priorFrenchReaderVerbatimOffsets": [
+            [
+              16767,
+              16811
+            ]
+          ]
+        }
+      ]
+    },
+    "Q4.3": {
+      "marker": "Q4.3",
+      "sourcePassage": "34:4.03",
+      "ownerArabic": "وَفِيهَا مَا تَشْتَهِيهِ الْأَنْفُسُ وَتَلَذُّ الْأَعْيُنُ",
+      "reference": "43:71",
+      "replacement": "Il y aura ce que toute âme désire et dont se délectent les yeux",
+      "kind": "published-quran",
+      "edition": "french_montada",
+      "selections": [
+        {
+          "ayah": "43:71",
+          "text": "Il y aura ce que toute âme désire et dont se délectent les yeux",
+          "publisherRow": "4396",
+          "selection": [
+            62,
+            125
+          ],
+          "publisherParent": "french_montada/43:71",
+          "priorFrenchReaderVerbatimOffsets": []
+        }
+      ]
+    },
+    "H1.1": {
+      "marker": "H1.1",
+      "sourcePassage": "34:1.11",
+      "ownerArabic": "الحمد لله الذي بنعمته تتم الصالحات",
+      "reference": "Sunan Ibn Mājah 3803",
+      "replacement": "Louange à Allah, par la grâce de Qui les bonnes oeuvres sont accomplies.",
+      "kind": "published-hadith",
+      "edition": "IslamHouse – La citadelle du musulman, section 100, no 209, p. 107",
+      "sourceURL": "https://d1.islamhouse.com/data/fr/ih_books/single/fr_Fortress_of_the_Muslim.pdf#page=107",
+      "sourceArabicURL": "https://sunnah.com/ibnmajah:3803",
+      "canonicalArabicWitness": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-ibnmajah/3803.json"
+    },
+    "H1.2": {
+      "marker": "H1.2",
+      "sourcePassage": "34:1.11",
+      "ownerArabic": "الحمد لله على كل حال",
+      "reference": "Sunan Ibn Mājah 3803",
+      "replacement": "Louange à Allah dans toutes les circonstances.",
+      "kind": "published-hadith",
+      "edition": "IslamHouse – La citadelle du musulman, section 100, no 209, p. 107",
+      "sourceURL": "https://d1.islamhouse.com/data/fr/ih_books/single/fr_Fortress_of_the_Muslim.pdf#page=107",
+      "sourceArabicURL": "https://sunnah.com/ibnmajah:3803",
+      "canonicalArabicWitness": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-ibnmajah/3803.json"
+    },
+    "H1.3": {
+      "marker": "H1.3",
+      "sourcePassage": "34:1.17",
+      "ownerArabic": "ولا يهلك على الله إلا هالك",
+      "reference": "Ṣaḥīḥ Muslim 131b",
+      "replacement": "Allah ne détruit personne sauf celui qui est destiné à la destruction.",
+      "kind": "published-hadith",
+      "edition": "fra-muslim@df57907be35291c91ad6a6691180e22ca9920784",
+      "sourceURL": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-muslim/339.json",
+      "frenchSelection": [
+        141,
+        211
+      ],
+      "sourceArabicURL": "https://sunnah.com/muslim:131b"
+    }
+  },
+  "quranParents": {
+    "french_montada/25:32": {
+      "id": "2887",
+      "text": "32. Ceux qui ont mécru disent : « Si seulement le Coran lui avait été révélé en une seule fois ! » (Si Nous l’avons révélé par fragments), c’est pour en raffermir ton cœur. Nous te l’avons récité clairement.",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "48cb73889a1586c8fc64da6981077fed0e5669adf576f523c5623420862013b5",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/25/32"
+    },
+    "french_montada/9:124": {
+      "id": "1359",
+      "text": "124. Lorsqu’une sourate est révélée, il est parmi eux celui qui dit : « Qui de vous cette sourate a raffermi dans sa foi ? » Quant à ceux qui ont cru, elle a certes raffermi leur foi, et ils n’en sont que pleins de joie.",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "1e209e1090390a3f078dcac2a2c0d4e51d66404d27aa182a793f971013a4d14b",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/9/124"
+    },
+    "french_rashid/34:35": {
+      "id": "3641",
+      "text": "Ils disent : « Nous avons davantage de richesses et d’enfants. Nous ne saurions être châtiés. »",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "242209a31227111a1ba7dffe5718904802d1c6f245891a368d4e58abf68a2422",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/34/35"
+    },
+    "french_montada/34:33": {
+      "id": "3639",
+      "text": "33. « C’était bien vos manigances, tramées nuit et jour, répondront ceux qui étaient les plus faibles à ceux qui s’enflaient d’orgueil, (par lesquelles) vous nous ordonniez de mécroire en Allah et de Lui prêter des émules. » Ils dissimuleront leur regret à la vue du supplice, et Nous mettrons des chaînes aux cous des mécréants. Seront-ils récompensés autrement que selon leurs propres œuvres ?",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "5715b341d998f8a76e8864cc19e5fbfc8b136aa2e280e4bbeac3a89c76265413",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/34/33"
+    },
+    "french_rashid/1:7": {
+      "id": "7",
+      "text": "chemin de ceux que Tu as comblés de Tes grâces, non celui des réprouvés[3], ni celui des égarés[4].",
+      "notes": "[3] Littéralement : ceux qui ont attiré sur eux la colère d’Allah. Et ce, pour avoir sciemment tourné le dos à la vérité.\n[4] Ceux qui, par ignorance, se sont détournés du droit chemin.",
+      "edition": "french_rashid",
+      "sha256": "f091a354bad9171e06ec9fdd97bd7f03ad6bed9ea448c41794ada69eea1b1ce0",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/1/7"
+    },
+    "french_rashid/1:2": {
+      "id": "2",
+      "text": "Louange à Allah, Seigneur de la Création[2],",
+      "notes": "[2] Littéralement : des mondes, c’est-à-dire, expliquent les exégètes, le Seigneur de tout ce qui existe en dehors du Créateur, d’où notre traduction.",
+      "edition": "french_rashid",
+      "sha256": "d9f4e58861b161444c7e58f0adbad3ce60061576fe3b6ed54351d85f0f7614e7",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/1/2"
+    },
+    "french_rashid/6:1": {
+      "id": "790",
+      "text": "Louange à Allah qui a créé les cieux et la terre, et formé les ténèbres et la lumière. Les mécréants donnent pourtant des égaux à leur Seigneur.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "4e497e1a11c490017e9bcc3a89e29d1ad071c5d7fd0bb6b12b2abc60dba83307",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/6/1"
+    },
+    "french_montada/18:1": {
+      "id": "2141",
+      "text": "1. Louange à Allah Qui a fait descendre (en révélation) le Livre sur Son serviteur et n’y a mis aucun (propos) sinueux.",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "f081bc4edc955877a21c671299e9424516d7c72869fb8d8cf3832cb69f298faf",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/18/1"
+    },
+    "french_rashid/34:1": {
+      "id": "3607",
+      "text": "Louange à Allah à qui appartient tout ce qui se trouve dans les cieux et sur la terre et qui, dans l’au-delà, sera seul digne d’être loué par Ses serviteurs. Il est l’infiniment Sage, Celui qui connaît les réalités les mieux cachées.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "e857219fc879278d36d35fad01ca358e9c1f2b4ba267ccab0572aaed4cf181d7",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/34/1"
+    },
+    "french_montada/34:1": {
+      "id": "3607",
+      "text": "1. Louange à Allah, à Qui appartient ce qui est dans les cieux et sur terre. À Lui la louange dans l’autre monde. Il est le Sage, l’Informé.",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "97d6e4a2670523e5af4bfaa53b52639c82b6758d250341fbae8534a2039a871f",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/34/1"
+    },
+    "french_rashid/1:4": {
+      "id": "4",
+      "text": "Maître souverain du Jour de la rétribution.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "b6b97b6179ab525304ec16ae4766160fd4b6b7d9fd784d5f5b9af9c91aa5654c",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/1/4"
+    },
+    "french_montada/18:82": {
+      "id": "2222",
+      "text": "82. Quant au mur, enfin, il appartenait à deux jeunes orphelins de la ville. Et il y avait sous le mur un trésor qui leur appartenait. Leur père était un homme très vertueux. Ton Seigneur a donc voulu que, une fois arrivés à l’âge adulte, (les deux garçons) déterrent leur trésor comme grâce de ton Seigneur. Je ne l’ai donc point fait de ma propre initiative. Telle est l’interprétation de ce que tu n’as pu avoir la patience de supporter. »",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "0ae77b0d9f11d77eb9d80e6febd8299f8bfd68db026afe607adbf90d18a804a9",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/18/82"
+    },
+    "french_rashid/3:178": {
+      "id": "471",
+      "text": "Que les impies ne croient surtout pas que le sursis que Nous leur accordons soit une bonne chose pour eux. Nous ne leur accordons ce sursis que pour qu’ils s’enfoncent plus encore dans le péché. Un châtiment humiliant les attend.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "a1290c93c1f3c1dcb4a8df85c9d149e7f6a4da03b4767dd3a66ccc2bc9103391",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/3/178"
+    },
+    "french_montada/17:52": {
+      "id": "2081",
+      "text": "52. Le jour où Il vous appellera (à Lui), vous répondrez (à Sa volonté) en célébrant Ses louanges, et vous croirez n’être restés que peu de temps (sur terre).",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "a32b6ce263370aa85f4f93af0d466f9133d841defb93f6e96cc49c48522b028e",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/17/52"
+    },
+    "french_rashid/34:2": {
+      "id": "3608",
+      "text": "Il sait ce qui pénètre dans la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte. Il est le Très Miséricordieux, le Très Clément.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "5f2d9b818ec7f3b644f4629f5895e23e5e2d6c4220335745b78e26f5195d282e",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/34/2"
+    },
+    "french_montada/34:3": {
+      "id": "3609",
+      "text": "3. Ceux qui ont mécru disent : « L’Heure ne viendra pas pour nous. » Dis : « Que si, par mon Seigneur ! Vous la verrez certainement venir. » (Allah est) Celui Qui connaît l’Inconnaissable (ghayb), à Qui rien ne peut échapper, fût-ce le poids d’un atome dans les cieux ou sur terre. Il n’est rien de plus petit ou de plus grand qui ne soit (consigné) dans un Livre explicite,",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "7c5f98c45e3faab103092b9f3d80b5e13430c9f80d441547f14f32e2bbc1e98f",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/34/3"
+    },
+    "french_rashid/20:25": {
+      "id": "2373",
+      "text": "Moïse dit : « Veuille, Seigneur, dissiper l’angoisse qui m’oppresse,",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "93d8efaffe3fa17f6722fa241ab7e631e6e8007b0c6b3dd7ad8d8bf913e7c8d3",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/20/25"
+    },
+    "french_rashid/20:26": {
+      "id": "2374",
+      "text": "me faciliter l’accomplissement de ma mission,",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "8ed67addb5b4c6713094062bbc7bdb3ff63639a0a0fb8b69a746f7be4da5b5eb",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/20/26"
+    },
+    "french_rashid/20:27": {
+      "id": "2375",
+      "text": "et me débarrasser de mes difficultés d’élocution,",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "25e934aecbf7fd4a75b08f056ce15ef1fc4283c0ac89bdf84fc7b3eb021efb5a",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/20/27"
+    },
+    "french_rashid/20:45": {
+      "id": "2393",
+      "text": "Moïse et Aaron dirent : « Nous craignons Seigneur qu’il ne s’empresse de nous châtier ou qu’il nous traite injustement. »",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "372f231690b266857fa9521df6a3016778a98379163b30c7b3f68f5401032bae",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/20/45"
+    },
+    "french_rashid/20:46": {
+      "id": "2394",
+      "text": "Le Seigneur dit : « N’ayez aucune crainte. Je suis avec vous, Je vous entends et vous vois.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "0de3cf9ec26650cc19fe6823f3dc6df8f0d2f2c202610d86b4437cea60f81181",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/20/46"
+    },
+    "french_rashid/35:45": {
+      "id": "3705",
+      "text": "Si Allah devait punir dès à présent les hommes pour leurs agissements, Il ne laisserait aucun être vivant à la surface de la terre. Mais Il leur accorde un sursis jusqu’à un terme déjà fixé. Lorsque leur terme viendra, Il jugera Ses serviteurs avec la plus grande clairvoyance.",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "99478fce23e041e787fef77b312afeb0a7895e54552fe656230304822b4319a4",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/35/45"
+    },
+    "french_rashid/35:10": {
+      "id": "3670",
+      "text": "Que celui qui aspire à la puissance sache qu’Allah seul peut le rendre puissant, Lui vers qui montent les bonnes paroles[2] et qui élève bien haut les bonnes œuvres. Quant à ceux qui commettent de mauvaises actions, ils sont condamnés à un terrible châtiment et leurs manœuvres vouées à l’échec.",
+      "notes": "[2] Comme les invocations, les glorifications et les louanges.",
+      "edition": "french_rashid",
+      "sha256": "8ad99058589289f095a7d6382bc1a159a2ba4167f4cb7bc6d196c19c44f84011",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/35/10"
+    },
+    "french_montada/34:2": {
+      "id": "3608",
+      "text": "2. Il Sait ce qui entre dans la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte, et c’est Lui le Tout Miséricordieux, l’Absoluteur.",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "37e6e7499f0e905bdf1bf870c6076d4cd216f7f706541302042e9b852d973af3",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/34/2"
+    },
+    "french_rashid/34:13": {
+      "id": "3619",
+      "text": "Ils exécutaient, sur ses ordres, toutes sortes d’ouvrages : hautes constructions[3], diverses statues, plateaux larges comme des bassins et chaudrons trop grands pour être déplacés. « Accomplissez de bonnes œuvres en signe de gratitude, famille de David ! » Mais bien peu de Mes serviteurs se montrent réellement reconnaissants.",
+      "notes": "[3] Palais ou temples.",
+      "edition": "french_rashid",
+      "sha256": "325faf30db7f4875ded566f0a64d87c38735d39ef2f78017009ab010f98b2a1e",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/34/13"
+    },
+    "french_rashid/34:15": {
+      "id": "3621",
+      "text": "Il y avait assurément dans le pays de Saba[4], où s’étendaient deux champs, l’un sur la droite, l’autre sur la gauche, un signe pour ses habitants. « Nourrissez-vous de ce que votre Seigneur vous a dispensé en vous montrant reconnaissants. Votre terre est si généreuse et votre Seigneur si clément ! »",
+      "notes": "[4] L’actuel Ma’rib au Yémen, précisent certains commentateurs.",
+      "edition": "french_rashid",
+      "sha256": "d91ea7fdc73b1c78f4d370c2921c3e86454e7ac02b1bc72cb97398a466cd81c2",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/34/15"
+    },
+    "french_rashid/75:5": {
+      "id": "5556",
+      "text": "Mais l’homme aspire seulement à continuer à vivre dans le péché[2].",
+      "notes": "[2] En niant la Résurrection.",
+      "edition": "french_rashid",
+      "sha256": "7736ee7f543faba7e73ec478631787117af6f8fbfdf8b4a7b465461533de6f5f",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/75/5"
+    },
+    "french_montada/85:11": {
+      "id": "5920",
+      "text": "11. Ceux qui ont cru et ont accompli les bonnes œuvres auront des jardins sous lesquels coulent les rivières. Tel est le succès suprême !",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "f10c359c90cc5a630bdec73006c52de21536e58e308ddaefc3c1ab9df7e24d34",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/85/11"
+    },
+    "french_hameedullah/31:16": {
+      "id": "3485",
+      "text": "\"Ô mon enfant, fût-ce le poids d’un grain de moutarde, au fond d’un rocher, ou dans les cieux ou dans la terre, Allah le fera venir . Allah est infiniment Doux et Parfaitement Connaisseur.",
+      "notes": "[718] Le fera venir: pour en rendre compte au Jour du Jugement dernier.",
+      "edition": "french_hameedullah",
+      "sha256": "3cb510d0a6a144616375791ac9176c4cc080d04d9f8d2b611ab9e5580f291cc8",
+      "sourceURL": "https://quranenc.com/fr/browse/french_hameedullah/31/16"
+    },
+    "french_rashid/34:4": {
+      "id": "3610",
+      "text": "Ceux qui auront cru et accompli de bonnes œuvres seront ainsi récompensés et obtiendront Son pardon et un don généreux,",
+      "notes": "",
+      "edition": "french_rashid",
+      "sha256": "333375b1f92f1559e0e9fa5201a8387559ae40d50a37fcb2bd4a3c016f61b4bc",
+      "sourceURL": "https://quranenc.com/fr/browse/french_rashid/34/4"
+    },
+    "french_montada/43:71": {
+      "id": "4396",
+      "text": "71. Circuleront alors parmi eux des plats et des coupes d’or. Il y aura ce que toute âme désire et dont se délectent les yeux ; et vous y séjournerez pour l’éternité.",
+      "notes": "",
+      "edition": "french_montada",
+      "sha256": "d7e084ebe673ace7125234e9f9e43a930300db98c0ade6fc462378fdd127a454",
+      "sourceURL": "https://quranenc.com/fr/browse/french_montada/43/71"
+    }
+  },
+  "publisherNotes": [
+    {
+      "marker": "Q1.6",
+      "reference": "1:2",
+      "edition": "french_rashid",
+      "note": "[2] Littéralement : des mondes, c’est-à-dire, expliquent les exégètes, le Seigneur de tout ce qui existe en dehors du Créateur, d’où notre traduction."
+    },
+    {
+      "marker": "Q2.8",
+      "reference": "35:10",
+      "edition": "french_rashid",
+      "note": "[2] Comme les invocations, les glorifications et les louanges."
+    },
+    {
+      "marker": "Q3.3",
+      "reference": "75:5",
+      "edition": "french_rashid",
+      "note": "[2] En niant la Résurrection."
+    },
+    {
+      "marker": "Q3.14",
+      "reference": "31:16",
+      "edition": "french_hameedullah",
+      "note": "[718] Le fera venir: pour en rendre compte au Jour du Jugement dernier."
+    }
+  ],
+  "indirectHadith": [
+    {
+      "reference": "al-Bukhārī 4712",
+      "url": "https://sunnah.com/bukhari:4712",
+      "note": "Prosternation, louanges, permission d’intercéder. Le lien avec le début du jugement appartient au commentaire."
+    },
+    {
+      "reference": "al-Bukhārī 3207",
+      "url": "https://sunnah.com/bukhari:3207",
+      "note": "Allusion au Voyage nocturne et à l’Ascension dans le commentaire."
+    },
+    {
+      "reference": "al-Bukhārī 6099",
+      "url": "https://sunnah.com/bukhari:6099",
+      "note": "Résumé indirect sur la patience d’Allah, la santé et la subsistance ; garder ce résumé au discours indirect."
+    },
+    {
+      "reference": "Muslim 131a",
+      "url": "https://sunnah.com/muslim:131a",
+      "note": "Version de base pour l’inscription des actes ; la citation finale se trouve dans 131b."
+    }
+  ],
+  "sourceNotes": [
+    "Les formules d’Ibn Mājah 3803 sont rapportées par ‘Aïcha. L’édition consultée donne l’appréciation faible de Darussalam ; la mention distincte d’une appréciation ḥasan et d’Al-Ṣaḥīḥah 265 ne remplace pas le jugement de cette édition.",
+    "Le texte approuvé du commentaire mentionne cinq versets successifs, soit 34:46–50, commençant par qul.",
+    "31:16 : le témoin de Hamidullah contient un espace avant le point et une note [718] à la ligne sans appel explicite dans l’extrait. Conserver la note dans les sources. Les notes [2] de 1:2, 35:10 et 75:5 appartiennent chacune à leur propre verset.",
+    "Les expressions en arabe de Q1.10, Q2.2, Q3.4, Q3.9 et Q3.13 sont étudiées dans le commentaire. Le sens en français accolé à chacune est une glose, distincte d’une citation publiée.",
+    "Ne pas doubler les guillemets autour des citations comportant déjà un discours direct. Le fragment de 34:4 Q4.2 prolonge la proposition de la traduction publiée ; rattacher « et obtiendront » à son sujet dans l’introduction si nécessaire."
+  ],
+  "holds": [],
+  "decision": "AGREE – individual source selections verified. Full long-form target prose and layout require separate check on its actual final bytes.",
+  "readerSHA256": "afadcc2c4f50e7bc0f67e91cf508ac4d81cc960d4d3d7e0800cebb3474fb0994",
+  "notesSHA256": "a3d0cd66cce8fb5150d4dfa791f375f57abaac83e22fb08041bd78df3de54fb2"
+}
