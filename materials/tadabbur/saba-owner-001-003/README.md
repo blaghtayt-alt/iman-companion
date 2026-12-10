@@ -43,3 +43,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Русский · 34:1
 
 [Аят 1](RU-FINAL-001.md) · [Источники цитат](RU-QUOTE-BINDINGS-001.json) · [Независимая рецензия](RU-REVIEW-001.json)
+
+## 日本語 · 34:1
+
+[第1節](JA-FINAL-001.md) · [出典](JA-QUOTE-BINDINGS-001.json) · [独立確認](JA-REVIEW-001.json)
