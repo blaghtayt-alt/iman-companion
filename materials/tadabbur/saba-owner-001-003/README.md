@@ -71,3 +71,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## 简体中文 · 34:2–3
 
 [第2节](ZH-FINAL-002.md) · [第3节](ZH-FINAL-003.md) · [第2节引文](ZH-QUOTE-BINDINGS-002.json) · [第3节引文](ZH-QUOTE-BINDINGS-003.json) · [第2节独立审核](ZH-REVIEW-002.json) · [第3节独立审核](ZH-REVIEW-003.json)
+
+## हिंदी · 34:1
+
+[आयत 1](HI-FINAL-001.md) · [उद्धरणों के स्रोत](HI-QUOTE-BINDINGS-001.json) · [स्वतंत्र समीक्षा](HI-REVIEW-001.json)
