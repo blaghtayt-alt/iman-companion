@@ -75,3 +75,9 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## हिंदी · 34:1
 
 [आयत 1](HI-FINAL-001.md) · [उद्धरणों के स्रोत](HI-QUOTE-BINDINGS-001.json) · [स्वतंत्र समीक्षा](HI-REVIEW-001.json)
+
+## Simplified Chinese · Sabaʾ 34:1
+
+- [Final Simplified Chinese reader](ZH-FINAL-001.md)
+- [Exact quotation bindings](ZH-QUOTE-BINDINGS-001.json)
+- [Independent bilingual and standalone Chinese review](ZH-REVIEW-001.json)
