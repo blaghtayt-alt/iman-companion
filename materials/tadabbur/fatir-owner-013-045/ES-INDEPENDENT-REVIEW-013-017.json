@@ -1,0 +1,1012 @@
+{
+  "language": "Spanish (Latin America)",
+  "scope": "Fāṭir 35:13–17; owner-supplied 35:13–45 source sections, commentary and bounded source excerpts; private review for a source-only GitHub decision.",
+  "reviewer": "Independent final source and Spanish reader review, /root/final_es_first; distinct from /root/fatir_es_review and the Spanish author.",
+  "date": "2026-12-10",
+  "controllingArabic": {
+    "sha256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713"
+  },
+  "quoteIndex": {
+    "sha256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd"
+  },
+  "sourceBankSHA256": "57051344da5672fbab0cd017e93454b1338f3578d613251c9e9baaedf8af58c1",
+  "editions": {
+    "Noor": {
+      "sha256": "6675fe79f9f65ef5dd49a1f038c2f05f722f93f28c251c70605c60651d0666ed",
+      "edition": "QuranEnc Spanish, Latin America; spanish_montada_latin v1.0.1-csv.1"
+    },
+    "Garcia": {
+      "sha256": "c44b0eb1da043301b77891bc3b53a6da4a8e2ba5bf365a384423ec4b0a933da5",
+      "edition": "QuranEnc, Isa García; spanish_garcia v1.0.2-csv.1"
+    },
+    "HadeethEnc": {
+      "sha256": "0891849b88babecd6e4fb6c51b50702ff05f139f95d2a53fc6a926951022cff1",
+      "edition": "HadeethEnc Spanish v1.23.0, 22 June 2026"
+    },
+    "Colombo": {
+      "work": "Sahih Muslim by Imam Muslim ibn al-Hajjaj",
+      "translator": "Abdu Rahman Colombo al-Yerrahi; preface says based initially on Abdul Hamid Siddiqi English version and compared with Arabic.",
+      "publisher": "Oficina de Cultura y Difusión Islámica, Argentina",
+      "url": "https://d1.islamhouse.com/data/es/ih_books/parts/Sahih_Muslim/es_02_Los_funerales_en_el_Islam.pdf",
+      "pdf": {
+        "bytes": 50830963,
+        "sha256": "288d066f2ec52d3f6178bc2596ad8434c1d9b29dfafd80bb2af07ecdfe02fe8a"
+      },
+      "projection": {
+        "sha256": "8d44643f4aac6faa1ce9601547560fa09bb989bd5dba2ef5d71a2815baec7626"
+      },
+      "pageBase": 1,
+      "projectionNorm": "Collapse whitespace and strip outside text; printed words and accents retained."
+    },
+    "Hisnul": {
+      "work": "La Fortaleza del Musulmán, Saʿīd ibn ʿAlī ibn Wahf al-Qaḥṭānī",
+      "translator": "Álvaro Hernández Hernández",
+      "pdf": {
+        "sha256": "b186938d15fd61a4f1be3a306338f728204a2ca60eba58b2254bada80d2f98ff"
+      },
+      "pageText": {
+        "sha256": "b9c5d34c2d4b83028597d30052dbc3eb4bd14b923ea73222cae84c07d03b9767"
+      },
+      "sourceFit": {
+        "sha256": "ec645acb8bd6161e9acd61151f83ca49d78086faf383dfc68c57cd16d4b4f9f0"
+      }
+    }
+  },
+  "earlierPublishedReferenceHashesReplayed": [
+    {
+      "commit": "9628b35b8bad92f331fb357d5722dfffc26c58cf",
+      "path": "materials/tadabbur/fatir-owner-final-003-009/reader-es.md",
+      "sha256": "95f4ec00b4daca7c0d8f88fc56d4f79a18ff5b78f27da4c99beb5a071532effb"
+    },
+    {
+      "commit": "9628b35b8bad92f331fb357d5722dfffc26c58cf",
+      "path": "materials/tadabbur/fatir-owner-final-012/es-bindings.json",
+      "sha256": "2fa049fb605262dc477ae51291dac232fcc458d8fed7f9b40460b2b77440ecd4"
+    }
+  ],
+  "priorProjectProvenance": "The older private Spanish draft is not a final edition. Its use is limited to locating passages. The decisive test was the new Arabic and exact authoritative edition wording.",
+  "verses": [
+    {
+      "verse": "35:13",
+      "privateInput": "ES-CANDIDATE-013.md",
+      "privateInputSHA256": "cde9d2fd10e626f40ae6893d7c000d82077eda340d3ea9f3216b91a69c52aa60",
+      "privateInputReview": "ES-PRIVATE-SOURCE-REVIEW-013.json",
+      "privateInputReviewSHA256": "b3247c4c62bfc5bd82e91aff553d5b9509b1481577b68a2cc0c85c915175b7de",
+      "reviewedFinal": "ES-FINAL-013.md",
+      "reviewedFinalSHA256": "f4143f9b7b4dd90a10604d5329fb46bc35a2e836e8738c5749b91bb8b76b4f58",
+      "arabicMeaningReview": "AGREE",
+      "monolingualSpanishReread": "The contrasts in 1–3 and the extended brick/collective-reform analogy in 4 read clearly in Spanish. Naming the sun in paragraph 6 resolves the antecedent; the final contrast and question cohere. Source notes separate the Heraclius witness and the long publisher footnote from the commentary.",
+      "paragraphs": [
+        {
+          "paragraph": 1,
+          "arabicSHA256": "4bc2479132516016871403f163a3f3aba438d5ad9687f2c3aec63c2bb4cd6a43",
+          "finalSpanishSHA256": "d817c1e2f3146b21758069a3a38902f8dcd625d1a8b612c4d7e79adf3c6eef36",
+          "fidelityDecision": "AGREE",
+          "review": "The night and day lengthen reciprocally, human beings cannot alter the order, and the narrator comments after Abraham speaks."
+        },
+        {
+          "paragraph": 2,
+          "arabicSHA256": "4bee5b5059a273b31066bacaca5de4bc655b0207c2223e168dabf96739fe1bb0",
+          "finalSpanishSHA256": "1aad1ea2252be4a0a8de3c5302bdf1b7c460c49d1f92d5ab7c6cf5b6f84c0dd7",
+          "fidelityDecision": "AGREE",
+          "review": "The analogy concerns changes in the fortunes of the people of truth and of falsehood. The alternating victories are reported by Abu Sufyan; Heraclius draws the conclusion, and certitude is independent of military success."
+        },
+        {
+          "paragraph": 3,
+          "arabicSHA256": "2852608370f6db2dae6e716f409ae50659dbf02969b54589906d89e7f10aeaee",
+          "finalSpanishSHA256": "a3bdd53b9c176d2d63684041561b90c9bc2aeae86109b9e77b46430cab95067e",
+          "fidelityDecision": "AGREE",
+          "review": "The gradual transition illustrates changes in societies across generations, including accumulating errors and intergenerational repair."
+        },
+        {
+          "paragraph": 4,
+          "arabicSHA256": "76ae263ce9bbe7d3c94e434a5916ed0c483e01e0059b2166279b7882d45fb1ca",
+          "finalSpanishSHA256": "620f27c96645fdf1b9b2fc63df8c49f38b8ee443e24a23cd0d01f4b951542b5e",
+          "fidelityDecision": "AGREE",
+          "review": "The house and last brick introduce complementary contributions to reform, the risk of passivity and self-conceit, and work completed by successors."
+        },
+        {
+          "paragraph": 5,
+          "arabicSHA256": "67c3d3cd41671c7edc15f1e2473a0541ee93f4fe6deb0e3b03221315086dadf6",
+          "finalSpanishSHA256": "dc30d6fca6a3d24fa704cb225090b2689cc524f8cfa3e5f383f0f94aaf85d438",
+          "fidelityDecision": "AGREE",
+          "review": "The computable movements of the sun and moon remain subject to Allah; the account of the sun belongs to the unseen without an assertion about how."
+        },
+        {
+          "paragraph": 6,
+          "arabicSHA256": "593eea3afa81684e0791f85bb21d1fe4a0e7283bacfba7aeaf4433b00f887db2",
+          "finalSpanishSHA256": "0488aedcf67401555a4833416816b729217a23343af8d87b0e2f145ab7aff7e9",
+          "fidelityDecision": "AGREE",
+          "review": "The earlier prophet addresses the sun at the afternoon prayer, invokes Allah to hold it back, and the cave account illustrates the same point about governing the heavens and providing for God’s servants."
+        },
+        {
+          "paragraph": 7,
+          "arabicSHA256": "eec9d0ebb10120bbe34e358615fb06cedaacbf7c336876f6d792ea829641789b",
+          "finalSpanishSHA256": "ae1531e482d2d13a62810543c6c4faa63a069c177a8e311963ea683bd0c5beb9",
+          "fidelityDecision": "AGREE",
+          "review": "The membrane belongs to the date stone, and the contrast is with the subjection of sun and moon; the appeal to the sole owner of all is preserved."
+        }
+      ],
+      "publishedOrOtherMarkedPassages": [
+        {
+          "id": "Q13-01",
+          "paragraph": 1,
+          "arabicRange": [
+            111,
+            178
+          ],
+          "arabicSHA256": "22fca87bc2958dc3c5a57a8da72c8b469c5bfc6c526f7548946ed06860fadfe8",
+          "displaySHA256": "5d2072e130858a32de60adb2414a8f3f5cb9de685b7b7616321547b56e407465",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q13-02",
+          "paragraph": 1,
+          "arabicRange": [
+            391,
+            497
+          ],
+          "arabicSHA256": "dc144858e715cef325ebcea810f92b9baf176ba7eba9b71580d1028b4e62bc91",
+          "displaySHA256": "878d5480563989d1d8b30b5a858957bb18665505ded480d477af7474cce2e223",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q13-03",
+          "paragraph": 2,
+          "arabicRange": [
+            147,
+            196
+          ],
+          "arabicSHA256": "899be2b6bf8a224048e28e2c10a15fa9695d8b5b563e3386eb3c35380a137e05",
+          "displaySHA256": "8ad62acf8bf9479d48dfcf4456a2233272d0d5c60d135efbc44d5bb4dc645cfe",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S13-01",
+          "paragraph": 2,
+          "arabicRange": [
+            333,
+            371
+          ],
+          "arabicSHA256": "25a32440b0e79981bcc5c695d34a2109052fd155199b87f4f121715b30b05a20",
+          "displaySHA256": "ae5f935401b81c02034728e774ef2a63c2f481aca4b1d2a2cda7176504669b38",
+          "sourceVerification": "published Colombo PDF: independently extracted printed page 1041, item 4380; also checked normalized reference offsets",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S13-02",
+          "paragraph": 4,
+          "arabicRange": [
+            185,
+            215
+          ],
+          "arabicSHA256": "145effe0399dbb0a4e0ba0673c34559e7a54d60f526f756260d3dabec6deba5d",
+          "displaySHA256": "78707a8b38564131c38ddc1992cdc6238d0864300b2905cf23230547855ad45a",
+          "sourceVerification": "published Colombo PDF: independently extracted printed page 1323, item 5675; also checked normalized reference offsets",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q13-04",
+          "paragraph": 5,
+          "arabicRange": [
+            15,
+            78
+          ],
+          "arabicSHA256": "acaab668126d803b4606894bf477a4cdb0ad3c334a74904adbc7712635960467",
+          "displaySHA256": "74c43fde0decc1389c5476e84b853c75ac9bbb3f090fcf34e75383d983ef43fc",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S13-03",
+          "paragraph": 6,
+          "arabicRange": [
+            107,
+            128
+          ],
+          "arabicSHA256": "50026b2bd2883a87a970ee94d1d160ef485c08975ec9c491b04ddd3cf93c1230",
+          "displaySHA256": "62c2ec41c48f5a56f7332a2f666c82b4862efdab723c43ef8c49895acfaf44c9",
+          "sourceVerification": "published paired HadeethEnc row 3288, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q13-05",
+          "paragraph": 6,
+          "arabicRange": [
+            357,
+            479
+          ],
+          "arabicSHA256": "7ca002e05d70d332fdcee8881cf882e5be214f909b82e267e93f4ca66b3ba82b",
+          "displaySHA256": "06b0a2c4fbdb7bacb41b1794bbaf416fd4bc727d1ffee9393dfb29543a3488b0",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q13-06",
+          "paragraph": 7,
+          "arabicRange": [
+            59,
+            167
+          ],
+          "arabicSHA256": "d51244e944db10cd34b5e34e866a5586147dc5d52f61af5d23a034609f195e4d",
+          "displaySHA256": "557ec271c2f14062a9bbb1323fa4b6228129c336a3b11e9b5dadb3f93cb0be1a",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        }
+      ],
+      "decisionsOnEarlierProposedChanges": [
+        {
+          "paragraph": 6,
+          "before": "Después pidió a Al-lah que lo detuviera para ellos",
+          "after": "Después pidió a Al-lah que detuviera el sol para ellos",
+          "reason": "Explicit object in the sentence after quoted speech.",
+          "formalVerdict": "AGREE",
+          "independentReason": "The earlier prophet addresses the sun at the afternoon prayer, invokes Allah to hold it back, and the cave account illustrates the same point about governing the heavens and providing for God’s servants."
+        },
+        {
+          "paragraph": 7,
+          "before": "Pensemos en la grandeza de haber puesto el sol y la luna a Su servicio y en lo diminuta que es esa membrana.",
+          "after": "Pensemos en el contraste entre la grandeza de someter el sol y la luna a la voluntad de Al-lah y la pequeñez de esa membrana.",
+          "reason": "The owner contrasts subjection of the sun and moon with the small membrane and does not say God needs their service.",
+          "formalVerdict": "AGREE",
+          "independentReason": "The membrane belongs to the date stone, and the contrast is with the subjection of sun and moon; the appeal to the sole owner of all is preserved."
+        }
+      ],
+      "externalPunctuationCorrections": [
+        {
+          "paragraph": 5,
+          "priorContext": "la luna. Ambos siguen una órbita hasta una fecha fijada.﴾. El sol y la luna se m",
+          "finalContext": "la luna. Ambos siguen una órbita hasta una fecha fijada.﴾ El sol y la luna se m",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        },
+        {
+          "paragraph": 6,
+          "priorContext": " obedeces a unos mandatos y yo obedezco a unos mandatos.». Después pidió a Al-la",
+          "finalContext": " obedeces a unos mandatos y yo obedezco a unos mandatos.» Después pidió a Al-la",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        },
+        {
+          "paragraph": 7,
+          "priorContext": "siquiera el fino pellejo que envuelve un hueso de dátil.﴾. El qiṭmīr es la fina ",
+          "finalContext": "siquiera el fino pellejo que envuelve un hueso de dátil.﴾ El qiṭmīr es la fina ",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        }
+      ],
+      "scope": "Reviewed resulting bytes against Arabic, sourced quotations and target-language flow. Controller to independently record agreement on the outer punctuation adjustments introduced by this final review."
+    },
+    {
+      "verse": "35:14",
+      "privateInput": "ES-CANDIDATE-014.md",
+      "privateInputSHA256": "8baf1baf8f0c45fe071ae29fc34c57214692fe9dfcfa94a17d62bc800cea60c2",
+      "privateInputReview": "ES-PRIVATE-SOURCE-REVIEW-014.json",
+      "privateInputReviewSHA256": "502df4c5aa784c230f8e2826b069402123d7136c19b495ac9ba5e49d0a314f38",
+      "reviewedFinal": "ES-FINAL-014.md",
+      "reviewedFinalSHA256": "3205d70335a564ee04bbcdd7ebccac849129ca031648ccbc1f8ae481633ed9ca",
+      "arabicMeaningReview": "AGREE",
+      "monolingualSpanishReread": "The two successive qualifications on seeking help are clear, the deictic link to Jesús is intact, and the closing warning about inherited beliefs reads naturally. The broken-off interrogative at 35:8 is explicitly marked as an excerpt; the lengthy commentary in the notes is publisher-labelled.",
+      "paragraphs": [
+        {
+          "paragraph": 1,
+          "arabicSHA256": "ea48ad70a435cca908aa5bd39e58101771bc9450ea0fc033748ce4c70db07a70",
+          "finalSpanishSHA256": "2850176d21e6a55cdba30458be8658dfd826684adc22a84e211f9f45e0627dcb",
+          "fidelityDecision": "AGREE",
+          "review": "Distinguishes asking for the exclusively divine from requesting ordinary human help: hearing does not imply capacity to rescue, and love for righteous people does not confer divine attributes."
+        },
+        {
+          "paragraph": 2,
+          "arabicSHA256": "b23575b0128c460d0d1e30253b176b25fdcfcd93bd31e757640c81eabd704fef",
+          "finalSpanishSHA256": "c8ced7382a5c27d558ea6dcd2f59b9504a2ed4ae2f1d2c969de661e9775bd488",
+          "fidelityDecision": "AGREE",
+          "review": "Other objects of worship disclaim the worship on Judgment Day; the question and answer at 5:116 retain Jesus as addressee then speaker and both invocations of peace."
+        },
+        {
+          "paragraph": 3,
+          "arabicSHA256": "e22726f458a6610d3354c97492b8566fe73b959a59c9990001827fd29512a9bf",
+          "finalSpanishSHA256": "6825702faae17b886428e24b6036927ab60cb1bf15812e959a4e2d24fd78930f",
+          "fidelityDecision": "AGREE",
+          "review": "The partial passage at 35:8 is marked, the unevaluated report concerning Umar and the monk stays attributed, and the author declines to decide an individual’s fate."
+        },
+        {
+          "paragraph": 4,
+          "arabicSHA256": "c70d884188443c261fcdd27bb79c1ce3e3f52320d8ee0068ac945f0a1e3419de",
+          "finalSpanishSHA256": "b753e18e95dd0071a12607bbc5c8408e5af2657b828c3b7fbe9488ae48a3f8a4",
+          "fidelityDecision": "AGREE",
+          "review": "Human experience comes through trial and error, whereas divine knowledge precedes events; inherited beliefs and wishes must not take precedence."
+        }
+      ],
+      "publishedOrOtherMarkedPassages": [
+        {
+          "id": "Q14-01",
+          "paragraph": 1,
+          "arabicRange": [
+            109,
+            192
+          ],
+          "arabicSHA256": "86a50bfee412feda24f5913b748de20139c3e86ee25fba51dea2d0691ad131b3",
+          "displaySHA256": "5c05f53c09fdbecbbe689949017b319404dfe9740149cfcb2162579513a1d9ba",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q14-02",
+          "paragraph": 2,
+          "arabicRange": [
+            123,
+            169
+          ],
+          "arabicSHA256": "e6fe5166efaca9f19a4bea5aae1e43bac9a8c6af0fdd8fb9eeacf5bc246e5f47",
+          "displaySHA256": "d80c17cbb0f9dde3f3b08d9cce6fbec06896fa121100c63b0f1d118b0bf11ef3",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q14-03",
+          "paragraph": 2,
+          "arabicRange": [
+            358,
+            437
+          ],
+          "arabicSHA256": "02dd25f5dad39427b26d6554a1f9aae9b902d4086835afb962e952337647201a",
+          "displaySHA256": "37b1cba841f3d8173c4c543510109ad4327e27cbae5b31b8e5597592e9dcfda4",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q14-04",
+          "paragraph": 2,
+          "arabicRange": [
+            465,
+            528
+          ],
+          "arabicSHA256": "0f95e033a59e8e378a1bb54336aece4541ca9ba3c27d7f538d19a6ad563d3f13",
+          "displaySHA256": "9f1ce0f7374723860140f0b4fa99e9bd4980cb5fb563681dab7587c10b869c0d",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q14-05",
+          "paragraph": 3,
+          "arabicRange": [
+            36,
+            88
+          ],
+          "arabicSHA256": "6f81c0bfa419d8bfdd84f9472b0225b1f17091a0589e1bfa8bd401a840fea19d",
+          "displaySHA256": "be5b0b1fc9568b6f347512b50e54e3240fea729e392607eb265b3bc5ac50d109",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q14-06",
+          "paragraph": 3,
+          "arabicRange": [
+            198,
+            245
+          ],
+          "arabicSHA256": "e64e9e9e397b02457e45a1614b90d32b91cb4bbf23a767b91a154c3ceff16ef1",
+          "displaySHA256": "563d5e7c3939f36e59a38a125c5d1e1a742eed326e0920944ef4e59b2380bc8d",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q14-07",
+          "paragraph": 4,
+          "arabicRange": [
+            140,
+            172
+          ],
+          "arabicSHA256": "f4eb397ae7784e55ae7a88232fb1c476a74d89d89022c4e2735782bf92841d07",
+          "displaySHA256": "4bca380050b5859e606c0e5585f5b406e6503216075ebd5ff1e815ec2c5299bf",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        }
+      ],
+      "decisionsOnEarlierProposedChanges": [
+        {
+          "paragraph": 2,
+          "before": "Jesús responde:",
+          "after": "Jesús, la paz sea con él, responde:",
+          "reason": "Restore the source’s second explicit blessing.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Other objects of worship disclaim the worship on Judgment Day; the question and answer at 5:116 retain Jesus as addressee then speaker and both invocations of peace."
+        },
+        {
+          "paragraph": 4,
+          "before": "para que no descubra su error de creencia cuando ya haya perdido la oportunidad de rectificarlo",
+          "after": "para que no descubra que su creencia era errónea cuando ya sea tarde para rectificar",
+          "reason": "More idiomatic statement of the same error and opportunity for return.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Human experience comes through trial and error, whereas divine knowledge precedes events; inherited beliefs and wishes must not take precedence."
+        }
+      ],
+      "externalPunctuationCorrections": [
+        {
+          "paragraph": 1,
+          "priorContext": "oyen su invocación, pero si oyeran no podrían responder.﴾. Algunas de esas cosas",
+          "finalContext": "oyen su invocación, pero si oyeran no podrían responder.﴾ Algunas de esas cosas",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        },
+        {
+          "paragraph": 4,
+          "priorContext": "o Dios, quien todo lo sabe detallada y perfectamente[1].﴾. Una persona puede adq",
+          "finalContext": "o Dios, quien todo lo sabe detallada y perfectamente[1].﴾ Una persona puede adq",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        }
+      ],
+      "scope": "Reviewed resulting bytes against Arabic, sourced quotations and target-language flow. Controller to independently record agreement on the outer punctuation adjustments introduced by this final review."
+    },
+    {
+      "verse": "35:15",
+      "privateInput": "ES-CANDIDATE-015.md",
+      "privateInputSHA256": "fe17846825bd391e530131f6fd0a8c8667f0e0287749d2d1b5310ef208ba6aba",
+      "privateInputReview": "ES-PRIVATE-SOURCE-REVIEW-015.json",
+      "privateInputReviewSHA256": "3d1f857bb67925015eed85fccb403f0f8377f24ff8f765372034a32adb3028ec",
+      "reviewedFinal": "ES-FINAL-015.md",
+      "reviewedFinalSHA256": "7deec2ec1075636c7971b7ae7f229ebe84b36374232b6fdbdefe8db10871c260",
+      "arabicMeaningReview": "AGREE",
+      "monolingualSpanishReread": "The two Arabic forms are immediately explained in Spanish; successive examples and the return to dependence are easy to follow. Published spelling and spacing, the theological names and the brief citations have been kept distinct from the author’s idiomatic exposition.",
+      "paragraphs": [
+        {
+          "paragraph": 1,
+          "arabicSHA256": "b395770bbf89092a52306c3d858231936ebcb0a13bd8815199e15d5a7cf53d70",
+          "finalSpanishSHA256": "2e7fbc6b959e19afaf9a23ce5f803e394514b64945a83c063c15b568b2b69c6d",
+          "fidelityDecision": "AGREE",
+          "review": "Preserves the third call, both earlier reminders, the imagined indefinite form as an authorial example and the genuine definite Qur’anic form, explaining its two interpretive functions."
+        },
+        {
+          "paragraph": 2,
+          "arabicSHA256": "4f9a4dd8a0f801a7b67083f671acafebdcd84d8d2dc57ea546f06d52a852bd32",
+          "finalSpanishSHA256": "eebec874d739e811a76ce7daffce717e676b7def41d16350e333a10cde8bdf66",
+          "fidelityDecision": "AGREE",
+          "review": "Material comfort cannot buy sleep, even with sufficient money, and breath and every stage of life depend on Allah."
+        },
+        {
+          "paragraph": 3,
+          "arabicSHA256": "0068846029f1030e87f5fd7df37d8fd5575fba6678eaf3c46a0b52e70ab4254e",
+          "finalSpanishSHA256": "a54ba775af78061385941ec3e6fede8f83b6fbfbe9c48b2eb4a0f59bc2e5b28c",
+          "fidelityDecision": "AGREE",
+          "review": "Retains the specified night and morning supplications, the introductory prayer, both calls of the muezzin and the distinct reply; the explanatory gloss is kept apart from the hadith."
+        },
+        {
+          "paragraph": 4,
+          "arabicSHA256": "0846b8297adbeadd04e03091ff1c5d03f27715062e7da42d89346085c1e4a35b",
+          "finalSpanishSHA256": "5c58ea4499839f71c93f98eb73b5d07cee6a66b1c65ac5b6d626bc0ff422c00f",
+          "fidelityDecision": "AGREE",
+          "review": "The worshipper works, buys food and prays after eating from conviction as well as humility; creation, enabling and means to obtain provision are all retained."
+        },
+        {
+          "paragraph": 5,
+          "arabicSHA256": "69739938b164558dd34ccb8d117a6dfd3bb5fd40dd1d93f40a44d3ed1b8b5857",
+          "finalSpanishSHA256": "13a636616b6c48f5b0ff658f66769849d05d219784af5b78e88b4c70eeb83b29",
+          "fidelityDecision": "AGREE",
+          "review": "The illusion of independence is distinguished from its reality; both citations and the repeated 96:7 clause remain."
+        },
+        {
+          "paragraph": 6,
+          "arabicSHA256": "b699404627a77a1412d8cb40d54c8b0daf2b22048342216537d113a15561a92c",
+          "finalSpanishSHA256": "ced7ebe956ee223742a89f34edbb0544e4991f5b949f131bb5827f58645b30b5",
+          "fidelityDecision": "AGREE",
+          "review": "Dependence and divine self-sufficiency are linked; seventy thousand enter the House each day and do not return; an angel prostrates in every space of four fingers."
+        },
+        {
+          "paragraph": 7,
+          "arabicSHA256": "0e6a1dc578eefa3a482847d5c001b93e3b0a21ee7052a58c4a908fb7cf861392",
+          "finalSpanishSHA256": "9f712be1a50cec8a77b3d0aa8e0a93ab186c47e74d65e3f26c2aab5386f00103",
+          "fidelityDecision": "AGREE",
+          "review": "Distinguishes the limits of the individual’s resources from Allah’s governance; increased hope and reliance both survive."
+        },
+        {
+          "paragraph": 8,
+          "arabicSHA256": "dd7efc0dc1ff079db5b167d2367942d81d0f8c66988ff1236cd6ce825501728b",
+          "finalSpanishSHA256": "dd39f78f22cbab05b1bd2919808c794b574b1fc6683a16a73214551c1d8f390a",
+          "fidelityDecision": "AGREE",
+          "review": "Both divine names appear in source order when discussing their position, the second sense remains an attributed reading, and the two units of prayer, their acceptance and multiplied reward are distinct."
+        },
+        {
+          "paragraph": 9,
+          "arabicSHA256": "b97ec89aa672a1f3674858577058ce23bb2462d92ec03067186a92a9bd1c2531",
+          "finalSpanishSHA256": "1f57eef0cd3ff4032bd7e50b29621f71e1797d607b49d95dbfe7f89ba0f60a50",
+          "fidelityDecision": "AGREE",
+          "review": "The small gift to the wealthy king is expressly an analogy; divine help in attaining obedience precedes asking Allah to accept it."
+        }
+      ],
+      "publishedOrOtherMarkedPassages": [
+        {
+          "id": "Q15-01",
+          "paragraph": 1,
+          "arabicRange": [
+            140,
+            197
+          ],
+          "arabicSHA256": "f9e64f628aafa998607f10de5cb4287f6797f7a8d12d59dbe7d2ff5877a4a866",
+          "displaySHA256": "8ae71549391a9467a6694698ff43e13690c53f0a266ac070a6809bc479124594",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-01",
+          "paragraph": 1,
+          "arabicRange": [
+            209,
+            228
+          ],
+          "arabicSHA256": "ef4e8871c0b436421e56b1fc78fadcde47742f15e3a21538363e5f1bec03dd83",
+          "displaySHA256": "330bc52b1b42fc91a0eb2eaf8edee47c756387bbcf6a5957ff110b7f33705a2c",
+          "sourceVerification": "authorial hypothetical; displayed separately from the verse (Arabic phrase plus direct Spanish gloss)",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-02",
+          "paragraph": 1,
+          "arabicRange": [
+            239,
+            274
+          ],
+          "arabicSHA256": "b972f444dd70282af49e5b198f8b1b5c1d93855633d88258945ebb17ced6410b",
+          "displaySHA256": "c595817e5ff966bdf100e81b24d425c5bf8a1b23eee8d45f839dd5a798731c2b",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-03",
+          "paragraph": 1,
+          "arabicRange": [
+            295,
+            307
+          ],
+          "arabicSHA256": "17d99ff050113d797c2c71d4bb68868a82b55ae38fc1611ac57ae15851037664",
+          "displaySHA256": "d2690adb69229de8d9de67da2bb365632d74dc355873b8238275e76f75ff88d2",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-02",
+          "paragraph": 3,
+          "arabicRange": [
+            93,
+            122
+          ],
+          "arabicSHA256": "b9ff4bbc48ddd62ea887f23ebde7cdb0bf726c3b53ade8ea9cd02ad87199a89d",
+          "displaySHA256": "04469b85b8ffda94f6999988565cd90d11411e10b975624b6b85841af1e750d3",
+          "sourceVerification": "published paired HadeethEnc row 6034, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-03",
+          "paragraph": 3,
+          "arabicRange": [
+            171,
+            215
+          ],
+          "arabicSHA256": "a4498a7209e53778345d406e62214e5814ed318eca06a37d597699d1ffbf37fa",
+          "displaySHA256": "80a20b6951c3a6ff487d107452028a1c9265c09c9143d7c9b64a7eacb2b1b17c",
+          "sourceVerification": "published paired HadeethEnc row 5490, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-04",
+          "paragraph": 3,
+          "arabicRange": [
+            272,
+            284
+          ],
+          "arabicSHA256": "5d347447b6b6461f5813210fdf6f9eab5b00176a64e5d0ae6e4b436b21d178c1",
+          "displaySHA256": "5b5499dbfb7bf45935c5a0c8c0e83ff0d5cc3d429a6fa2c0db4fae7f77d64f6f",
+          "sourceVerification": "published paired HadeethEnc row 8280, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-05",
+          "paragraph": 3,
+          "arabicRange": [
+            360,
+            388
+          ],
+          "arabicSHA256": "2d86a1878d0e735e473854ceac36741c9f83b490bb7b8dde61600e89ed7a6f5d",
+          "displaySHA256": "6dd6314358a8ab4a27b05a9c380b85d4f501bfb85b0114e95138f0ff746aab96",
+          "sourceVerification": "published paired HadeethEnc row 3530, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-06",
+          "paragraph": 3,
+          "arabicRange": [
+            398,
+            422
+          ],
+          "arabicSHA256": "f8df0111b294e4a3663008b344099301277ea7a0e29ddba8e49626acbc28d254",
+          "displaySHA256": "a108648778f8b9a08457c642d191ef3d933b761418e48189681cf677560fadc5",
+          "sourceVerification": "published Colombo PDF: independently extracted printed page 244, item 748; also checked normalized reference offsets",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-07",
+          "paragraph": 4,
+          "arabicRange": [
+            85,
+            141
+          ],
+          "arabicSHA256": "e468018cb6347e7991a5d648d159214fba01ca3ec80c0073e3da99bf59f3895d",
+          "displaySHA256": "68eeb64c224cf697a598f854a72280c611fbced19fa5728a3cd567fd52465fa5",
+          "sourceVerification": "published Hisnul PDF: independently extracted printed page 30, item 172; also checked normalized reference offsets",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-04",
+          "paragraph": 5,
+          "arabicRange": [
+            150,
+            211
+          ],
+          "arabicSHA256": "c82469fb7fc9e19f816c6996177d955e45df02cb3124ed7043f74bec4182ae9a",
+          "displaySHA256": "aa50cee6ed3808b070c74d0e33913de3c0f0c2773cd2d68ca58974ff72cb92bb",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-05",
+          "paragraph": 5,
+          "arabicRange": [
+            258,
+            280
+          ],
+          "arabicSHA256": "5056baa3ebdfafdc6e635b0590b36c176d0c53492d1daf7ef0e8c2928d791a2e",
+          "displaySHA256": "d902c1ae2471bd7d6ce8e66d2e786a16638d105c9a069e9c294a7210af5f0b55",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-06",
+          "paragraph": 6,
+          "arabicRange": [
+            38,
+            74
+          ],
+          "arabicSHA256": "3b1b43b7d9d9e9c3d76d471cba494d413afd03b15fba05241d5d8f8846f79a83",
+          "displaySHA256": "f1a176b05d003cc420f13fc546f31340455705bb9f11a776ce3184d4454e21ef",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S15-08",
+          "paragraph": 6,
+          "arabicRange": [
+            425,
+            479
+          ],
+          "arabicSHA256": "01540f91c8c24337835d3d06fd2204161071ec95e52821185a96cade0c814325",
+          "displaySHA256": "b75189aa80ae86c7e934a4d979dada5c98000cd7f2be8660f58ca03f8be3aaca",
+          "sourceVerification": "published paired HadeethEnc row 3265, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-07",
+          "paragraph": 8,
+          "arabicRange": [
+            15,
+            25
+          ],
+          "arabicSHA256": "138b917e7f85efdb2901382fc8fc14522ccf1d27830ad11935e4444cda162666",
+          "displaySHA256": "0575c9a30f97b8b654ff5e5a4b0b21019bb5e501983e10af6635be67fdeac76e",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q15-08",
+          "paragraph": 8,
+          "arabicRange": [
+            37,
+            47
+          ],
+          "arabicSHA256": "8ac8f69c0370ff2d34bc33a077b2c3c71601b7a6d0409e84a8683cff88f04d38",
+          "displaySHA256": "d432f92c76c35d80ff01f2278dbbcf0e7dc4eee495e89284c3fed95e5b505f97",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        }
+      ],
+      "decisionsOnEarlierProposedChanges": [
+        {
+          "paragraph": 1,
+          "before": "En árabe no dice simplemente {{S15-01}} («ustedes necesitan de Al-lah»), sino {{Q15-02}}.",
+          "after": "En árabe no dice simplemente {{S15-01}} («ustedes necesitan de Dios»), sino أَنْتُمُ الْفُقَرَاءُ إِلَى اللَّهِ ({{Q15-02}}).",
+          "reason": "Show indefinite/definite Arabic forms and denote the author's paraphrase outside Qur’anic quotation.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Preserves the third call, both earlier reminders, the imagined indefinite form as an authorial example and the genuine definite Qur’anic form, explaining its two interpretive functions."
+        },
+        {
+          "paragraph": 2,
+          "before": "Puede tener dinero para comprar una cama cómoda, pero no para comprar un sueño tranquilo.",
+          "after": "Puede tener dinero para comprar una cama cómoda, pero con ese dinero no puede comprar un sueño tranquilo.",
+          "reason": "The Arabic denies that sleep can be bought with the money, not that the sum is insufficient.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Material comfort cannot buy sleep, even with sufficient money, and breath and every stage of life depend on Allah."
+        },
+        {
+          "paragraph": 8,
+          "before": "Una persona puede ser rica, pero avara y sin beneficiar a nadie con sus bienes.",
+          "after": "Una persona puede ser rica y, por avaricia, no beneficiar a nadie con sus bienes.",
+          "reason": "Natural coordination of richness, miserliness and lack of benefit.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Both divine names appear in source order when discussing their position, the second sense remains an attributed reading, and the two units of prayer, their acceptance and multiplied reward are distinct."
+        }
+      ],
+      "externalPunctuationCorrections": [
+        {
+          "paragraph": 5,
+          "priorContext": "lto autosuficiente, sino ﴿cuando se cree autosuficiente.﴾. El poder, el dinero y",
+          "finalContext": "lto autosuficiente, sino ﴿cuando se cree autosuficiente.﴾ El poder, el dinero y",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        },
+        {
+          "paragraph": 6,
+          "priorContext": "l no necesita nada de nadie y es digno de toda alabanza.﴾. Que el siervo reconoz",
+          "finalContext": "l no necesita nada de nadie y es digno de toda alabanza.﴾ Que el siervo reconoz",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        }
+      ],
+      "scope": "Reviewed resulting bytes against Arabic, sourced quotations and target-language flow. Controller to independently record agreement on the outer punctuation adjustments introduced by this final review."
+    },
+    {
+      "verse": "35:16",
+      "privateInput": "ES-CANDIDATE-016.md",
+      "privateInputSHA256": "ab3b103053fdefa2fb63c88a87349ede9cf23551aafc6392a9b07c428c9fe1ab",
+      "privateInputReview": "ES-PRIVATE-SOURCE-REVIEW-016.json",
+      "privateInputReviewSHA256": "f3e3ebe106245307eed4e31cfa012c86cbed5d2a34a6c6c85e7445c870a51344",
+      "reviewedFinal": "ES-FINAL-016.md",
+      "reviewedFinalSHA256": "4e1dcf336eddbb31906d262ea73f086d0a473891bc84dbba2143d8cf3e465fa6",
+      "arabicMeaningReview": "AGREE",
+      "monolingualSpanishReread": "The switch from a societal warning to individual guilt is clear. The Spanish distinguishes a visitor’s assertion from the narrator through en esencia and indirect tense, and separately labels its status in the note. The later contrast between a collective event and individual judgment reads naturally.",
+      "paragraphs": [
+        {
+          "paragraph": 1,
+          "arabicSHA256": "b5da7d8b93c53c08ae867ea94aeff7f3aac432c31c8bcb85ead681c34c15b558",
+          "finalSpanishSHA256": "4d1a4e5d37a279bf364379002c33bb30276c3f701e58a48f239956db9298486c",
+          "fidelityDecision": "AGREE",
+          "review": "God has no need of humankind; the warning concerns the delay and worldly station. Jesus is mentioned with the invocation of peace, and the two ranks remain distinct."
+        },
+        {
+          "paragraph": 2,
+          "arabicSHA256": "39abb1d7b9115b3b76bc91f270cd8a4723dd02f2340aab5def0ce42d66e820ee",
+          "finalSpanishSHA256": "a9445323689511500ca65d01bbecc42f3f89bc8623b19c2f771852f594bd9503",
+          "fidelityDecision": "AGREE",
+          "review": "Zainab asks the question and the Prophet gives the conditional reply. Public sexual indecency, the plague and previously unfamiliar ailments remain tied to Ibn Majah, and the grade is ascribed to al-Albani."
+        },
+        {
+          "paragraph": 3,
+          "arabicSHA256": "6f53f9a6b642027753f8809ff108e67dcac6c71b377ebcf23d448ee69d7fc936",
+          "finalSpanishSHA256": "677e48a0273f10add7aa2ad076fe4993a88e707941e067b0094ce35145952aec",
+          "fidelityDecision": "AGREE",
+          "review": "Some sins can cause calamity; no inference of personal guilt follows simply from affliction. Only one of Job’s two visitors makes the allegation. Both severity and duration are covered."
+        },
+        {
+          "paragraph": 4,
+          "arabicSHA256": "465a85c1b6cbb4516deb272ca16ad5667f914219e2129dfc160fba2ab5c28fbd",
+          "finalSpanishSHA256": "873d001518be228f0599377881498618d4cd30aaa756801467d870f042d5e570",
+          "fidelityDecision": "AGREE",
+          "review": "A shared earthly calamity does not determine each individual’s final accounting. The earth swallowing the army is explicit in the preceding prose, then all are judged on their intentions."
+        }
+      ],
+      "publishedOrOtherMarkedPassages": [
+        {
+          "id": "Q16-01",
+          "paragraph": 1,
+          "arabicRange": [
+            88,
+            138
+          ],
+          "arabicSHA256": "892d35ed2a2b23abce22079248a9ce96ce711f12cd5c27392a27fe08afbce543",
+          "displaySHA256": "c2eed42e194591a1c7f0b786e24fd4bf17574b525ca24c9520a4b749a415d3f7",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q16-02",
+          "paragraph": 1,
+          "arabicRange": [
+            418,
+            552
+          ],
+          "arabicSHA256": "11726e97ad39855b8f526275ac73deeb30fe5db3da96f8a6bc87452f43874c3e",
+          "displaySHA256": "1e0b36a5d1da85c99a11d24dbd3b2f847c61a4de298bab0f7bbea0a249b5f6be",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S16-01",
+          "paragraph": 2,
+          "arabicRange": [
+            144,
+            165
+          ],
+          "arabicSHA256": "942a6a711ee435d3f4eecde0fb3ea856ebfc6e4a6e672733233b4a73a82cd64a",
+          "displaySHA256": "e15e992aa0ef8b6cd21d161e289b5d7407a0cbd96f98601739ee93a4c2f4595f",
+          "sourceVerification": "published paired HadeethEnc row 3145, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S16-02",
+          "paragraph": 2,
+          "arabicRange": [
+            174,
+            192
+          ],
+          "arabicSHA256": "997acb753d6ba7d402f40c68288d363828540e49a36685239001ed6a8c36dc2b",
+          "displaySHA256": "acf946a45ca8e3e04e807bf1871a2d6909401fab5bf4bb32a9a2cafb6233c65f",
+          "sourceVerification": "published paired HadeethEnc row 3145, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S16-03",
+          "paragraph": 3,
+          "arabicRange": [
+            219,
+            263
+          ],
+          "arabicSHA256": "01f1c0318c2ac903903fee49592522ad084f113427b6eaea80e3ad6bdd47c4c9",
+          "displaySHA256": "a5d54ce352eca6cd3572af48641210a23301f88d4e395e155779ec11563449a8",
+          "sourceVerification": "Arabic Ibn Hibban 2898 checked at https://sunnah.com/urn/6629740; AGREE for indirect speech identifying one visitor; NEEDS_SOURCE only for any future direct published Spanish quotation",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "S16-04",
+          "paragraph": 4,
+          "arabicRange": [
+            165,
+            207
+          ],
+          "arabicSHA256": "6fdd92f85baa00f2b07a4627de0c0c29113c3cf7f9b13b0a857aa055dfa2d915",
+          "displaySHA256": "fd2fe4056821766da3f75ea0b1899e10e69525468808293929a0ee2b3baa5e1c",
+          "sourceVerification": "published paired HadeethEnc row 4812, exact Spanish field range and unchanged Arabic counterpart",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q16-03",
+          "paragraph": 4,
+          "arabicRange": [
+            318,
+            356
+          ],
+          "arabicSHA256": "9414813aba5d969783f83261f1ad9c480ef05335622ca14baf15c235b72e1764",
+          "displaySHA256": "14375cecbea8238548e18001c1c53e3d55ccc99df1bb36367deac95eb3d0b391",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        }
+      ],
+      "decisionsOnEarlierProposedChanges": [
+        {
+          "paragraph": 2,
+          "before": "Entre los pecados cuyas consecuencias advirtió el Profeta ﷺ cuando se extienden se cuentan la difusión de la indecencia sexual y su práctica abierta, seguidas por la propagación de la peste y de dolencias desconocidas por las generaciones anteriores",
+          "after": "El Profeta ﷺ advirtió de las consecuencias de que la indecencia sexual se extienda y se practique abiertamente: se propagan la peste y dolencias que las generaciones anteriores no conocieron",
+          "reason": "Attribute the warning and its consequences to the cited prophetic report.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Zainab asks the question and the Prophet gives the conditional reply. Public sexual indecency, the plague and previously unfamiliar ailments remain tied to Ibn Majah, and the grade is ascribed to al-Albani."
+        },
+        {
+          "paragraph": 3,
+          "before": "no significa que quien sufra una calamidad esté siendo castigado por un pecado suyo",
+          "after": "no significa que toda persona que sufra una calamidad esté siendo castigada por un pecado suyo",
+          "reason": "Make negation of the universal claim explicit.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Some sins can cause calamity; no inference of personal guilt follows simply from affliction. Only one of Job’s two visitors makes the allegation. Both severity and duration are covered."
+        },
+        {
+          "paragraph": 3,
+          "before": "Uno le dijo al otro: {{S16-03}}",
+          "after": "Uno le dijo al otro, en esencia, que {{S16-03}}",
+          "reason": "Use indirect speech, acknowledging the companion's accusation rather than claiming a verbatim Spanish witness.",
+          "formalVerdict": "AGREE",
+          "independentReason": "Some sins can cause calamity; no inference of personal guilt follows simply from affliction. Only one of Job’s two visitors makes the allegation. Both severity and duration are covered."
+        }
+      ],
+      "externalPunctuationCorrections": [
+        {
+          "paragraph": 1,
+          "priorContext": "s haría desaparecer y crearía a otros seres [creyentes].﴾. Quien la hizo existir",
+          "finalContext": "s haría desaparecer y crearía a otros seres [creyentes].﴾ Quien la hizo existir",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        }
+      ],
+      "scope": "Reviewed resulting bytes against Arabic, sourced quotations and target-language flow. Controller to independently record agreement on the outer punctuation adjustments introduced by this final review."
+    },
+    {
+      "verse": "35:17",
+      "privateInput": "ES-CANDIDATE-017.md",
+      "privateInputSHA256": "8179499c2cbb79e38a92db84a1084f9fb46166bff643087797d1b20689f36f49",
+      "privateInputReview": "ES-PRIVATE-SOURCE-REVIEW-017.json",
+      "privateInputReviewSHA256": "461676eb6c8c1ada6916bee37da890ddaa9272a43715b3a501b3642463347472",
+      "reviewedFinal": "ES-FINAL-017.md",
+      "reviewedFinalSHA256": "98298e49e79b8968cf217d02526e6821ea76f154173409c320926676e501b62d",
+      "arabicMeaningReview": "AGREE",
+      "monolingualSpanishReread": "The two paragraphs move from generations replacing each other to the meaning of forbearance; the subject of preservation and hope of pardon remain clear. The external double stop was the only punctuation change needed.",
+      "paragraphs": [
+        {
+          "paragraph": 1,
+          "arabicSHA256": "23fb46c97201ac1383c534775470488747314de9f718d0bdd7ac242a365f5503",
+          "finalSpanishSHA256": "17e2664448b161b6e8b54308529daa8545a0433a2a7aae3d69e0afe23e7748d8",
+          "fidelityDecision": "AGREE",
+          "review": "The replacement of people and whole nations is measured against human capacity, then the creation of heaven, earth and man from soil; past generations give the example."
+        },
+        {
+          "paragraph": 2,
+          "arabicSHA256": "fa14782d0981cb65e47ef67f4f2bdadb5948dd5f00869108def75cbbffe78f4e",
+          "finalSpanishSHA256": "c57073537ea77b91f6d99634e52278e8e803ec121f9422a0effa59dc1af8ebe8",
+          "fidelityDecision": "AGREE",
+          "review": "The continued existence of people despite their injustices illustrates forbearance; God preserves the conditions of life and grants respite; the juxtaposition of forbearance and forgiveness grounds hope."
+        }
+      ],
+      "publishedOrOtherMarkedPassages": [
+        {
+          "id": "Q17-01",
+          "paragraph": 1,
+          "arabicRange": [
+            43,
+            80
+          ],
+          "arabicSHA256": "f8e8e46a2d868f442f8356b015d1775a0f586f6f1e033bcd2b97a5f644794d2d",
+          "displaySHA256": "ddbeabc3927176f43358a80af3f37063f0b4a7a00c58e7377d23d091b1be1527",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q17-02",
+          "paragraph": 2,
+          "arabicRange": [
+            140,
+            202
+          ],
+          "arabicSHA256": "4ebe59a4395b137c83bdd214defb1977c108d00c4089f1b5fb42aaf2edb9d597",
+          "displaySHA256": "157de1475ca689f9991e68d4533d3e9e37f7c72cd71156f8f55a74ef84767147",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        },
+        {
+          "id": "Q17-03",
+          "paragraph": 2,
+          "arabicRange": [
+            226,
+            257
+          ],
+          "arabicSHA256": "4c367659ccb5131904ac3adc410f84640c5c0fcfdb0080bb06d94b273874b016",
+          "displaySHA256": "a26d63f5374582d24c8c1f959ede1b6fcae1c0187a43fcb7a5066e23919bda45",
+          "sourceVerification": "published Qur’an; exact edition field, offsets and all excerpted publisher notes",
+          "decision": "AGREE with the stated scope"
+        }
+      ],
+      "decisionsOnEarlierProposedChanges": [
+        {
+          "paragraph": 1,
+          "before": "Pero eso no supera a Al-lah, Quien creó los cielos y la tierra y formó al ser humano a partir de tierra.",
+          "after": "Pero para Al-lah, que creó los cielos y la tierra y formó al ser humano a partir de tierra, eso no es difícil.",
+          "reason": "Render لا يعجزه naturally as absence of difficulty.",
+          "formalVerdict": "AGREE",
+          "independentReason": "The replacement of people and whole nations is measured against human capacity, then the creation of heaven, earth and man from soil; past generations give the example."
+        },
+        {
+          "paragraph": 2,
+          "before": "Al unir Su indulgencia a Su perdón, les abre la puerta a esperar Su perdón.",
+          "after": "Al mencionar juntos Su indulgencia y Su perdón, les da motivos para esperar que Él los perdone.",
+          "reason": "Preserve the hope occasioned by mentioning the two attributes together.",
+          "formalVerdict": "AGREE",
+          "independentReason": "The continued existence of people despite their injustices illustrates forbearance; God preserves the conditions of life and grants respite; the juxtaposition of forbearance and forgiveness grounds hope."
+        }
+      ],
+      "externalPunctuationCorrections": [
+        {
+          "paragraph": 1,
+          "priorContext": "plazar a Sus criaturas: ﴿Eso no sería difícil para Dios.﴾. Es decir, hacer desap",
+          "finalContext": "plazar a Sus criaturas: ﴿Eso no sería difícil para Dios.﴾ Es decir, hacer desap",
+          "scope": "Remove only the commentary’s second identical full stop. Edition-internal punctuation and printed words are untouched."
+        }
+      ],
+      "scope": "Reviewed resulting bytes against Arabic, sourced quotations and target-language flow. Controller to independently record agreement on the outer punctuation adjustments introduced by this final review."
+    }
+  ],
+  "qualification": "This review validates the exact five private readers for source-language fidelity and Spanish readability, subject to the controller independently checking the nine outside duplicate stops. It does not assess speaker identity or authentication of any original lecture and does not purport to be scholarly certification, a live release or an app check. The Spanish verbatim witness for the visitor in S16-03 remains unidentified; explicitly identified indirect speech checked against the Arabic is adequate for this reader.",
+  "controllerDecision": {
+    "decision": "AGREE",
+    "verified": "All five resulting files match the approved pre-punctuation readers after removing exactly nine duplicate periods outside their quotations. Every character inside a quoted passage remains identical.",
+    "externalPeriodsCorrected": 9
+  }
+}
