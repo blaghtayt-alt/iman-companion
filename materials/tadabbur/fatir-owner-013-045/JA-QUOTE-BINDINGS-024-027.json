@@ -1,0 +1,914 @@
+{
+  "scope": "Japanese Fāṭir 35:24–27",
+  "readerSHA256": "ed17dd0aad08c09443619cb366a899db36c5b517b5a2cef1dff6a654ce5556fd",
+  "ownerSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "quoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "editions": {
+    "Sato": {
+      "name": "サイード佐藤",
+      "version": "v1.0.13-csv.1",
+      "archiveSHA256": "84dff07649273d3316ea802f7da83f4e29be749267f91e2c0c909e16261804e2",
+      "url": "https://quranenc.com/downloads/csv/japanese_saeedsato_v1.0.13-csv.1.csv",
+      "key": "japanese_saeedsato",
+      "termsURL": "https://quranenc.com/en/home/terms",
+      "releaseHeader": "Translation Info:\r\n#---------------------------\r\n# Translation of the meanings of the Noble Qur'an\r\n# Language: Japanese\r\n# Translation ID: japanese_saeedsato\r\n# Source: https://quranenc.com\r\n# URL: https://quranenc.com/en/browse/japanese_saeedsato\r\n# Last update: 2026-06-24 16:33:37 (v1.0.13-csv.1)\r\n# Check for updates: https://quranenc.com/check/japanese_saeedsato/v1.0.13-csv.1\r\n# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!\r\n#---------------------------"
+    },
+    "Tokyo": {
+      "key": "tokyo_camii",
+      "editionTitle": "クルアーン 日本語読解",
+      "publisher": "東京ジャーミイ出版会",
+      "edition": "First edition, 2022-02-01, ISBN 978-4-910474-00-7",
+      "sourceUrl": "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf",
+      "pdfSHA256": "1dd1a214e9be856f1e1650701bad6455fd8bac82586d82d45c488c39391d7c08",
+      "printedPage": "869–870",
+      "pdfPageOneBased": 442,
+      "rightsScope": "Bounded exact citation, same edition as the independently verified Japanese Sabaʾ 34:3 excerpts. The owner stated permission for use of Tokyo Camii Japanese text and notes in the free noncommercial app. No wider licensing assertion."
+    }
+  },
+  "occurrences": {
+    "Q24-01": {
+      "verse": "35:24",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        99,
+        150
+      ],
+      "sourceArabic": "إِنَّا أَرْسَلْنَاكَ بِالْحَقِّ بَشِيرًا وَنَذِيرًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:24",
+          "rowId": "3684",
+          "text": "本当にわれら*はあなたを、吉報を伝える者、警告を告げる者[1]として、真理[2]と共に遣わした。",
+          "range": [
+            0,
+            48
+          ],
+          "parentSHA256": "d1fe9f8175a79425dd44fc7ddbccfdeaddb5866b8805e2542bacf3e87498ffeb",
+          "selectedSHA256": "da91a28749459f950cd32ff1dc4fbe0bb47f5d0ad846dfb26f9feaf94c762119",
+          "publisherFootnotes": {
+            "1": "「吉報を・・・」については、雌牛章11９の訳注を参照。",
+            "2": "「真理」とは、アッラー*への信仰と、宗教上の決まりのこと（前掲書、同頁参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/24",
+          "priorMatches": [
+            {
+              "source": "section-24-quote-selections.json",
+              "sourceSHA256": "2ed43d4d48bf581532058b2631aeeb73acfe6234acf83e948ae5c3fbd022ae5d",
+              "selector": "/Quran/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                48
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「本当にわれら*はあなたを、吉報を伝える者、警告を告げる者[1]として、真理[2]と共に遣わした。」"
+    },
+    "Q24-02": {
+      "verse": "35:24",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        182,
+        229
+      ],
+      "sourceArabic": "وَإِنْ مِنْ أُمَّةٍ إِلَّا خَلَا فِيهَا نَذِيرٌ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:24",
+          "rowId": "3684",
+          "text": "そして、警告者が（出現しては、不信仰の結末を警告し、）過ぎ去っていかなかった共同体など、ないのだ。",
+          "range": [
+            48,
+            97
+          ],
+          "parentSHA256": "d1fe9f8175a79425dd44fc7ddbccfdeaddb5866b8805e2542bacf3e87498ffeb",
+          "selectedSHA256": "e7a7d4168bd3dde371b79a2d68c61b58c40f2bcf95c2cb58dd579fa19e7a73b7",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/24",
+          "priorMatches": [
+            {
+              "source": "section-24-quote-selections.json",
+              "sourceSHA256": "2ed43d4d48bf581532058b2631aeeb73acfe6234acf83e948ae5c3fbd022ae5d",
+              "selector": "/Quran/1/text",
+              "rangeWithinEarlierText": [
+                0,
+                49
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そして、警告者が（出現しては、不信仰の結末を警告し、）過ぎ去っていかなかった共同体など、ないのだ。」"
+    },
+    "Q24-03": {
+      "verse": "35:24",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        318,
+        369
+      ],
+      "sourceArabic": "وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "17:15",
+          "rowId": "2044",
+          "text": "そしてわれら*は使徒*を遣わすまで、（いかなる民も）罰することなどないのである[1]。",
+          "range": [
+            96,
+            139
+          ],
+          "parentSHA256": "b4f096c006620601f032bc5b70f00659fc6610f2619cae73ba3496a62389d0a0",
+          "selectedSHA256": "0f9bd7653a1884cfda3dd7a81192a5ce36e962bf39de47cc9e53396971bf6daa",
+          "publisherFootnotes": {
+            "1": "アッラー*は最も公正なお方である。ゆえにその教えが人々に伝達され、それが彼らに対する動かぬ証拠となった後に頑迷（がんめい）に逆らわない限り、決定的な懲罰を下されない（アッ＝サァディー４５５頁参照）。関連するアーヤ*として、婦人章1６５、家畜章1３1、1５５－1５７、ター・ハー章1３４、詩人たち章2０８、創成者*章2４も参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/17/15",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そしてわれら*は使徒*を遣わすまで、（いかなる民も）罰することなどないのである[1]。」"
+    },
+    "Q24-04": {
+      "verse": "35:24",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        506,
+        605
+      ],
+      "sourceArabic": "وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا بَعْدَ إِذْ هَدَاهُمْ حَتَّىٰ يُبَيِّنَ لَهُمْ مَا يَتَّقُونَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "9:115",
+          "rowId": "1350",
+          "text": "そしてアッラー*は、ある民をお導きになった後、彼らが保身するためのことを明らかにされない限りは、彼らを迷わせ給うことはない[1]。",
+          "range": [
+            0,
+            65
+          ],
+          "parentSHA256": "fbded80d70e27e41c611ba8ea2cb170b75344aacc52d25a40ed7c985caa0b644",
+          "selectedSHA256": "c9968d293d58a0ce643bcd980f834610d8bbb760873c63ef386f8f7c2f894903",
+          "publisherFootnotes": {
+            "1": "つまりアッラー*は、まだ明白に禁じられてもいない物事（ここでは特に、シルク*の徒として亡くなった者の罪の赦しを乞うこと）を行ってしまった者に対して、「迷妄（めいもう）」の烙印（らくいん）を押されることはない（アッ＝タバリー５：４1４1－４1４2参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/9/115",
+          "priorMatches": [
+            {
+              "source": "section-08-quote-selections.json",
+              "sourceSHA256": "76a183983a212b66b6e4bde488fba7356fb4798a5efd732f5188a15b0c41be99",
+              "selector": "/Quran/1/text",
+              "rangeWithinEarlierText": [
+                0,
+                65
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そしてアッラー*は、ある民をお導きになった後、彼らが保身するためのことを明らかにされない限りは、彼らを迷わせ給うことはない[1]。」"
+    },
+    "Q25-01": {
+      "verse": "35:25",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        77,
+        216
+      ],
+      "sourceArabic": "وَإِنْ يُكَذِّبُوكَ فَقَدْ كَذَّبَ الَّذِينَ مِنْ قَبْلِهِمْ جَاءَتْهُمْ رُسُلُهُمْ بِالْبَيِّنَاتِ وَبِالزُّبُرِ وَبِالْكِتَابِ الْمُنِيرِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:25",
+          "rowId": "3685",
+          "text": "そして、もし彼ら（シルク*の徒）があなたを噓つき呼ばわりするならば、彼ら以前の者たちも確かに、（使徒*たちを）噓つき呼ばわりしたのである。彼らの使徒*たちは、明証や書巻や明白な啓典を携えて、彼らのもとに到来した。",
+          "range": [
+            0,
+            106
+          ],
+          "parentSHA256": "c1d77c74888e939e261666368837134ab7fcec0e8b5489df07c8d1ce1c701171",
+          "selectedSHA256": "c1d77c74888e939e261666368837134ab7fcec0e8b5489df07c8d1ce1c701171",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/25",
+          "priorMatches": [
+            {
+              "source": "section-25-quote-selections.json",
+              "sourceSHA256": "ec7a1cffc227b4425ce7bc7c9316b4b0f7f4d2e1541075279ec923c7f448d877",
+              "selector": "/mainVerse/text",
+              "rangeWithinEarlierText": [
+                0,
+                106
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そして、もし彼ら（シルク*の徒）があなたを噓つき呼ばわりするならば、彼ら以前の者たちも確かに、（使徒*たちを）噓つき呼ばわりしたのである。彼らの使徒*たちは、明証や書巻や明白な啓典を携えて、彼らのもとに到来した。」"
+    },
+    "Q25-02": {
+      "verse": "35:25",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        66,
+        179
+      ],
+      "sourceArabic": "فَإِنْ كَذَّبُوكَ فَقَدْ كُذِّبَ رُسُلٌ مِنْ قَبْلِكَ جَاءُوا بِالْبَيِّنَاتِ وَالزُّبُرِ وَالْكِتَابِ الْمُنِيرِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "3:184",
+          "rowId": "477",
+          "text": "そして（使徒*よ）、もし彼ら（ユダヤ教徒*たち）があなたを嘘つき呼ばわりしたとしても、明証や書巻や光明の書[1]を携えてあなた以前に到来した使徒*たちも（また）、確かに嘘つき呼ばわりされたのである。",
+          "range": [
+            0,
+            99
+          ],
+          "parentSHA256": "401acdf47f9dea6127b57ac0eb175d4bbc4a5b85b3d2ed510b2f7bbe72e8589d",
+          "selectedSHA256": "401acdf47f9dea6127b57ac0eb175d4bbc4a5b85b3d2ed510b2f7bbe72e8589d",
+          "publisherFootnotes": {
+            "1": "この「明証」とは知的・神的根拠、「書簡」とは啓典、「光明の書」とはアッラー*の法規定、および正しい情報を明らかにする啓典のこととされる（アッ=サァディー159頁参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/3/184",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そして（使徒*よ）、もし彼ら（ユダヤ教徒*たち）があなたを嘘つき呼ばわりしたとしても、明証や書巻や光明の書[1]を携えてあなた以前に到来した使徒*たちも（また）、確かに嘘つき呼ばわりされたのである。」"
+    },
+    "Q25-03": {
+      "verse": "35:25",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        276,
+        333
+      ],
+      "sourceArabic": "وَمَا يُشْعِرُكُمْ أَنَّهَا إِذَا جَاءَتْ لَا يُؤْمِنُونَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "6:109",
+          "rowId": "898",
+          "text": "そしてそれが到来しても、彼らが信じない（かもしれない）ということを、何があなた方に知らせようか？",
+          "range": [
+            99,
+            147
+          ],
+          "parentSHA256": "3921a53456405d544fb7fc13da4097bb7a30dd895faed1102f538b7df4d72e63",
+          "selectedSHA256": "f7c8c1b3bb0ee4f0647864a962778cac91688206d003cdae3dc434511b296530",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/6/109",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そしてそれが到来しても、彼らが信じない（かもしれない）ということを、何があなた方に知らせようか？」"
+    },
+    "Q25-04": {
+      "verse": "35:25",
+      "arabicParagraph": 5,
+      "arabicCodepointRange": [
+        405,
+        533
+      ],
+      "sourceArabic": "وَنُقَلِّبُ أَفْئِدَتَهُمْ وَأَبْصَارَهُمْ كَمَا لَمْ يُؤْمِنُوا بِهِ أَوَّلَ مَرَّةٍ وَنَذَرُهُمْ فِي طُغْيَانِهِمْ يَعْمَهُونَ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "6:110",
+          "rowId": "899",
+          "text": "彼らがそれを当初から信じなかったように、われらは彼らの心と眼を（アッラー*の御徴の理解から）転回させる[1]。そしてわれら*は、彼らが彷徨うまま、彼らを（アッラー*への反抗という）ひどい放埓さの中に放ったらかしにしておくのだ。",
+          "range": [
+            0,
+            113
+          ],
+          "parentSHA256": "3aee64c7a0f17582c004ee014831a14a014737f9239cec55d820ceec16682563",
+          "selectedSHA256": "3aee64c7a0f17582c004ee014831a14a014737f9239cec55d820ceec16682563",
+          "publisherFootnotes": {
+            "1": "つまり、信仰から阻（はば）まれるということ。これは目の前に扉が開かれ、道を示されたにも関わらず、当初から信仰を拒（こば）み続けた不振後者*の状態。そしてそのような結果を招いたのは、自分自身なのである（アッ＝サァディー2６９参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/6/110",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「彼らがそれを当初から信じなかったように、われらは彼らの心と眼を（アッラー*の御徴の理解から）転回させる[1]。そしてわれら*は、彼らが彷徨うまま、彼らを（アッラー*への反抗という）ひどい放埓さの中に放ったらかしにしておくのだ。」"
+    },
+    "Q26-01": {
+      "verse": "35:26",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        71,
+        127
+      ],
+      "sourceArabic": "ثُمَّ أَخَذْتُ الَّذِينَ كَفَرُوا فَكَيْفَ كَانَ نَكِيرِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:26",
+          "rowId": "3686",
+          "text": "それからわれは、不信仰に陥った者*たちを（様々な懲罰で）捕らえた。それで（彼らの行いに対する）、わが否認はいかなるものだったか？[1]",
+          "range": [
+            0,
+            67
+          ],
+          "parentSHA256": "3c8b9fe04d43f3f3c86ed1348334d42ba92c662a8e668af4f1a10d27b55e3246",
+          "selectedSHA256": "3c8b9fe04d43f3f3c86ed1348334d42ba92c662a8e668af4f1a10d27b55e3246",
+          "publisherFootnotes": {
+            "1": "巡礼*章４４の訳注も参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/26",
+          "priorMatches": [
+            {
+              "source": "section-26-quote-selections.json",
+              "sourceSHA256": "30ffdfdd672f3e744c3d0c600789fb9af7829f386e43f4da831333564a1139c1",
+              "selector": "/Quran/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                67
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「それからわれは、不信仰に陥った者*たちを（様々な懲罰で）捕らえた。それで（彼らの行いに対する）、わが否認はいかなるものだったか？[1]」"
+    },
+    "Q26-02": {
+      "verse": "35:26",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        150,
+        155
+      ],
+      "sourceArabic": "ثُمَّ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:26",
+          "rowId": "3686",
+          "text": "それから",
+          "range": [
+            0,
+            4
+          ],
+          "parentSHA256": "3c8b9fe04d43f3f3c86ed1348334d42ba92c662a8e668af4f1a10d27b55e3246",
+          "selectedSHA256": "f791d1edc8db5d2c1714ec38efa3fe5cce3dbb34781498f8a6b66da29558a9c1",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/26",
+          "priorMatches": [
+            {
+              "source": "section-26-quote-selections.json",
+              "sourceSHA256": "30ffdfdd672f3e744c3d0c600789fb9af7829f386e43f4da831333564a1139c1",
+              "selector": "/Quran/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                4
+              ],
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「それから」"
+    },
+    "Q26-03": {
+      "verse": "35:26",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        549,
+        633
+      ],
+      "sourceArabic": "وَلَوْ يَشَاءُ اللَّهُ لَانْتَصَرَ مِنْهُمْ وَلَٰكِنْ لِيَبْلُوَ بَعْضَكُمْ بِبَعْضٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "tokyo_camii",
+          "reference": "47:4",
+          "text": "もしアッラーがそうと望めば、必ず御自ら彼らに返報しただろう。しかしこれはあなたがたを、互いをもって試みるため。",
+          "range": [
+            21,
+            76
+          ],
+          "parentSHA256": "be82fd7d39214ea7205685a60f7c5d312d4032031fdd25ff09888531be71994b",
+          "selectedSHA256": "956f7705ba2d4e9a33f9cc6a145a20b7557cbbe937c5445c47297cbca54f1dd0",
+          "publisherFootnotes": {},
+          "link": "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf#page=442",
+          "printedPage": "869–870",
+          "pdfPageOneBased": 442,
+          "parentDefinition": "Bounded consecutive Japanese columns in reading order across the page turn; printed 必 ends p869 and printed ず starts p870. No note attaches to the selected sentences. The note at the end of verse 47:4 is outside the range.",
+          "boundedParentText": "[命じられていることは]このとおりであり、もしアッラーがそうと望めば、必ず御自ら彼らに返報しただろう。しかしこれはあなたがたを、互いをもって試みるため。またアッラーの道のために殺害された者たち、",
+          "priorMatches": [],
+          "translator": "東京ジャーミイ訳"
+        }
+      ],
+      "display": "「もしアッラーがそうと望めば、必ず御自ら彼らに返報しただろう。しかしこれはあなたがたを、互いをもって試みるため。」"
+    },
+    "S26-01": {
+      "verse": "35:26",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        273,
+        288
+      ],
+      "sourceArabic": "ولكنكم تستعجلون",
+      "selections": [
+        {
+          "paragraph": 2,
+          "arabicRange": [
+            273,
+            288
+          ],
+          "sourceArabic": "ولكنكم تستعجلون",
+          "kind": "published-hadith-parallel",
+          "reference": "アル＝ブハーリー 3612（同伝承の別経路 6943 の日本語訳末尾を引用）",
+          "text": "あなた方は事を急ぎ過ぎているのである。",
+          "selectedSHA256": "8766f35ef1dda0a0f61391bf42de9bb7d653c0431bbf636c917f2d595a3f5c48",
+          "sourcePageOneBased": 18,
+          "printedPage": 18,
+          "printedNote": 49,
+          "edition": "イスラーム概論 第２章 【よき品格】より",
+          "author": "ムハンマド・イブラーヒーム・アッ＝トゥワイジュリー",
+          "translator": [
+            "サイード佐藤",
+            "野村明史 オスマーン"
+          ],
+          "reviewers": [
+            "ファーティマ佐藤",
+            "アブドッラー坂田",
+            "ムハンマド サーリフ金子"
+          ],
+          "publicationYear": "2016 (1437 AH)",
+          "sourceURL": "https://www.islamland.com/uploads/books/ja_mokhtasar_elfiqh_eleslamy_secound_section.pdf#page=18",
+          "sourceSHA256": "cd38ff88d6171f49653902a0964955c48a20118af15e30f87070be0f9a131e0b",
+          "parentDefinition": "Page 18 text with layout whitespace removed, preserving punctuation. Sentence wraps after 事を.",
+          "parentSHA256": "8de3bae4f0c504d6adfde368b29f2d26f8f5ce633c5fd05ed027184365cfd1db",
+          "range": [
+            213,
+            232
+          ],
+          "arabicSources": [
+            {
+              "reference": "bukhari 3612",
+              "carrier": "000-ara-bukhari.json",
+              "archiveSHA256": "f887d8724f75fb6e1d5d29342a173af5346ad9b933173c85e6e3cb570063ea33",
+              "hadithnumber": 3612,
+              "arabicnumber": 3612,
+              "arabicParentSHA256": "63a8980897d18d3a60cacf29a2d7b5596f80efa8edc84c03f018b5aa2ec41c76",
+              "url": "https://sunnah.com/bukhari:3612"
+            },
+            {
+              "reference": "bukhari 6943",
+              "carrier": "000-ara-bukhari.json",
+              "archiveSHA256": "f887d8724f75fb6e1d5d29342a173af5346ad9b933173c85e6e3cb570063ea33",
+              "hadithnumber": 6943,
+              "arabicnumber": 6943,
+              "arabicParentSHA256": "8ec9208aff1a815368f99f952ba33690e5c5ad4e8727e676b01cd6186452e0f9",
+              "url": "https://sunnah.com/bukhari:6943"
+            }
+          ],
+          "earlierProject": {
+            "source": "section-26-quote-selections.json",
+            "sha256": "30ffdfdd672f3e744c3d0c600789fb9af7829f386e43f4da831333564a1139c1",
+            "selector": "/reports/0/text",
+            "text": "しかし、あなた方は結果を急いでいます。",
+            "disposition": "Earlier project meaning for 3612, not the published parallel."
+          },
+          "rightsScope": "One bounded, attributed sentence of the Japanese 6943 parallel. No general redistribution license claimed.",
+          "note": "The two Arabic reports end on precisely the same words. The printed Japanese translator does not include a separate conjunction in the final sentence; convey the Arabic contrast (ولكن) in the introductory prose. Keep the printed wording and final punctuation intact and specify its printed number 6943.",
+          "originalURL": "https://www.islamland.com/uploads/books/ja_mokhtasar_elfiqh_eleslamy_secound_section.pdf#page=18",
+          "publisherEdition": {
+            "title": "イスラーム概論 第２章 【よき品格】より",
+            "translator": [
+              "サイード佐藤",
+              "野村明史 オスマーン"
+            ]
+          }
+        }
+      ],
+      "display": "「あなた方は事を急ぎ過ぎているのである。」"
+    },
+    "Q26-04": {
+      "verse": "35:26",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        409,
+        506
+      ],
+      "sourceArabic": "وَكَذَٰلِكَ أَخْذُ رَبِّكَ إِذَا أَخَذَ الْقُرَىٰ وَهِيَ ظَالِمَةٌ إِنَّ أَخْذَهُ أَلِيمٌ شَدِيدٌ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "11:102",
+          "rowId": "1575",
+          "text": "そして不正[1]を働く町々（の民）を（懲罰で）捕らえた時の、あなたの主*の捉え方も、（それらの町々に対するそれと）同様なのである。本当にかれの捉え方は、痛烈で凄まじい。",
+          "range": [
+            0,
+            84
+          ],
+          "parentSHA256": "7456e2c05528708c2f66b82187a8d7eee414a22a6fcb3f73c90010b84c17ad55",
+          "selectedSHA256": "7456e2c05528708c2f66b82187a8d7eee414a22a6fcb3f73c90010b84c17ad55",
+          "publisherFootnotes": {
+            "1": "この「不正*」とは、アッラー*に対する不信仰と反抗、そして使徒*を嘘つき呼ばわりしたこと（ムヤッサル2３３頁参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/11/102",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「そして不正[1]を働く町々（の民）を（懲罰で）捕らえた時の、あなたの主*の捉え方も、（それらの町々に対するそれと）同様なのである。本当にかれの捉え方は、痛烈で凄まじい。」"
+    },
+    "Q26-05": {
+      "verse": "35:26",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        14,
+        36
+      ],
+      "sourceArabic": "فَكَيْفَ كَانَ نَكِيرِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:26",
+          "rowId": "3686",
+          "text": "それで（彼らの行いに対する）、わが否認はいかなるものだったか？[1]",
+          "range": [
+            33,
+            67
+          ],
+          "parentSHA256": "3c8b9fe04d43f3f3c86ed1348334d42ba92c662a8e668af4f1a10d27b55e3246",
+          "selectedSHA256": "d16586ede42a5e9010b1eb4077278712f7db7883750d66d20c8e2b1c3e4dde8b",
+          "publisherFootnotes": {
+            "1": "巡礼*章４４の訳注も参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/26",
+          "priorMatches": [
+            {
+              "source": "section-26-quote-selections.json",
+              "sourceSHA256": "30ffdfdd672f3e744c3d0c600789fb9af7829f386e43f4da831333564a1139c1",
+              "selector": "/Quran/0/text",
+              "rangeWithinEarlierText": [
+                33,
+                67
+              ],
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「それで（彼らの行いに対する）、わが否認はいかなるものだったか？[1]」"
+    },
+    "Q26-06": {
+      "verse": "35:26",
+      "arabicParagraph": 3,
+      "arabicCodepointRange": [
+        322,
+        372
+      ],
+      "sourceArabic": "إِنْ يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍ جَدِيدٍ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:16",
+          "rowId": "3676",
+          "text": "かれがお望みなら、あなた方を滅ぼされ、新たな創造物[1]をもたらされるのだ。",
+          "range": [
+            0,
+            38
+          ],
+          "parentSHA256": "999206862d5989525c3e101447100cace8912c288f1666b449fd6186b1c8997d",
+          "selectedSHA256": "999206862d5989525c3e101447100cace8912c288f1666b449fd6186b1c8997d",
+          "publisherFootnotes": {
+            "1": "この「新たな創造物」については、イブラーヒーム*章1９の訳注を参照。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/16",
+          "priorMatches": [
+            {
+              "source": "section-16-quote-selections.json",
+              "sourceSHA256": "9510df5ae2b81affe200b306b04d26bc7a8e9da8adee8907d8dc612f60bca553",
+              "selector": "/Quran/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                38
+              ],
+              "exactEarlierExcerpt": true
+            },
+            {
+              "source": "JA-QUOTE-BINDINGS-014-017.json",
+              "sourceSHA256": "99fb82ea99a45880a2b11255f6062c2f3b80e233643a3d8e625219b0031b4ef7",
+              "selector": "/occurrences/Q16-01/selections/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                38
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「かれがお望みなら、あなた方を滅ぼされ、新たな創造物[1]をもたらされるのだ。」"
+    },
+    "Q26-07": {
+      "verse": "35:26",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        557,
+        609
+      ],
+      "sourceArabic": "أَفَمَنْ زُيِّنَ لَهُ سُوءُ عَمَلِهِ فَرَآهُ حَسَنًا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:8",
+          "rowId": "3668",
+          "text": "一体、自分の行いの悪が目映く見え、それを美しく思う者は（、正しく導かれ、それを美しく思う者と同様だろうか）？",
+          "range": [
+            0,
+            54
+          ],
+          "parentSHA256": "38463cb323c82127964d8015f5b407fa8411eec787bd893476f1e1348b52e3d0",
+          "selectedSHA256": "6325b739274fdbceccdfafd53f2f890ee7a037b88f8ae3bdb3b5510b9ef2cf4f",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/8",
+          "priorMatches": [
+            {
+              "source": "JA-QUOTE-BINDINGS-014-017.json",
+              "sourceSHA256": "99fb82ea99a45880a2b11255f6062c2f3b80e233643a3d8e625219b0031b4ef7",
+              "selector": "/occurrences/Q14-05/selections/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                54
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「一体、自分の行いの悪が目映く見え、それを美しく思う者は（、正しく導かれ、それを美しく思う者と同様だろうか）？」"
+    },
+    "Q27-01": {
+      "verse": "35:27",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        65,
+        175
+      ],
+      "sourceArabic": "أَلَمْ تَرَ أَنَّ اللَّهَ أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجْنَا بِهِ ثَمَرَاتٍ مُخْتَلِفًا أَلْوَانُهَا",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:27",
+          "rowId": "3687",
+          "text": "（使徒*よ、）あなたはアッラー*が天から（雨）水をお降らしになるのを見ないのか？そしてわれら*はそれによって、様々な色の果実を生育させる。",
+          "range": [
+            0,
+            69
+          ],
+          "parentSHA256": "2e64fb3519b56d2da9ae7e3fc21dab50221e9c18a9fe9c81d03488d592c44760",
+          "selectedSHA256": "aa56bdab29203e8e3d3fe65db39e17f95d2ee09f4388b548dc44a54fe75126f7",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/27",
+          "priorMatches": [
+            {
+              "source": "section-27-quote-selections.json",
+              "sourceSHA256": "ff0fc3a805e9d74f34bade074d5187f585cdedfdf18e039e3acf42f3b83dd897",
+              "selector": "/Quran/0/text",
+              "rangeWithinEarlierText": [
+                0,
+                69
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「（使徒*よ、）あなたはアッラー*が天から（雨）水をお降らしになるのを見ないのか？そしてわれら*はそれによって、様々な色の果実を生育させる。」"
+    },
+    "Q27-02": {
+      "verse": "35:27",
+      "arabicParagraph": 1,
+      "arabicCodepointRange": [
+        308,
+        382
+      ],
+      "sourceArabic": "يُسْقَىٰ بِمَاءٍ وَاحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَىٰ بَعْضٍ فِي الْأُكُلِ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "13:4",
+          "rowId": "1711",
+          "text": "（それらは皆）同一の水を与えられている。そして、われら*はその内のあるものを、別のものよりも果実において引き立てるのだ[2]。",
+          "range": [
+            85,
+            148
+          ],
+          "parentSHA256": "6573524206e4fe61864ac6758de3b92c0962481929aa173f08575098be096300",
+          "selectedSHA256": "c3058b8406f59232230261ffaece558b276ccc81feb61a904430477396ac396a",
+          "publisherFootnotes": {
+            "2": "形、大きさ、匂い、味などにおいて、「引き立てる」（アル＝バイダーウィー３：３1８参照）。"
+          },
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/13/4",
+          "priorMatches": [
+            {
+              "source": "section-27-quote-selections.json",
+              "sourceSHA256": "ff0fc3a805e9d74f34bade074d5187f585cdedfdf18e039e3acf42f3b83dd897",
+              "selector": "/Quran/1/text",
+              "rangeWithinEarlierText": [
+                0,
+                63
+              ],
+              "exactEarlierExcerpt": true
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「（それらは皆）同一の水を与えられている。そして、われら*はその内のあるものを、別のものよりも果実において引き立てるのだ[2]。」"
+    },
+    "Q27-03": {
+      "verse": "35:27",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        76,
+        158
+      ],
+      "sourceArabic": "وَمِنَ الْجِبَالِ جُدَدٌ بِيضٌ وَحُمْرٌ مُخْتَلِفٌ أَلْوَانُهَا وَغَرَابِيبُ سُودٌ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "35:27",
+          "rowId": "3687",
+          "text": "また山々の内には、白や赤の、異なる色の（道）筋があり、漆黒のものもある。",
+          "range": [
+            69,
+            105
+          ],
+          "parentSHA256": "2e64fb3519b56d2da9ae7e3fc21dab50221e9c18a9fe9c81d03488d592c44760",
+          "selectedSHA256": "1dd0df30a92ca027aad60a9e1cdfb5e9fd61a38971051c37e96af7888b68b4db",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/35/27",
+          "priorMatches": [
+            {
+              "source": "section-27-quote-selections.json",
+              "sourceSHA256": "ff0fc3a805e9d74f34bade074d5187f585cdedfdf18e039e3acf42f3b83dd897",
+              "selector": "/mainVerse/text",
+              "rangeWithinEarlierText": [
+                69,
+                105
+              ],
+              "exactEarlierExcerpt": false
+            }
+          ],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「また山々の内には、白や赤の、異なる色の（道）筋があり、漆黒のものもある。」"
+    },
+    "Q27-04": {
+      "verse": "35:27",
+      "arabicParagraph": 2,
+      "arabicCodepointRange": [
+        399,
+        491
+      ],
+      "sourceArabic": "وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ",
+      "selections": [
+        {
+          "kind": "published-quran",
+          "edition": "japanese_saeedsato",
+          "reference": "30:22",
+          "rowId": "3431",
+          "text": "また諸天と大地の創造と、あなた方の言葉と（肌の）色の違いは、かれの（偉大さと御力を示す）御徴の一つである。",
+          "range": [
+            0,
+            53
+          ],
+          "parentSHA256": "77d9f4f4fddbab94ab2ef96d1428e0f3c58d1c17309b1444cb7ef0ff71c1537e",
+          "selectedSHA256": "d910ebecf106495869f2adcda8fb646bf2b1a23fb8af77e18aaa0eda3245ec78",
+          "publisherFootnotes": {},
+          "link": "https://quranenc.com/ja/browse/japanese_saeedsato/30/22",
+          "priorMatches": [],
+          "translator": "サイード佐藤"
+        }
+      ],
+      "display": "「また諸天と大地の創造と、あなた方の言葉と（肌の）色の違いは、かれの（偉大さと御力を示す）御徴の一つである。」"
+    },
+    "S27-01": {
+      "verse": "35:27",
+      "arabicParagraph": 4,
+      "arabicCodepointRange": [
+        36,
+        660
+      ],
+      "sourceArabic": "مَثَلُ مَا بَعَثَنِي اللَّهُ بِهِ مِنَ الْهُدَى وَالْعِلْمِ كَمَثَلِ الْغَيْثِ الْكَثِيرِ أَصَابَ أَرْضًا، فَكَانَ مِنْهَا نَقِيَّةٌ قَبِلَتِ الْمَاءَ، فَأَنْبَتَتِ الْكَلَأَ وَالْعُشْبَ الْكَثِيرَ، وَكَانَتْ مِنْهَا أَجَادِبُ أَمْسَكَتِ الْمَاءَ، فَنَفَعَ اللَّهُ بِهَا النَّاسَ، فَشَرِبُوا وَسَقَوْا وَزَرَعُوا، وَأَصَابَتْ مِنْهَا طَائِفَةً أُخْرَى، إِنَّمَا هِيَ قِيعَانٌ لَا تُمْسِكُ مَاءً، وَلَا تُنْبِتُ كَلَأً، فَذَلِكَ مَثَلُ مَنْ فَقُهَ فِي دِينِ اللَّهِ، وَنَفَعَهُ مَا بَعَثَنِي اللَّهُ بِهِ، فَعَلِمَ وَعَلَّمَ، وَمَثَلُ مَنْ لَمْ يَرْفَعْ بِذَلِكَ رَأْسًا، وَلَمْ يَقْبَلْ هُدَى اللَّهِ الَّذِي أُرْسِلْتُ بِهِ",
+      "selections": [
+        {
+          "paragraph": 4,
+          "arabicRange": [
+            36,
+            660
+          ],
+          "sourceArabic": "مَثَلُ مَا بَعَثَنِي اللَّهُ بِهِ مِنَ الْهُدَى وَالْعِلْمِ كَمَثَلِ الْغَيْثِ الْكَثِيرِ أَصَابَ أَرْضًا، فَكَانَ مِنْهَا نَقِيَّةٌ قَبِلَتِ الْمَاءَ، فَأَنْبَتَتِ الْكَلَأَ وَالْعُشْبَ الْكَثِيرَ، وَكَانَتْ مِنْهَا أَجَادِبُ أَمْسَكَتِ الْمَاءَ، فَنَفَعَ اللَّهُ بِهَا النَّاسَ، فَشَرِبُوا وَسَقَوْا وَزَرَعُوا، وَأَصَابَتْ مِنْهَا طَائِفَةً أُخْرَى، إِنَّمَا هِيَ قِيعَانٌ لَا تُمْسِكُ مَاءً، وَلَا تُنْبِتُ كَلَأً، فَذَلِكَ مَثَلُ مَنْ فَقُهَ فِي دِينِ اللَّهِ، وَنَفَعَهُ مَا بَعَثَنِي اللَّهُ بِهِ، فَعَلِمَ وَعَلَّمَ، وَمَثَلُ مَنْ لَمْ يَرْفَعْ بِذَلِكَ رَأْسًا، وَلَمْ يَقْبَلْ هُدَى اللَّهِ الَّذِي أُرْسِلْتُ بِهِ",
+          "kind": "project-hadith-rendering",
+          "reference": "アル＝ブハーリー 79（本文）、ムスリム 2282（並行伝承）",
+          "text": "アッラーが私を遣わすにあたって授けられた導きと知識は、大地に降り注ぐ豊かな雨のようなものです。水を吸って牧草や草を豊かに生やす良い土地もあれば、草木は育たなくても水をためる土地もありました。アッラーはその水を人々の役に立たせ、人々は水を飲み、水をやり、作物を育てました。また雨が降った別の所は、水をためることも草を生やすこともない平らな荒れ地でした。これはアッラーの教えを深く理解し、アッラーが私に託されたものから益を得て、自ら学び、人にも教えた人のたとえです。また、それに顔を上げようともせず、アッラーが私を遣わして伝えさせた導きを受け入れなかった人のたとえです。",
+          "selectedSHA256": "c469e92ca3e8cc79272f3dd405eb3f3f609841d95693c25e55487e8b2f44e9c6",
+          "arabicSources": [
+            {
+              "reference": "bukhari 79",
+              "carrier": "000-ara-bukhari.json",
+              "archiveSHA256": "f887d8724f75fb6e1d5d29342a173af5346ad9b933173c85e6e3cb570063ea33",
+              "hadithnumber": 79,
+              "arabicnumber": 79,
+              "arabicParentSHA256": "3f3e0249cc4bb3dc77984a5ab550c0234592f3948ebffc628f15bc2daea21415",
+              "url": "https://sunnah.com/bukhari:79"
+            },
+            {
+              "reference": "muslim 2282",
+              "carrier": "001-ara-muslim.json",
+              "archiveSHA256": "2cb296f3455ff8a3da9f6a0ca3de75da675788b2fb446ad316df297838e48217",
+              "hadithnumber": 5953,
+              "arabicnumber": "2282",
+              "arabicParentSHA256": "c742e0a0a690ee15e0fb814bc43bce9ca640cdfda9c2f2af36bad4cdb6d464e4",
+              "url": "https://sunnah.com/muslim:2282"
+            }
+          ],
+          "japaneseComparator": {
+            "edition": "知識の書　知識探求者の諸作法",
+            "author": "ムハンマド・イブラーヒーム・アッ＝トゥワイジュリー",
+            "translator": "サイード佐藤",
+            "editor": "ファーティマ佐藤",
+            "year": "2007 (1428 AH)",
+            "page": 5,
+            "printedNote": 9,
+            "url": "https://d1.islamhouse.com/data/ja/ih_articles/chain/Summary_of_the_Islamic_Fiqh_Tuwajre/01_Tawheed_And_Eman/ja_27_Book_Of_Knowledge.pdf#page=5",
+            "archiveSHA256": "8040145f1945293f5b1c4b9d558a161c156afdc8f728c754d4f9aaf067c99a7b",
+            "selectedForQuotation": false,
+            "disposition": "The printed note designates Bukhari 79 and gives Muslim 2282 as its parallel. In the Japanese version the people use water for drinking, water supply and irrigation; it omits explicit cultivation. It turns the personal benefit of the learned person into benefit to people and expresses failure to raise one’s head as absence of learning. Do not copy this publication as if it were a verbatim rendering of the owner’s Arabic."
+          },
+          "previousUsage": "Japanese Fāṭir 35:22 ¶2 paraphrases the three types of land indirectly and does not contain the full report.",
+          "note": "Label the original Japanese rendering as 意味の翻訳. The full owner quotation matches Bukhari 79 after removing vocalization and orthographic formatting. In this route people drink, water and cultivate (وزرعوا); in Muslim 2282 they drink, water and graze (ورعوا). Preserve the full sequence of the three land types, personal benefit, learning and teaching, failure to raise the head, and rejection of the divine guidance."
+        }
+      ],
+      "display": "「アッラーが私を遣わすにあたって授けられた導きと知識は、大地に降り注ぐ豊かな雨のようなものです。水を吸って牧草や草を豊かに生やす良い土地もあれば、草木は育たなくても水をためる土地もありました。アッラーはその水を人々の役に立たせ、人々は水を飲み、水をやり、作物を育てました。また雨が降った別の所は、水をためることも草を生やすこともない平らな荒れ地でした。これはアッラーの教えを深く理解し、アッラーが私に託されたものから益を得て、自ら学び、人にも教えた人のたとえです。また、それに顔を上げようともせず、アッラーが私を遣わして伝えさせた導きを受け入れなかった人のたとえです。」"
+    }
+  },
+  "sourceNotes": [
+    "クルアーンの引用は、[サイード佐藤訳](https://quranenc.com/ja/browse/japanese_saeedsato/35)（QuranEnc、v1.0.13-csv.1）によります。47:4は[東京ジャーミイ出版会『クルアーン 日本語読解』](https://institute.tokyocamii.org/ja/2024/09/quran-japanese-comprehension/)（2022年初版、869–870頁）によります。",
+    "ハッバーブの伝承の結びは、トゥワイジリー著、サイード佐藤・野村明史 オスマーン訳[『よき品格』](https://www.islamland.com/uploads/books/ja_mokhtasar_elfiqh_eleslamy_secound_section.pdf#page=18)（18頁、注49）の日本語刊行訳を引用しました。同書の出典はアル＝ブハーリー6943で、本文で参照した3612と同じアラビア語の結びを伝えています。",
+    "雨と大地のたとえは、アラビア語の[アル＝ブハーリー79](https://sunnah.com/bukhari:79)の意味をこのプロジェクトで日本語に訳したものです。ムスリム2282にも同じたとえの伝承があります。",
+    "アル＝ヒジュルを通ったときの話（アル＝ブハーリー4419、ムスリム2980）は、内容を間接的に伝えています。",
+    "35:24 [1]　「吉報を・・・」については、雌牛章11９の訳注を参照。",
+    "35:24 [2]　「真理」とは、アッラー*への信仰と、宗教上の決まりのこと（前掲書、同頁参照）。",
+    "17:15 [1]　アッラー*は最も公正なお方である。ゆえにその教えが人々に伝達され、それが彼らに対する動かぬ証拠となった後に頑迷（がんめい）に逆らわない限り、決定的な懲罰を下されない（アッ＝サァディー４５５頁参照）。関連するアーヤ*として、婦人章1６５、家畜章1３1、1５５－1５７、ター・ハー章1３４、詩人たち章2０８、創成者*章2４も参照。",
+    "9:115 [1]　つまりアッラー*は、まだ明白に禁じられてもいない物事（ここでは特に、シルク*の徒として亡くなった者の罪の赦しを乞うこと）を行ってしまった者に対して、「迷妄（めいもう）」の烙印（らくいん）を押されることはない（アッ＝タバリー５：４1４1－４1４2参照）。",
+    "3:184 [1]　この「明証」とは知的・神的根拠、「書簡」とは啓典、「光明の書」とはアッラー*の法規定、および正しい情報を明らかにする啓典のこととされる（アッ=サァディー159頁参照）。",
+    "6:110 [1]　つまり、信仰から阻（はば）まれるということ。これは目の前に扉が開かれ、道を示されたにも関わらず、当初から信仰を拒（こば）み続けた不振後者*の状態。そしてそのような結果を招いたのは、自分自身なのである（アッ＝サァディー2６９参照）。",
+    "35:26 [1]　巡礼*章４４の訳注も参照。",
+    "11:102 [1]　この「不正*」とは、アッラー*に対する不信仰と反抗、そして使徒*を嘘つき呼ばわりしたこと（ムヤッサル2３３頁参照）。",
+    "35:16 [1]　この「新たな創造物」については、イブラーヒーム*章1９の訳注を参照。",
+    "13:4 [2]　形、大きさ、匂い、味などにおいて、「引き立てる」（アル＝バイダーウィー３：３1８参照）。",
+    "刊行訳の6:110の訳注にある「不振後者」は原文の表記で、文脈では信仰を拒んだ人を指します。"
+  ],
+  "indirectHadith": [
+    {
+      "verse": "35:26",
+      "paragraph": 4,
+      "reference": "アル＝ブハーリー 4419、ムスリム 2980"
+    }
+  ]
+}

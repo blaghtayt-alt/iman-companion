@@ -1,0 +1,50 @@
+{
+  "reviewer": {
+    "role": "Independent bilingual and target-only Japanese AI reviewer",
+    "model": "gpt-6.2-astra",
+    "reasoningEffort": "xhigh"
+  },
+  "scopeLimits": "Independent AI linguistic and source review of these exact files. Publication and application checks are separate.",
+  "decision": "AGREE",
+  "scope": "Japanese Fāṭir 35:24–27",
+  "readerSHA256": "ed17dd0aad08c09443619cb366a899db36c5b517b5a2cef1dff6a654ce5556fd",
+  "bindingsSHA256": "4066314dd686b047ce6421afe9dbeff4ef168277aa93ece70c4f804c542a5a89",
+  "bindingSHA256": "4066314dd686b047ce6421afe9dbeff4ef168277aa93ece70c4f804c542a5a89",
+  "arabicSourceSHA256": "d7ba1bf363d8d3e31cc2514713659602a7334f4d625d377ba8ec5a70edb7a713",
+  "arabicQuoteIndexSHA256": "2e60972f7cd744785e46e9bfcedd85476caf9297603339b006380aec45a1d5dd",
+  "ownerMarkdownSHA256": "28e1631e226800ce06d670d260e27005b122b463d3abb69d20a1b32c32b44143",
+  "quranSourceSelectionsSHA256": "c2c0abb5f38e5c285f70433f8be22e7f63bed79fcad249f36f1781a72395b89c",
+  "hadithSourceWitnessesSHA256": "a404c351c47fb37491bd507903de7146e4c38db25ab41b6e8f312941cef160f4",
+  "paragraphsReviewed": 16,
+  "paragraphsByAyah": {
+    "24": 2,
+    "25": 5,
+    "26": 4,
+    "27": 5
+  },
+  "protectedOccurrences": 21,
+  "publishedQuranOccurrences": 19,
+  "publishedQuranSelections": 19,
+  "hadithOccurrences": 2,
+  "indirectHadith": 1,
+  "printedFootnotes": {
+    "distinct": 10,
+    "anchoredOccurrences": 11
+  },
+  "sourceAndReadingPasses": [
+    "Compared every paragraph to the owner’s Arabic, tracked each protected Arabic span and exact article location, and checked Japanese wording against the identified edition or original Arabic report.",
+    "Reread the Japanese as a standalone reader for actors, referral of pronouns, teaching terminology and separation of commentator voices, published texts, editor notes and paraphrases."
+  ],
+  "checks": {
+    "quran": "18 selections from Sa’eed Sato and 1 two-page selection from Tokyo Camii, 47:4. Confirmed all printed and unstarred divine われら forms in six places and the singular divine words in 35:26. No Japanese 僕 occurs in the body. The source 6:110 publisher note retains its printed typo; an editorial gloss is separate.",
+    "S26-01": "Khabbab’s 3612 and 6943 parallel share the concluding Arabic saying. The exact printed Japanese follows 6943 on page 18, note 49 of Tuwajirī, with its named translators; しかし outside the protected quote conveys the clause contrast.",
+    "S27-01": "Verified the project rendering against the complete Arabic Bukhari 79 report from Abū Mūsā: knowledge and guidance entrusted to the Prophet, abundant rain, land that receives water and flourishes, hard barren land that stores useful water, drinking, watering and cultivation, flat land that neither stores water nor grows pasture, understanding the religion, personal benefit, learning and teaching, failing to raise one’s head, and rejecting divine guidance. Muslim 2282 is credited as parallel.",
+    "indirect": "The al-Ḥijr incident remains indirect. Bukhari 4419 supports covering the head and hastening through the valley, and Muslim 2980 supplies the parallel narrative.",
+    "reading": "The comparison in 35:25 is qualified as one interpretation: repeated preposition in Fāṭir, diverse kinds of proof rejected, and evidence assembled together in 3:184. In 35:26 the lexical and explanatory readings of nakīr remain distinct. The closing commentary distinguishes three responses to revelation."
+  },
+  "acceptedRevisions": [
+    "Audience and preacher in 35:24; the religious ruling distinguished from divine decree in 35:25.",
+    "Concealed hypocrisy, the intended beneficiaries of Khabbab’s plea and both published translators in 35:26.",
+    "Final guidance clause in the project rendering of Bukhari 79 and standalone note explaining the 6:110 printed anomaly."
+  ]
+}
