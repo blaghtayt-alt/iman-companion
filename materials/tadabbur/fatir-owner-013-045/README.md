@@ -35,6 +35,10 @@ The French translation now covers all 220 commentary paragraphs in verses 13–4
 | [Verse 43](FR-FINAL-043-043.md) | [Quotations](FR-QUOTE-BINDINGS-043-043.json) | [Review](FR-REVIEW-043-043.json) |
 | [Verses 44–45](FR-FINAL-044-045.md) | [Quotations](FR-QUOTE-BINDINGS-044-045.json) | [Review](FR-REVIEW-044-045.json) |
 
-The other 17 target languages are pending. The [quotation index](QUOTE-INDEX.json) and [translation references](TRANSLATION-REFERENCES.json) cover the full submitted Arabic and the 19 target languages.
+## German translation
+
+[Verses 13–17](DE-FINAL-013-017.md) passed independent Arabic-to-German comparison and a separate German reading. See the [quotation bindings](DE-QUOTE-BINDINGS-013-017.json) and [review](DE-REVIEW-013-017.json).
+
+German verses 18–45 and the other 16 target languages are pending. The [quotation index](QUOTE-INDEX.json) and [translation references](TRANSLATION-REFERENCES.json) cover the full submitted Arabic and the 19 target languages.
 
 This material is staged on GitHub for later app integration.
