@@ -63,3 +63,7 @@ The [additional 16 independently reviewed translations](ayah-004-locales/README.
 ## Bahasa Indonesia · 34:1
 
 [Ayat 1](ID-FINAL-001.md) · [Sumber kutipan](ID-QUOTE-BINDINGS-001.json) · [Tinjauan independen](ID-REVIEW-001.json)
+
+## हिंदी · 34:2–3
+
+[आयत 2](HI-FINAL-002.md) · [आयत 3](HI-FINAL-003.md) · [आयत 2 के स्रोत](HI-QUOTE-BINDINGS-002.json) · [आयत 3 के स्रोत](HI-QUOTE-BINDINGS-003.json) · [आयत 2 की स्वतंत्र समीक्षा](HI-REVIEW-002.json) · [आयत 3 की स्वतंत्र समीक्षा](HI-REVIEW-003.json)
