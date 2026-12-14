@@ -1,0 +1,19 @@
+{
+  "locale": "vi",
+  "scope": "Saba 34:5–10 · 47 paragraphs · Extended",
+  "reviewer": "south",
+  "model": "GPT-6.2 Astra",
+  "effort": "xhigh",
+  "sourceSHA256": "fbf6e1e46c55ebeb4040474e2c78b2135cadbed0c2d881883bb3143fb0c7e2c2",
+  "files": {
+    "json": "265b6a27c7ce1c56143e6c4c0a7c9d3f980754061228145b0c99cdc53f0ea03b",
+    "md": "9909ee71d618a60b0a6346ff8f163ab93260b78a2e89a0edc0620dbd2b9e4ff3",
+    "sources.json": "c1a97bf344fae5b2cba7f481695d20740492b9038583c4d1203880a9e1a14295"
+  },
+  "decision": "AGREE",
+  "assessment": "Checked all 47 Vietnamese explanations against the Arabic and reread the resulting Vietnamese for grammar, referents and modal strength. The selected edition uses thấy in 34:6, and the explanation of huwa identifies the Arabic rather than inventing a Vietnamese pronoun in the quotation. The corrected 34:9 questions distinguish the worshippers, the objects of worship, and the people of Saba’. Verified the preserved nested closing at Q42. Q48 preserves the saddling sequence and the distinction between the Arabic title and Zabūr.",
+  "findings": [
+    "AGREE with the commentary edits: correct the ambiguous statement that could read as Allah creating Himself, restore people as the object of obstruction, avoid identifying human speakers in the jinn account, and remove unsupported certainty or extra strength. Verified each resulting passage in context.",
+    "DISAGREE with the original 57:25 choice: it omits the unseen qualifier and uses a singular messenger. AGREE with the existing Vietnamese reader's retained Q53 and Q54 at 343bd16d7de36b7deaa39c731aa88f5a3f7f8702, lines 171–174, normalized whitespace, pinned parent 6e034a67cf0079d0933f74be6c846ede8abfc3aab859015458e4066da426d311. The restored passage contains dù vô hình and các sứ giả. This verifies its project-reader lineage and content; the record does not pin a separate external publisher master."
+  ]
+}
