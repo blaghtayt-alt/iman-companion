@@ -1,3 +1,3 @@
 # Al-Kahf 18:13 | MAX
 
-This GitHub archive contains the Arabic source and 8 independently reviewed translations. Each language file includes its published Quran translation credits, reference verses, notes and hadith sources. Final reader approval is pending. Keep these files outside the app, website and book catalogues.
+This GitHub archive contains the Arabic source and 9 independently reviewed translations. Each language file includes its published Quran translation credits, reference verses, notes and hadith sources. Final reader approval is pending. Keep these files outside the app, website and book catalogues.
